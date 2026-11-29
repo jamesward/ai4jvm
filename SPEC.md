@@ -132,8 +132,8 @@ Note: No duplicates or overlapping items. Each of these gets at most one item, t
   foojay or InfoQ coverage): keep the most informative source.
 Note: Every item starts with its own date, the release's or the article's publication date as the page itself shows it, in the form `Nov 4, 2026`, then a colon and the link. The published item shows the same date.
 
+- Nov 29, 2026: https://github.com/alibaba/spring-ai-alibaba/releases/tag/v2.1.0.1
 - Nov 28, 2026: https://github.com/quarkiverse/quarkus-langchain4j/releases/tag/2.0.0
-- Nov 27, 2026: https://github.com/alibaba/spring-ai-alibaba/releases/tag/v2.1.0.0
 - Nov 27, 2026: https://github.com/langchain4j/langchain4j/releases/tag/1.24.1
 - Nov 27, 2026: https://github.com/langgraph4j/langgraph4j/releases/tag/v2.0.0-beta1
 - Nov 27, 2026: https://foojay.io/today/building-token-budgets-for-spring-ai-the-problems-i-didnt-expect/

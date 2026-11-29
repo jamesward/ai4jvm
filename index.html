@@ -371,7 +371,7 @@
     "description": "The curated guide to AI on the JVM — compare Java AI agent frameworks (Spring AI, LangChain4j, Koog), run LLMs locally, and find MCP tools and resources.",
     "isPartOf": {"@id": "https://ai4jvm.com/#website"},
     "inLanguage": "en-US",
-    "dateModified": "2026-11-28",
+    "dateModified": "2026-11-29",
     "primaryImageOfPage": {
       "@type": "ImageObject",
       "url": "https://ai4jvm.com/og-image.png",
@@ -676,8 +676,8 @@
       <h2 class="section-title">Latest Java AI News</h2>
       <p class="section-subtitle">Latest news and releases from across the Java AI ecosystem &mdash; new framework versions, MCP updates, and inference engines.</p>
       <ul>
+        <li><time datetime="2026-11-29">Nov 29, 2026</time> <a href="https://github.com/alibaba/spring-ai-alibaba/releases/tag/v2.1.0.1">Spring AI Alibaba 2.1.0.1 Released</a> &mdash; adds Spring AI <code>DocumentRetriever</code> support in Graph and ReactAgent, namespaced long-term memory with opt-in context budgets and compaction, durable handoffs and parallel Graph work with <code>forkState</code>, typed <code>streamEvents</code>, conditional tool approvals with <code>ToolPermissionPolicy</code>, and managed checkpoint backends with a bridge that reads 2.1.0.0 checkpoints</li>
         <li><time datetime="2026-11-28">Nov 28, 2026</time> <a href="https://github.com/quarkiverse/quarkus-langchain4j/releases/tag/2.0.0">Quarkus LangChain4j 2.0.0 Released</a> &mdash; the 2.0 GA release for Quarkus 4: since the release candidate, <code>@RegisterAiService</code> classes are injectable CDI beans, Azure OpenAI v1 endpoints are supported for chat and embedding models, Ollama batches embedding segments into fewer requests, Mistral streaming reports tool calls, and Easy RAG dev mode works on Quarkus 4</li>
-        <li><time datetime="2026-11-27">Nov 27, 2026</time> <a href="https://github.com/alibaba/spring-ai-alibaba/releases/tag/v2.1.0.0">Spring AI Alibaba 2.1.0.0 Released</a> &mdash; moves to Spring AI 2.1.0, Spring Boot 4.2.0 and MCP Java SDK 2.2.0, adds tool-call approval with resume from checkpoints and default per-tool and per-turn call limits in ReactAgent, and adds DashScope RAG, image, video and audio APIs to the Alibaba Cloud extensions</li>
         <li><time datetime="2026-11-27">Nov 27, 2026</time> <a href="https://github.com/langchain4j/langchain4j/releases/tag/1.24.1">LangChain4j 1.24.1 Released</a> &mdash; a security and stability release: media given by URL is passed to the provider instead of downloaded, the Tika and PDFBox parsers cap extracted text, <code>SqlFilterParser</code> limits filter size, nesting and parse time, and the prompt injection guardrail avoids deep regex recursion; some of these limits are breaking changes</li>
         <li><time datetime="2026-11-27">Nov 27, 2026</time> <a href="https://github.com/langgraph4j/langgraph4j/releases/tag/v2.0.0-beta1">LangGraph4j 2.0.0-beta1 Released</a> &mdash; first beta of 2.0, which moves to a Java 21 baseline and async-generator 6.0.0, fixes resuming nested subgraphs, adds CORS support to the Jetty Studio, and updates to Spring AI 2.1.0 and LangChain4j 1.24.0</li>
         <li><time datetime="2026-11-27">Nov 27, 2026</time> <a href="https://foojay.io/today/building-token-budgets-for-spring-ai-the-problems-i-didnt-expect/">Building Token Budgets for Spring AI: The Problems I Didn't Expect</a> &mdash; Ujjwal Tiwari presents Token Allowance, a Spring Boot starter that enforces token and dollar budgets on Spring AI <code>ChatClient</code> calls per user, tenant and session, and explains checking budgets per model call, reserve-then-settle accounting, normalizing provider token usage and sharing state through Redis</li>

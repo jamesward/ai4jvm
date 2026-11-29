@@ -6,20 +6,20 @@
     <description>The curated guide to AI on the JVM — compare Java AI agent frameworks (Spring AI, LangChain4j, Koog), run LLMs locally, and find MCP tools and resources.</description>
     <language>en-us</language>
     <atom:link href="https://ai4jvm.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 28 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Spring AI Alibaba 2.1.0.1 Released</title>
+      <link>https://github.com/alibaba/spring-ai-alibaba/releases/tag/v2.1.0.1</link>
+      <guid isPermaLink="true">https://github.com/alibaba/spring-ai-alibaba/releases/tag/v2.1.0.1</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <description>adds Spring AI &lt;code&gt;DocumentRetriever&lt;/code&gt; support in Graph and ReactAgent, namespaced long-term memory with opt-in context budgets and compaction, durable handoffs and parallel Graph work with &lt;code&gt;forkState&lt;/code&gt;, typed &lt;code&gt;streamEvents&lt;/code&gt;, conditional tool approvals with &lt;code&gt;ToolPermissionPolicy&lt;/code&gt;, and managed checkpoint backends with a bridge that reads 2.1.0.0 checkpoints</description>
+    </item>
     <item>
       <title>Quarkus LangChain4j 2.0.0 Released</title>
       <link>https://github.com/quarkiverse/quarkus-langchain4j/releases/tag/2.0.0</link>
       <guid isPermaLink="true">https://github.com/quarkiverse/quarkus-langchain4j/releases/tag/2.0.0</guid>
       <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
       <description>the 2.0 GA release for Quarkus 4: since the release candidate, &lt;code&gt;@RegisterAiService&lt;/code&gt; classes are injectable CDI beans, Azure OpenAI v1 endpoints are supported for chat and embedding models, Ollama batches embedding segments into fewer requests, Mistral streaming reports tool calls, and Easy RAG dev mode works on Quarkus 4</description>
-    </item>
-    <item>
-      <title>Spring AI Alibaba 2.1.0.0 Released</title>
-      <link>https://github.com/alibaba/spring-ai-alibaba/releases/tag/v2.1.0.0</link>
-      <guid isPermaLink="true">https://github.com/alibaba/spring-ai-alibaba/releases/tag/v2.1.0.0</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <description>moves to Spring AI 2.1.0, Spring Boot 4.2.0 and MCP Java SDK 2.2.0, adds tool-call approval with resume from checkpoints and default per-tool and per-turn call limits in ReactAgent, and adds DashScope RAG, image, video and audio APIs to the Alibaba Cloud extensions</description>
     </item>
     <item>
       <title>LangChain4j 1.24.1 Released</title>
