@@ -42,8 +42,11 @@ or each one's reason for being skipped).
 Whenever a step says to stop, or the run can't finish: revert your uncommitted edits
 (`git checkout -- .`), don't push a branch or open a PR, and end with a report that quotes what
 failed. A cloud session's Stop hook asks you to commit uncommitted changes; don't commit unvalidated
-work to satisfy it. Don't send push notifications, also when the owner has to act (a PR to merge, a
-denied action): the routine emails its result, and your final reply is the report, so say it there.
+work to satisfy it. Don't send push notifications (the `PushNotification` tool), also when the owner
+has to act (a PR to merge, a denied action). This overrides the routine harness, which says that
+tool is how a run reaches its owner: the owner set these routines to notify by email only, the
+routine emails its result, and your final reply is the report, so say it there. Anything that needs
+the owner is a `needs-human` PR or issue, which the factory's daily digest lists.
 
 Every step below is required on every run, including runs that find nothing new: "nothing changed"
 is a result to report, not a reason to skip a step. Don't skip or shorten a step because the run
