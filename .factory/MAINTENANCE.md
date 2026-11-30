@@ -11,11 +11,20 @@ its diff: to see which files it changes, list only their names (`gh api
 `sbta.bat` run to tens of thousands of characters. If its CI failed, or it
 has no checks, add the `needs-human` label, say so in the report, and continue without it.
 
-Merging: in a cloud session, merge only with the GitHub tools' merge, `mcp__github__merge_pull_request`
-(load it with ToolSearch `select:mcp__github__merge_pull_request`). The auto mode classifier denies a
-merge through Bash (`gh api -X PUT .../pulls/<n>/merge`, "Merge Without Review"). If a merge is
-denied anyway, don't retry it another way: add the `needs-human` label, say so in the report, and go
-on with the rest of the run. A denied merge doesn't end the run; steps 8 and 9 still apply.
+Merging: in a cloud session, merge with the GitHub tools' merge, `mcp__github__merge_pull_request`
+(load it with ToolSearch `select:mcp__github__merge_pull_request`). If the session has no such tool
+(cloud sessions sometimes start without the built-in GitHub tools), merge through the REST API
+instead, as the routine's saved prompt allows: `gh api -X PUT 'repos/{owner}/{repo}/pulls/<n>/merge'
+-f merge_method=squash -f sha=<the head commit's full 40-character sha>`. Don't use `gh pr merge` or
+`gh pr`/`gh issue` subcommands in a cloud session: they use GraphQL, which the GitHub proxy rejects;
+use `gh api` REST calls. If a merge is denied anyway, don't retry it another way: add the
+`needs-human` label, say so in the report, and go on with the rest of the run. A denied merge
+doesn't end the run; steps 8 and 9 still apply.
+
+Branches: a cloud routine session names one branch for its work (`claude/<name>-<id>`), which holds
+the rolling PR. The routine's saved prompt also allows pushing the other `claude/` branches this
+Skill names for a separate PR in this repository (step 9's `claude/issue-<n>`, an alignment PR
+labeled `needs-human`), so open those PRs as the steps say. Push no other branch.
 
 The run isn't finished until the Maintenance Routine's step 8 ("Improve the factory") is done:
 every finding it lists needs a link to the PR or issue you opened or updated for it in another
@@ -33,8 +42,11 @@ or each one's reason for being skipped).
 Whenever a step says to stop, or the run can't finish: revert your uncommitted edits
 (`git checkout -- .`), don't push a branch or open a PR, and end with a report that quotes what
 failed. A cloud session's Stop hook asks you to commit uncommitted changes; don't commit unvalidated
-work to satisfy it. Don't send push notifications, also when the owner has to act (a PR to merge, a
-denied action): the routine emails its result, and your final reply is the report, so say it there.
+work to satisfy it. Don't send push notifications (the `PushNotification` tool), also when the owner
+has to act (a PR to merge, a denied action). This overrides the routine harness, which says that
+tool is how a run reaches its owner: the owner set these routines to notify by email only, the
+routine emails its result, and your final reply is the report, so say it there. Anything that needs
+the owner is a `needs-human` PR or issue, which the factory's daily digest lists.
 
 Every step below is required on every run, including runs that find nothing new: "nothing changed"
 is a result to report, not a reason to skip a step. Don't skip or shorten a step because the run
