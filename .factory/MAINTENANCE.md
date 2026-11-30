@@ -2,6 +2,40 @@
 
 If there are other open PRs for this work, update that PR instead of creating a new one.
 
+Before anything else, if an open PR from the branch `claude/factory-sync` (titled `Factory sync:`)
+exists, merge it once its CI checks have run and passed (squash, as "Merging" below says), then pull
+the default branch, so this run uses the synced files. It changes only factory-owned files, and the owner authorized these
+merges; the daily factory sync opens them without merging. Don't edit it, and you don't need to read
+its diff: to see which files it changes, list only their names (`gh api
+'repos/{owner}/{repo}/pulls/<n>/files' --jq '.[].filename'`), because the patches of `sbta` and
+`sbta.bat` run to tens of thousands of characters. If its CI failed, or it
+has no checks, add the `needs-human` label, say so in the report, and continue without it.
+
+Merging: in a cloud session, merge only with the GitHub tools' merge, `mcp__github__merge_pull_request`
+(load it with ToolSearch `select:mcp__github__merge_pull_request`). The auto mode classifier denies a
+merge through Bash (`gh api -X PUT .../pulls/<n>/merge`, "Merge Without Review"). If a merge is
+denied anyway, don't retry it another way: add the `needs-human` label, say so in the report, and go
+on with the rest of the run. A denied merge doesn't end the run; steps 8 and 9 still apply.
+
+The run isn't finished until the Maintenance Routine's step 8 ("Improve the factory") is done:
+every finding it lists needs a link to the PR or issue you opened or updated for it in another
+repo (`jamesward/skills`, `jamesward/projects`, or a managed tool's repo), attached with `add_repo`.
+"Not filed" isn't an allowed outcome; if filing fails, quote the error. Do it before merging. A
+filing failure doesn't block the merge: quote it in the report and merge as step 7 says. Do step 8
+while the rolling PR's CI runs, not after it: ending a turn to wait for CI doesn't finish the run,
+and when the CI result wakes the session, step 8 must be done before the final report.
+
+Merging the rolling PR doesn't end the run either: unless the run stopped, step 9 ("Work on open
+issues") comes next, also when the rolling PR had no changes. The final report needs an "Issues"
+line: each issue you worked on with its PR or comment, or "none eligible" with why (no open issues,
+or each one's reason for being skipped).
+
+Whenever a step says to stop, or the run can't finish: revert your uncommitted edits
+(`git checkout -- .`), don't push a branch or open a PR, and end with a report that quotes what
+failed. A cloud session's Stop hook asks you to commit uncommitted changes; don't commit unvalidated
+work to satisfy it. Don't send push notifications, also when the owner has to act (a PR to merge, a
+denied action): the routine emails its result, and your final reply is the report, so say it there.
+
 Every step below is required on every run, including runs that find nothing new: "nothing changed"
 is a result to report, not a reason to skip a step. Don't skip or shorten a step because the run
 looks quick, and don't call any step optional. The report (step 7) must show the outcome of every
@@ -89,9 +123,11 @@ nothing is not an action: even "waiting on the contributor" gets recorded.
   project you checked in the report:
   - **javadocs.dev** for the latest version:
     `curl -fsS --retry 5 --retry-delay 10 --retry-all-errors 'https://www.javadocs.dev/api/latest-version?groupId=<group>&artifactId=<artifact>&includePreReleases=true'`
-    (drop `includePreReleases` to get the latest stable version). It reads Maven Central's metadata, so it
-    gives the same versions as Maven Central without sending requests there. The API is described at
-    `https://www.javadocs.dev/openapi.json`.
+    and the same request without `includePreReleases` (the latest stable version). Make both calls for
+    every row and take the higher version: the two are cached separately, and the pre-release answer
+    has lagged a new stable release by hours (jamesward/javadoccentral#277). It reads Maven Central's
+    metadata, so it gives the same versions as Maven Central without sending requests there. The API
+    is described at `https://www.javadocs.dev/openapi.json`.
   - **`git ls-remote --tags --refs https://github.com/<repo>`** for the newest tags of a row whose
     Notes say it isn't on Maven Central or that GitHub and Maven Central disagree. It needs no
     API access and doesn't clone. Sort with `sort -V`; fetch the release page only for a new tag.
@@ -203,3 +239,4 @@ line per step, 1 to 6 and step 8; "skipped" isn't an allowed outcome:
 - anything merged, with its CI result;
 - anything that needs the maintainer;
 - step 8's findings, each with its link.
+- Issues (zen-of-projects step 9): each issue worked on, with its PR or comment, or "none eligible" with why.
