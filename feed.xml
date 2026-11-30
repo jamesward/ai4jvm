@@ -6,7 +6,35 @@
     <description>The curated guide to AI on the JVM — compare Java AI agent frameworks (Spring AI, LangChain4j, Koog), run LLMs locally, and find MCP tools and resources.</description>
     <language>en-us</language>
     <atom:link href="https://ai4jvm.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Koog 1.4.0 Released</title>
+      <link>https://github.com/JetBrains/koog/releases/tag/1.4.0</link>
+      <guid isPermaLink="true">https://github.com/JetBrains/koog/releases/tag/1.4.0</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>moves the Langfuse exporter to Langfuse v4 with complete span content and Gemini cached and thinking token costs, makes OpenTelemetry &lt;code&gt;invoke_agent&lt;/code&gt; spans report real responses and token usage, and turns calls to unregistered tools on Anthropic models into recoverable errors</description>
+    </item>
+    <item>
+      <title>From ChatMemory to the Session API in Spring AI 2.1</title>
+      <link>https://spring.io/blog/2026/11/30/spring-ai-chat-memory-to-session-api</link>
+      <guid isPermaLink="true">https://spring.io/blog/2026/11/30/spring-ai-chat-memory-to-session-api</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Christian Tzolov shows how to migrate from the deprecated &lt;code&gt;ChatMemory&lt;/code&gt; API to the Session API, which stores conversations as append-only event logs and builds model context from a view of them, covering compaction, recall, repository options and the behavior changes to check</description>
+    </item>
+    <item>
+      <title>Context compaction in Quarkus LangChain4j: eight strategies, one outage</title>
+      <link>https://quarkus.io/blog/context-compaction/</link>
+      <guid isPermaLink="true">https://quarkus.io/blog/context-compaction/</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Clement Escoffier introduces the experimental &lt;code&gt;context-compaction&lt;/code&gt; extension in Quarkus LangChain4j 2.0, which keeps the full history but sends the model a smaller view, and compares eight strategies, from message and token windows to rolling summaries, relevance and the default pipeline, on recall, token savings and latency</description>
+    </item>
+    <item>
+      <title>Foojay Podcast #106: Are We Still Writing Code? How AI Changes the Way Java Developers Work</title>
+      <link>https://foojay.io/today/foojay-podcast-106/</link>
+      <guid isPermaLink="true">https://foojay.io/today/foojay-podcast-106/</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>recorded at JFall, Frank Delporte talks with Adam Bien, Maaike van Putten, Sayf Jawad and Stéphane Philippart, with responses from Anton Arhipov, about code quality and guardrails, growing into senior roles, and the cost of AI tools</description>
+    </item>
     <item>
       <title>Spring AI Alibaba 2.1.0.1 Released</title>
       <link>https://github.com/alibaba/spring-ai-alibaba/releases/tag/v2.1.0.1</link>
@@ -99,6 +127,13 @@
       <description>adds messages to autonomous agents, an OpenAI provider for decision models, custom spans and log correlation in evaluators, workflow step names passed to the runtime, a TestKit setting to override single dependencies, and detection of duplicate component ids at compile time and startup</description>
     </item>
     <item>
+      <title>Quarkus Insights #269: AI-assisted migration tools for Quarkus</title>
+      <link>https://quarkus.io/blog/quarkus-insights-269-ai-assisted-migration-tools-for-quarkus/</link>
+      <guid isPermaLink="true">https://quarkus.io/blog/quarkus-insights-269-ai-assisted-migration-tools-for-quarkus/</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+      <description>how Quarkit pairs an agent skill with a deterministic MCP server of analyzers, reference mappings and validators to migrate Spring Boot applications to Quarkus with Claude Code, Codex or IBM Bob, and how a Quarkus-based Agent Client Protocol client tests the skills in CI</description>
+    </item>
+    <item>
       <title>InfoQ Java News Roundup</title>
       <link>https://www.infoq.com/news/2026/11/java-news-roundup-nov16-2026/</link>
       <guid isPermaLink="true">https://www.infoq.com/news/2026/11/java-news-roundup-nov16-2026/</guid>
@@ -169,13 +204,6 @@
       <description>updates dependencies including Jackson, JavaCV and Spark, and changes how model artifact metadata is handled</description>
     </item>
     <item>
-      <title>Quarkus Insights #268: Secure AI agents with Quarkus LangChain4j</title>
-      <link>https://quarkus.io/blog/quarkus-insights-268-secure-ai-agents-with-quarkus-langchain4j/</link>
-      <guid isPermaLink="true">https://quarkus.io/blog/quarkus-insights-268-secure-ai-agents-with-quarkus-langchain4j/</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Eric Deandrea, Willem Jan Glerum and Sergey Beryozkin secure Quarkus LangChain4j agents against the OWASP Top 10 for LLM Applications: input and output guardrails with canary tokens for prompt leakage, RFC 8693 token exchange instead of token passthrough to an MCP server, Keycloak step-up authentication for sensitive tools, and SPIFFE/SPIRE workload identities instead of static API keys for LLM providers</description>
-    </item>
-    <item>
       <title>AgentScope Java 2.0.5 Released</title>
       <link>https://github.com/agentscope-ai/agentscope-java/releases/tag/v2.0.5</link>
       <guid isPermaLink="true">https://github.com/agentscope-ai/agentscope-java/releases/tag/v2.0.5</guid>
@@ -244,13 +272,6 @@
       <guid isPermaLink="true">https://foojay.io/today/boxlang-ai-340-gateways-hitl-security/</guid>
       <pubDate>Fri, 25 Sep 2026 00:00:00 +0000</pubDate>
       <description>Luis Majano details platform gateways, a restructured Human-in-the-Loop subsystem with durable decisions and batched approvals, layered prompt-injection/data-loss security controls, and expanded AWS Bedrock support</description>
-    </item>
-    <item>
-      <title>Koog 1.3.0 Released</title>
-      <link>https://github.com/JetBrains/koog/releases/tag/1.3.0</link>
-      <guid isPermaLink="true">https://github.com/JetBrains/koog/releases/tag/1.3.0</guid>
-      <pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
-      <description>adds ready-made &lt;code&gt;LLModel&lt;/code&gt; definitions for the latest Anthropic, OpenAI, Google, Bedrock, DashScope, DeepSeek, Mistral, Ollama, and OpenRouter models, and fixes Google prompt-cache token accounting and Langfuse/Gemini trace display</description>
     </item>
     <item>
       <title>TypeSafe Jev Meets Apache Camel</title>
