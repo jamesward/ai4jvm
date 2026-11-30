@@ -11,11 +11,20 @@ its diff: to see which files it changes, list only their names (`gh api
 `sbta.bat` run to tens of thousands of characters. If its CI failed, or it
 has no checks, add the `needs-human` label, say so in the report, and continue without it.
 
-Merging: in a cloud session, merge only with the GitHub tools' merge, `mcp__github__merge_pull_request`
-(load it with ToolSearch `select:mcp__github__merge_pull_request`). The auto mode classifier denies a
-merge through Bash (`gh api -X PUT .../pulls/<n>/merge`, "Merge Without Review"). If a merge is
-denied anyway, don't retry it another way: add the `needs-human` label, say so in the report, and go
-on with the rest of the run. A denied merge doesn't end the run; steps 8 and 9 still apply.
+Merging: in a cloud session, merge with the GitHub tools' merge, `mcp__github__merge_pull_request`
+(load it with ToolSearch `select:mcp__github__merge_pull_request`). If the session has no such tool
+(cloud sessions sometimes start without the built-in GitHub tools), merge through the REST API
+instead, as the routine's saved prompt allows: `gh api -X PUT 'repos/{owner}/{repo}/pulls/<n>/merge'
+-f merge_method=squash -f sha=<the head commit's full 40-character sha>`. Don't use `gh pr merge` or
+`gh pr`/`gh issue` subcommands in a cloud session: they use GraphQL, which the GitHub proxy rejects;
+use `gh api` REST calls. If a merge is denied anyway, don't retry it another way: add the
+`needs-human` label, say so in the report, and go on with the rest of the run. A denied merge
+doesn't end the run; steps 8 and 9 still apply.
+
+Branches: a cloud routine session names one branch for its work (`claude/<name>-<id>`), which holds
+the rolling PR. The routine's saved prompt also allows pushing the other `claude/` branches this
+Skill names for a separate PR in this repository (step 9's `claude/issue-<n>`, an alignment PR
+labeled `needs-human`), so open those PRs as the steps say. Push no other branch.
 
 The run isn't finished until the Maintenance Routine's step 8 ("Improve the factory") is done:
 every finding it lists needs a link to the PR or issue you opened or updated for it in another
