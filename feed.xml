@@ -8,6 +8,34 @@
     <atom:link href="https://ai4jvm.com/feed.xml" rel="self" type="application/rss+xml"/>
     <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
     <item>
+      <title>OpenAI Java SDK 4.115.0 Released</title>
+      <link>https://github.com/openai/openai-java/releases/tag/v4.115.0</link>
+      <guid isPermaLink="true">https://github.com/openai/openai-java/releases/tag/v4.115.0</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>marks the Evals API and saved prompt references as deprecated</description>
+    </item>
+    <item>
+      <title>Anthropic Java SDK 3.15.0 Released</title>
+      <link>https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.15.0</link>
+      <guid isPermaLink="true">https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.15.0</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>adds Admin API error codes for unconfirmed API key requesters, cost report size limits and cleared user profiles, keeps large union deserializers within the JVM method size limit, and removes the retired Claude Sonnet 4.5 models</description>
+    </item>
+    <item>
+      <title>Google ADK for Java 1.16.0 Released</title>
+      <link>https://github.com/google/adk-java/releases/tag/v1.16.0</link>
+      <guid isPermaLink="true">https://github.com/google/adk-java/releases/tag/v1.16.0</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>adds chat and task agent modes for workflows, single-turn sub-agents callable as tools, run-time schema validation of node inputs, outputs and state writes, and model callbacks in live runs, plus adk-web 1.0.7 under &lt;code&gt;/dev/apps&lt;/code&gt; and streaming function-call fixes</description>
+    </item>
+    <item>
+      <title>ADK for Kotlin 1.7.0 Released</title>
+      <link>https://github.com/google/adk-kotlin/releases/tag/v1.7.0</link>
+      <guid isPermaLink="true">https://github.com/google/adk-kotlin/releases/tag/v1.7.0</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>adds prewarmed live connections and live support for workflow roots, a &lt;code&gt;BuiltInCodeExecutionTool&lt;/code&gt; for Gemini&amp;rsquo;s server-side code execution, and Java &lt;code&gt;FunctionNode&lt;/code&gt; bodies that can send events and run child nodes, and keeps credential secrets out of serialized events</description>
+    </item>
+    <item>
       <title>Koog 1.4.0 Released</title>
       <link>https://github.com/JetBrains/koog/releases/tag/1.4.0</link>
       <guid isPermaLink="true">https://github.com/JetBrains/koog/releases/tag/1.4.0</guid>
@@ -34,6 +62,13 @@
       <guid isPermaLink="true">https://foojay.io/today/foojay-podcast-106/</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <description>recorded at JFall, Frank Delporte talks with Adam Bien, Maaike van Putten, Sayf Jawad and Stéphane Philippart, with responses from Anton Arhipov, about code quality and guardrails, growing into senior roles, and the cost of AI tools</description>
+    </item>
+    <item>
+      <title>Transforming JVM Memory Troubleshooting: AI Agents and LangChain4j in Action</title>
+      <link>https://inside.java/2026/11/29/jvm-memory-debugging/</link>
+      <guid isPermaLink="true">https://inside.java/2026/11/29/jvm-memory-debugging/</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Poonam Parhar&amp;rsquo;s JavaOne 2026 session on analyzing heap dumps, GC logs and native memory tracking output for out-of-memory failures, and on using AI agents built with LangChain4j to speed up the analysis, correlate errors and suggest fixes</description>
     </item>
     <item>
       <title>Spring AI Alibaba 2.1.0.1 Released</title>
@@ -83,20 +118,6 @@
       <guid isPermaLink="true">https://inside.java/podcast/76/</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       <description>Lize Raes talks with Paul Sandoz, lead of Project Babylon, at JavaOne 2026 about adding AI features to existing applications, running Java code on GPUs, Java-native models, and longer-term plans for model training</description>
-    </item>
-    <item>
-      <title>OpenAI Java SDK 4.114.0 Released</title>
-      <link>https://github.com/openai/openai-java/releases/tag/v4.114.0</link>
-      <guid isPermaLink="true">https://github.com/openai/openai-java/releases/tag/v4.114.0</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <description>adds spend alerts and response compaction fields to the API and support for updating session vaults</description>
-    </item>
-    <item>
-      <title>Anthropic Java SDK 3.14.0 Released</title>
-      <link>https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.14.0</link>
-      <guid isPermaLink="true">https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.14.0</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <description>adds API support for compliance review cases, notices and items, Google-managed data controls for Google Cloud projects and user profiles, and a shorthand for a federation rule&amp;rsquo;s service account target</description>
     </item>
     <item>
       <title>TornadoVM 8.2.0 Released</title>
@@ -162,13 +183,6 @@
       <description>Vishnuvardhan Reddy Kaithapuram, who builds production AI agents at Amazon Advertising, shows how timeouts and retries make agent tool calls run twice, and how Java services keyed by logical-operation idempotency keys (stored in DynamoDB) and evaluation gates for playbook and tool changes prevent it</description>
     </item>
     <item>
-      <title>Google ADK for Java 1.15.0 Released</title>
-      <link>https://github.com/google/adk-java/releases/tag/v1.15.0</link>
-      <guid isPermaLink="true">https://github.com/google/adk-java/releases/tag/v1.15.0</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <description>adds typed &lt;code&gt;FunctionNode&lt;/code&gt; workflow steps with build-time port checks, a &lt;code&gt;ClassifierNode&lt;/code&gt; and &lt;code&gt;LlmClassifier&lt;/code&gt; for routing, single-turn &lt;code&gt;LlmAgent&lt;/code&gt; nodes, live runs through &lt;code&gt;runLive&lt;/code&gt;, and mid-run approval and input requests, plus A2A fixes and a dev server that listens on 127.0.0.1 by default</description>
-    </item>
-    <item>
       <title>Google Gen AI Java SDK 2.6.0 Released</title>
       <link>https://github.com/googleapis/java-genai/releases/tag/v2.6.0</link>
       <guid isPermaLink="true">https://github.com/googleapis/java-genai/releases/tag/v2.6.0</guid>
@@ -181,13 +195,6 @@
       <guid isPermaLink="true">https://quarkus.io/blog/ai-root-cause-analysis-deep-dive/</guid>
       <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
       <description>Ales Justin's follow-up to his Nov 10 introduction (two posts so far): how the open-source Quarkus app lets an LLM investigate OpenTelemetry traces, logs and metrics from a Grafana LGTM stack through LangChain4j &lt;code&gt;@RegisterAiService&lt;/code&gt; interfaces, filters telemetry to fit context limits, uses Quarkus Dev MCP for source examination and dashboards, and is evaluated with Toxiproxy chaos tests scored by an LLM-as-judge across OpenAI and Grok</description>
-    </item>
-    <item>
-      <title>ADK for Kotlin 1.6.0 Released</title>
-      <link>https://github.com/google/adk-kotlin/releases/tag/v1.6.0</link>
-      <guid isPermaLink="true">https://github.com/google/adk-kotlin/releases/tag/v1.6.0</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <description>adds live conversations (avatar configuration, non-blocking streaming tools and a &lt;code&gt;/run_live&lt;/code&gt; endpoint), credential services with PKCE sign-in, experimental classifier nodes for workflow routing, OpenTelemetry trace export, and A2A remote-agent fixes</description>
     </item>
     <item>
       <title>Helidon 4.5.7 Released</title>
