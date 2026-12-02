@@ -6,20 +6,20 @@
     <description>The curated guide to AI on the JVM — compare Java AI agent frameworks (Spring AI, LangChain4j, Koog), run LLMs locally, and find MCP tools and resources.</description>
     <language>en-us</language>
     <atom:link href="https://ai4jvm.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
     <item>
-      <title>OpenAI Java SDK 4.115.0 Released</title>
-      <link>https://github.com/openai/openai-java/releases/tag/v4.115.0</link>
-      <guid isPermaLink="true">https://github.com/openai/openai-java/releases/tag/v4.115.0</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <description>marks the Evals API and saved prompt references as deprecated</description>
+      <title>OpenAI Java SDK 4.116.0 Released</title>
+      <link>https://github.com/openai/openai-java/releases/tag/v4.116.0</link>
+      <guid isPermaLink="true">https://github.com/openai/openai-java/releases/tag/v4.116.0</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description>adds health alert rules and notification retrieval to the API, and updates the SDK examples to GPT-6.2 Sol</description>
     </item>
     <item>
-      <title>Anthropic Java SDK 3.15.0 Released</title>
-      <link>https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.15.0</link>
-      <guid isPermaLink="true">https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.15.0</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <description>adds Admin API error codes for unconfirmed API key requesters, cost report size limits and cleared user profiles, keeps large union deserializers within the JVM method size limit, and removes the retired Claude Sonnet 4.5 models</description>
+      <title>Anthropic Java SDK 3.16.0 Released</title>
+      <link>https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.16.0</link>
+      <guid isPermaLink="true">https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.16.0</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description>adds support for Claude Managed Agents on Amazon Bedrock and the &lt;code&gt;storage_not_ready&lt;/code&gt; error code, and derives the JSON schema of output and tool classes only once</description>
     </item>
     <item>
       <title>Google ADK for Java 1.16.0 Released</title>
@@ -391,13 +391,6 @@
       <guid isPermaLink="true">https://cloud.google.com/blog/topics/developers-practitioners/announcing-the-google-gen-ai-sdk-for-kotlin-10-idiomatic-multiplatform-access-to-gemini</guid>
       <pubDate>Thu, 03 Sep 2026 00:00:00 +0000</pubDate>
       <description>a Kotlin Multiplatform (JVM, Android) SDK for the Gemini Developer API and Gemini Enterprise Agent Platform, with coroutines-based streaming, multi-turn chat, automatic function calling, and the Live API, published to Maven Central</description>
-    </item>
-    <item>
-      <title>Observe Your Camel AI Routes with GenAI OpenTelemetry</title>
-      <link>https://camel.apache.org/blog/2026/09/camel-genai-observability-jbang/</link>
-      <guid isPermaLink="true">https://camel.apache.org/blog/2026/09/camel-genai-observability-jbang/</guid>
-      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
-      <description>introduces Camel's new GenAI observability feature, emitting OpenTelemetry spans and Micrometer metrics for LLM routes, demoed via the Camel CLI/JBang with Ollama</description>
     </item>
   </channel>
 </rss>

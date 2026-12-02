@@ -132,8 +132,8 @@ Note: No duplicates or overlapping items. Each of these gets at most one item, t
   foojay or InfoQ coverage): keep the most informative source.
 Note: Every item starts with its own date, the release's or the article's publication date as the page itself shows it, in the form `Nov 4, 2026`, then a colon and the link. The published item shows the same date.
 
-- Nov 30, 2026: https://github.com/openai/openai-java/releases/tag/v4.115.0
-- Nov 30, 2026: https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.15.0
+- Dec 1, 2026: https://github.com/openai/openai-java/releases/tag/v4.116.0
+- Dec 1, 2026: https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.16.0
 - Nov 30, 2026: https://github.com/google/adk-java/releases/tag/v1.16.0
 - Nov 30, 2026: https://github.com/google/adk-kotlin/releases/tag/v1.7.0
 - Nov 30, 2026: https://github.com/JetBrains/koog/releases/tag/1.4.0
@@ -187,7 +187,6 @@ Note: Every item starts with its own date, the release's or the article's public
 - Sep 3, 2026: https://foojay.io/today/did-your-ai-agent-run-the-debugger-one-jvm-bug-two-agent-runs/
 - Sep 3, 2026: https://foojay.io/today/building-an-agentic-warehouse-management-system-part-3-tools-decisions-and-actions/
 - Sep 3, 2026: https://cloud.google.com/blog/topics/developers-practitioners/announcing-the-google-gen-ai-sdk-for-kotlin-10-idiomatic-multiplatform-access-to-gemini
-- Sep 1, 2026: https://camel.apache.org/blog/2026/09/camel-genai-observability-jbang/
 
 ---
 
