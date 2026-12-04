@@ -134,8 +134,8 @@ Note: Every item starts with its own date, the release's or the article's public
 
 - Dec 3, 2026: https://spring.io/blog/2026/12/03/spring-ai-agent-announcement
 - Dec 3, 2026: https://github.com/openai/openai-java/releases/tag/v4.117.0
+- Dec 3, 2026: https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.17.0
 - Dec 2, 2026: https://github.com/googleapis/java-genai/releases/tag/v2.7.0
-- Dec 1, 2026: https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.16.0
 - Nov 30, 2026: https://github.com/google/adk-java/releases/tag/v1.16.0
 - Nov 30, 2026: https://github.com/google/adk-kotlin/releases/tag/v1.7.0
 - Nov 30, 2026: https://github.com/JetBrains/koog/releases/tag/1.4.0
