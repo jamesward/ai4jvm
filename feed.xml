@@ -22,18 +22,18 @@
       <description>adds an option to disable noise reduction in Realtime sessions and monthly spend limits on project API keys, and accepts explicit null values in nested structured output schemas</description>
     </item>
     <item>
+      <title>Anthropic Java SDK 3.17.0 Released</title>
+      <link>https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.17.0</link>
+      <guid isPermaLink="true">https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.17.0</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <description>adds the beta analytics list of projects and the &lt;code&gt;organization_url_fetch_disabled&lt;/code&gt; error code, hides secret values in &lt;code&gt;toString()&lt;/code&gt;, and makes connection error messages name the host, cause and timeout</description>
+    </item>
+    <item>
       <title>Google Gen AI Java SDK 2.7.0 Released</title>
       <link>https://github.com/googleapis/java-genai/releases/tag/v2.7.0</link>
       <guid isPermaLink="true">https://github.com/googleapis/java-genai/releases/tag/v2.7.0</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <description>adds streaming of function-call arguments, Agent Templates and an agents update operation, a system input step in the Interactions API, text normalization in &lt;code&gt;SpeechConfig&lt;/code&gt;, server-side tool invocations on the Gemini Enterprise API and &lt;code&gt;Client.isDefaultApiVersion()&lt;/code&gt;, and keeps &lt;code&gt;Candidate.finishMessage&lt;/code&gt; in Gemini Developer API responses</description>
-    </item>
-    <item>
-      <title>Anthropic Java SDK 3.16.0 Released</title>
-      <link>https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.16.0</link>
-      <guid isPermaLink="true">https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.16.0</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <description>adds support for Claude Managed Agents on Amazon Bedrock and the &lt;code&gt;storage_not_ready&lt;/code&gt; error code, and derives the JSON schema of output and tool classes only once</description>
     </item>
     <item>
       <title>Google ADK for Java 1.16.0 Released</title>
