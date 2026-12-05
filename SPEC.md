@@ -132,8 +132,10 @@ Note: No duplicates or overlapping items. Each of these gets at most one item, t
   foojay or InfoQ coverage): keep the most informative source.
 Note: Every item starts with its own date, the release's or the article's publication date as the page itself shows it, in the form `Nov 4, 2026`, then a colon and the link. The published item shows the same date.
 
+- Dec 5, 2026: https://github.com/openai/openai-java/releases/tag/v4.119.0
+- Dec 4, 2026: https://github.com/quarkiverse/quarkus-flow/releases/tag/1.5.0
+- Dec 4, 2026: https://github.com/langgraph4j/langgraph4j/releases/tag/v2.0.0-beta2
 - Dec 3, 2026: https://spring.io/blog/2026/12/03/spring-ai-agent-announcement
-- Dec 3, 2026: https://github.com/openai/openai-java/releases/tag/v4.117.0
 - Dec 3, 2026: https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.17.0
 - Dec 2, 2026: https://github.com/googleapis/java-genai/releases/tag/v2.7.0
 - Nov 30, 2026: https://github.com/google/adk-java/releases/tag/v1.16.0
@@ -146,7 +148,6 @@ Note: Every item starts with its own date, the release's or the article's public
 - Nov 29, 2026: https://github.com/alibaba/spring-ai-alibaba/releases/tag/v2.1.0.1
 - Nov 28, 2026: https://github.com/quarkiverse/quarkus-langchain4j/releases/tag/2.0.0
 - Nov 27, 2026: https://github.com/langchain4j/langchain4j/releases/tag/1.24.1
-- Nov 27, 2026: https://github.com/langgraph4j/langgraph4j/releases/tag/v2.0.0-beta1
 - Nov 27, 2026: https://foojay.io/today/building-token-budgets-for-spring-ai-the-problems-i-didnt-expect/
 - Nov 26, 2026: https://spring.io/blog/2026/11/26/spring-ai-decision-models-guardrails-judges
 - Nov 26, 2026: https://inside.java/podcast/76/
@@ -157,7 +158,6 @@ Note: Every item starts with its own date, the release's or the article's public
 - Nov 23, 2026: https://quarkus.io/blog/quarkus-insights-269-ai-assisted-migration-tools-for-quarkus/
 - Nov 23, 2026: https://www.infoq.com/news/2026/11/java-news-roundup-nov16-2026/
 - Nov 20, 2026: https://github.com/spring-projects/spring-ai/releases/tag/v2.1.0
-- Nov 20, 2026: https://github.com/quarkiverse/quarkus-flow/releases/tag/1.4.0
 - Nov 19, 2026: https://foojay.io/today/agent-tool-calls-run-twice/
 - Nov 17, 2026: https://quarkus.io/blog/ai-root-cause-analysis-deep-dive/
 - Nov 17, 2026: https://github.com/helidon-io/helidon/releases/tag/4.5.7
@@ -184,10 +184,6 @@ Note: Every item starts with its own date, the release's or the article's public
 - Sep 10, 2026: https://www.wildfly.org/news/2026/09/10/A2A-Jakarta-1-0-0-Final-is-released/
 - Sep 9, 2026: https://foojay.io/today/one-base-url-many-coding-agents-what-an-openai-compatible-gateway-looks-like-from-java-net-http/
 - Sep 8, 2026: https://foojay.io/today/debugging-is-invariant-discovery-what-one-kafka-session-taught-us-about-ai-agents/
-- Sep 4, 2026: https://foojay.io/today/from-spec-driven-development-to-living-specifications-in-java-projects/
-- Sep 3, 2026: https://foojay.io/today/did-your-ai-agent-run-the-debugger-one-jvm-bug-two-agent-runs/
-- Sep 3, 2026: https://foojay.io/today/building-an-agentic-warehouse-management-system-part-3-tools-decisions-and-actions/
-- Sep 3, 2026: https://cloud.google.com/blog/topics/developers-practitioners/announcing-the-google-gen-ai-sdk-for-kotlin-10-idiomatic-multiplatform-access-to-gemini
 
 ---
 
