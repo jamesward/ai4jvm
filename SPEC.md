@@ -637,6 +637,11 @@ Technologies that supercharge Java development when paired with AI code assistan
 - **Description:** Gives AI agents dependency intelligence from Maven Central — version lookup, upgrade comparisons, CVE and license health signals, and POM-aware resolution across Maven, Gradle, SBT, and Mill projects. Helps agents make safer automated dependency-upgrade decisions.
 - **Links:** [GitHub](https://github.com/arvindand/maven-tools-mcp)
 
+### Nanolog
+- **Badge:** Library
+- **Description:** Java 8+ logging library with an agent mode for tests and applications run by coding agents. It collapses repeated log entries, prints a run summary, and saves the full Nanolog log to disk. A Maven demo runs the same failing test with agent mode off and on.
+- **Links:** [GitHub](https://github.com/nanolaba/nanolog) · [Maven demo](https://github.com/nanolaba/nanolog#try-agent-mode-on-a-failing-test)
+
 ### JVM Pulse
 - **Badge:** Extension
 - **Description:** GitHub Copilot canvas extension that profiles a Java project's garbage collection and JFR telemetry — detects the build tool and JDK, runs a representative workload, and analyzes it with Microsoft's GCToolkit and the JDK `jfr` CLI. Surfaces throughput, pause times, heap usage, and allocation hot spots in an interactive dashboard, with an "Analyze with AI" hand-off into Copilot for tuning recommendations. Created by Bruno Borges. MIT license.
