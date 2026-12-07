@@ -6,20 +6,41 @@
     <description>The curated guide to AI on the JVM — compare Java AI agent frameworks (Spring AI, LangChain4j, Koog), run LLMs locally, and find MCP tools and resources.</description>
     <language>en-us</language>
     <atom:link href="https://ai4jvm.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
     <item>
-      <title>OpenAI Java SDK 4.119.0 Released</title>
-      <link>https://github.com/openai/openai-java/releases/tag/v4.119.0</link>
-      <guid isPermaLink="true">https://github.com/openai/openai-java/releases/tag/v4.119.0</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <description>groups Completions usage and costs by completion window in the usage API</description>
+      <title>ADK for Kotlin 2.0.0 Released</title>
+      <link>https://github.com/google/adk-kotlin/releases/tag/v2.0.0</link>
+      <guid isPermaLink="true">https://github.com/google/adk-kotlin/releases/tag/v2.0.0</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description>adds graph workflows that compose agents, typed Kotlin functions, tools and nested workflows with routing, parallel branches and loops, live workflows through &lt;code&gt;Runner.runLive&lt;/code&gt;, and per-node timeouts, retries and &lt;code&gt;requestInput&lt;/code&gt; pauses; &lt;code&gt;AgentLoader&lt;/code&gt; is removed in favor of &lt;code&gt;AppLoader&lt;/code&gt;</description>
     </item>
     <item>
-      <title>Quarkus Flow 1.5.0 Released</title>
-      <link>https://github.com/quarkiverse/quarkus-flow/releases/tag/1.5.0</link>
-      <guid isPermaLink="true">https://github.com/quarkiverse/quarkus-flow/releases/tag/1.5.0</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description>adds a &lt;code&gt;FlowAgentListener&lt;/code&gt; SPI that sees the requesting task&amp;rsquo;s context, Kubernetes ServiceAccount authentication for the runner, a new MCP server module and &lt;code&gt;workflowApplicationId&lt;/code&gt; on lifecycle events, and fixes restoring persisted JPA instances and enum and big-number types in the generated agentic input schema</description>
+      <title>AgentScope Java 2.1.0-beta2 Released</title>
+      <link>https://github.com/agentscope-ai/agentscope-java/releases/tag/v2.1.0-beta2</link>
+      <guid isPermaLink="true">https://github.com/agentscope-ai/agentscope-java/releases/tag/v2.1.0-beta2</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description>second beta of 2.1: durable execution that checkpoints a turn so another instance can resume it, a Super Agent pattern with a Router coordinating named Workers, per-call model selection and structured output with validation retries; A2A moves to protocol 1.0 and MCP integrations need SDK 2.0</description>
+    </item>
+    <item>
+      <title>OpenAI Java SDK 5.0.0 Released</title>
+      <link>https://github.com/openai/openai-java/releases/tag/v5.0.0</link>
+      <guid isPermaLink="true">https://github.com/openai/openai-java/releases/tag/v5.0.0</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <description>a new major version: callers must recompile, required getters return &lt;code&gt;Optional&lt;/code&gt; (use &lt;code&gt;idOrThrow()&lt;/code&gt; and friends), the Assistants, Threads, Videos and Evals bindings are removed in favor of Responses and Conversations, and Kotlin consumers need Kotlin 2.3 or later</description>
+    </item>
+    <item>
+      <title>Quarkus Flow 2.0.0-CR1 Released</title>
+      <link>https://github.com/quarkiverse/quarkus-flow/releases/tag/2.0.0-CR1</link>
+      <guid isPermaLink="true">https://github.com/quarkiverse/quarkus-flow/releases/tag/2.0.0-CR1</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <description>first release candidate of 2.0: migrates to workflow SDK 8, whose packages move to &lt;code&gt;cloud.openworkflow&lt;/code&gt;, alongside Quarkus 4 and a Java 21 baseline</description>
+    </item>
+    <item>
+      <title>Embabel Agent 1.5.5 Released</title>
+      <link>https://github.com/embabel/embabel-agent/releases/tag/v1.5.5</link>
+      <guid isPermaLink="true">https://github.com/embabel/embabel-agent/releases/tag/v1.5.5</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <description>serves the agent card at the A2A 0.3 path and adds task lookup and cancellation, adds GPT-6 variants and Gemini 4 models, counts Anthropic prompt-cache and Gemini thinking tokens in usage, cost and budgets, passes reasoning effort to OpenAI, Claude and Gemini, and adds a confirmation-guarded tool</description>
     </item>
     <item>
       <title>LangGraph4j 2.0.0-beta2 Released</title>
@@ -55,13 +76,6 @@
       <guid isPermaLink="true">https://github.com/google/adk-java/releases/tag/v1.16.0</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <description>adds chat and task agent modes for workflows, single-turn sub-agents callable as tools, run-time schema validation of node inputs, outputs and state writes, and model callbacks in live runs, plus adk-web 1.0.7 under &lt;code&gt;/dev/apps&lt;/code&gt; and streaming function-call fixes</description>
-    </item>
-    <item>
-      <title>ADK for Kotlin 1.7.0 Released</title>
-      <link>https://github.com/google/adk-kotlin/releases/tag/v1.7.0</link>
-      <guid isPermaLink="true">https://github.com/google/adk-kotlin/releases/tag/v1.7.0</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <description>adds prewarmed live connections and live support for workflow roots, a &lt;code&gt;BuiltInCodeExecutionTool&lt;/code&gt; for Gemini&amp;rsquo;s server-side code execution, and Java &lt;code&gt;FunctionNode&lt;/code&gt; bodies that can send events and run child nodes, and keeps credential secrets out of serialized events</description>
     </item>
     <item>
       <title>Koog 1.4.0 Released</title>
@@ -218,13 +232,6 @@
       <description>updates dependencies including Jackson, JavaCV and Spark, and changes how model artifact metadata is handled</description>
     </item>
     <item>
-      <title>AgentScope Java 2.0.5 Released</title>
-      <link>https://github.com/agentscope-ai/agentscope-java/releases/tag/v2.0.5</link>
-      <guid isPermaLink="true">https://github.com/agentscope-ai/agentscope-java/releases/tag/v2.0.5</guid>
-      <pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
-      <description>a maintenance release for the 2.0.x line: new defaults for the Anthropic and Gemini models, stricter &lt;code&gt;@Tool(strict = true)&lt;/code&gt; argument checks, and fixes for state persistence, cancellation, context compaction and sandboxes; existing PostgreSQL, H2 and MySQL tables need a manual migration</description>
-    </item>
-    <item>
       <title>MCP Java SDK 2.2.0 Released</title>
       <link>https://github.com/modelcontextprotocol/java-sdk/releases/tag/v2.2.0</link>
       <guid isPermaLink="true">https://github.com/modelcontextprotocol/java-sdk/releases/tag/v2.2.0</guid>
@@ -265,13 +272,6 @@
       <guid isPermaLink="true">https://quarkus.io/blog/agentic-pr-reviewer/</guid>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
       <description>Mario Fusco builds a Quarkus LangChain4j agentic app that reviews a GitHub pull request with routing, debate, voting, reflection and human-in-the-loop patterns, producing a scored report; reviewing a 2,900-line PR cost $0.45</description>
-    </item>
-    <item>
-      <title>Embabel Agent 1.5.4 Released</title>
-      <link>https://github.com/embabel/embabel-agent/releases/tag/v1.5.4</link>
-      <guid isPermaLink="true">https://github.com/embabel/embabel-agent/releases/tag/v1.5.4</guid>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
-      <description>adds typed decision specs with LLM-backed decision and classification services, Cloudflare Workers AI as a provider, native thinking support for Claude 5.x, GPT-6 models in the OpenAI catalog, and an upgrade to Spring Shell 4</description>
     </item>
     <item>
       <title>One Database, Two Models</title>
