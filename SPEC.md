@@ -132,14 +132,16 @@ Note: No duplicates or overlapping items. Each of these gets at most one item, t
   foojay or InfoQ coverage): keep the most informative source.
 Note: Every item starts with its own date, the release's or the article's publication date as the page itself shows it, in the form `Nov 4, 2026`, then a colon and the link. The published item shows the same date.
 
-- Dec 5, 2026: https://github.com/openai/openai-java/releases/tag/v4.119.0
-- Dec 4, 2026: https://github.com/quarkiverse/quarkus-flow/releases/tag/1.5.0
+- Dec 7, 2026: https://github.com/google/adk-kotlin/releases/tag/v2.0.0
+- Dec 7, 2026: https://github.com/agentscope-ai/agentscope-java/releases/tag/v2.1.0-beta2
+- Dec 6, 2026: https://github.com/openai/openai-java/releases/tag/v5.0.0
+- Dec 6, 2026: https://github.com/quarkiverse/quarkus-flow/releases/tag/2.0.0-CR1
+- Dec 6, 2026: https://github.com/embabel/embabel-agent/releases/tag/v1.5.5
 - Dec 4, 2026: https://github.com/langgraph4j/langgraph4j/releases/tag/v2.0.0-beta2
 - Dec 3, 2026: https://spring.io/blog/2026/12/03/spring-ai-agent-announcement
 - Dec 3, 2026: https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.17.0
 - Dec 2, 2026: https://github.com/googleapis/java-genai/releases/tag/v2.7.0
 - Nov 30, 2026: https://github.com/google/adk-java/releases/tag/v1.16.0
-- Nov 30, 2026: https://github.com/google/adk-kotlin/releases/tag/v1.7.0
 - Nov 30, 2026: https://github.com/JetBrains/koog/releases/tag/1.4.0
 - Nov 30, 2026: https://spring.io/blog/2026/11/30/spring-ai-chat-memory-to-session-api
 - Nov 30, 2026: https://quarkus.io/blog/context-compaction/
@@ -162,14 +164,12 @@ Note: Every item starts with its own date, the release's or the article's public
 - Nov 17, 2026: https://quarkus.io/blog/ai-root-cause-analysis-deep-dive/
 - Nov 17, 2026: https://github.com/helidon-io/helidon/releases/tag/4.5.7
 - Nov 16, 2026: https://github.com/deepjavalibrary/djl/releases/tag/v0.40.0
-- Nov 14, 2026: https://github.com/agentscope-ai/agentscope-java/releases/tag/v2.0.5
 - Nov 13, 2026: https://github.com/modelcontextprotocol/java-sdk/releases/tag/v2.2.0
 - Nov 11, 2026: https://github.com/micronaut-projects/micronaut-langchain4j/releases/tag/v2.4.0
 - Nov 11, 2026: https://foojay.io/today/java-ai-agent-mysql-rest-service-cancellations/
 - Nov 9, 2026: https://github.com/a2aproject/a2a-java/releases/tag/v1.5.1.Final
 - Nov 8, 2026: https://inside.java/2026/11/08/devoxxbelgium-java-next-programming-models/
 - Nov 4, 2026: https://quarkus.io/blog/agentic-pr-reviewer/
-- Oct 28, 2026: https://github.com/embabel/embabel-agent/releases/tag/v1.5.4
 - Sep 26, 2026: https://foojay.io/today/one-database-two-models-mysql-json-duality-views-java/
 - Sep 25, 2026: https://foojay.io/today/boxlang-ai-340-gateways-hitl-security/
 - Sep 24, 2026: https://camel.apache.org/blog/2026/09/semantic-evaluation-system-one/
