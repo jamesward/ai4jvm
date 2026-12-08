@@ -156,7 +156,8 @@ nothing is not an action: even "waiting on the contributor" gets recorded.
     (`<release>` and `<lastUpdated>`). Maven Central rate-limits cloud sessions with HTTP 429; the
     retries cover that, and fetching it only for new versions keeps the request count low.
     Under load it can also answer 404 for metadata that exists, even after the retries; a single
-    request a minute later usually succeeds. For a new version's date,
+    request a minute later usually succeeds. The same holds for a 429 that outlasts the retries:
+    one more request a minute later, with `--retry 3 --retry-delay 20`, usually succeeds. For a new version's date,
     `curl -fsSI https://repo.maven.apache.org/maven2/<group path>/<artifact>/<version>/<artifact>-<version>.pom`
     (its `Last-Modified` header) works too.
   - **WebFetch** of `https://github.com/<repo>/releases` or `.../releases/tag/<tag>` for the
@@ -196,7 +197,9 @@ nothing is not an action: even "waiting on the contributor" gets recorded.
   left out, even when its version number is higher.
 - **Dates:** every news item carries its own date, as `SPEC.md`'s News notes say: the release's or
   article's publication date taken from the fetched page (for a GitHub release, its published
-  date; Maven Central's `<lastUpdated>` confirms the year), never the date you found it. In the
+  date; Maven Central's `<lastUpdated>` confirms the year), never the date you found it.
+  When Maven Central rate-limits the lookup, a release-please changelog heading in the release
+  notes (`## [x.y.z](...) (YYYY-MM-DD)`) confirms the year too. In the
   published files the date leads the item: `<time datetime="2026-11-04">Nov 4, 2026</time>` in
   `index.html`, `Nov 4, 2026: ` in `llms-full.txt`. `check-site.py` checks the format, the order
   and that `SPEC.md` and `index.html` agree. Keep the list ordered by these dates. If a page
@@ -216,7 +219,8 @@ nothing is not an action: even "waiting on the contributor" gets recorded.
 - **Agent readiness:** scan the public site with
   `curl -s -X POST https://isitagentready.com/api/scan -H 'Content-Type: application/json' -d '{"url":"https://ai4jvm.com"}'`
   (pre-approved in `.claude/settings.json`; it only sends the site's public URL). Report the level and
-  the failing checks, and fix what applies. Skip auth-related checks; the site is public.
+  the failing checks, and fix what applies. `AGENTS.md` "Agent readiness" lists the accepted
+  failures; report those as known and call out any failure outside the list. Skip auth-related checks; the site is public.
 - **Performance:** run Lighthouse with the recipe in `zen-of-websites` "Checks" (the image's Chromium,
   `lh`, the baseline on a worktree of `main`, the noise rule). Check `/`. Fix regressions
   caused by this run's changes, and fix cheap improvements. Report the four scores for this run and the
