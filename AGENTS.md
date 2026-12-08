@@ -9,6 +9,9 @@ only site-specific facts. The maintenance routine is `.factory/MAINTENANCE.md`.
 
 `SPEC.md` is the source of truth for all site content and structure. When updating the site:
 
+News is the exception: `SPEC.md` lists each item's date and URL only. Its title and one-line summary
+are written from the fetched page directly into `index.html` and `llms-full.txt` (the same text in both).
+
 1. Update `SPEC.md` first with the new content, links, and descriptions
 2. Then regenerate the published files from it:
    - `index.html`: the page itself
@@ -53,16 +56,16 @@ resolving, find the new ones in the project's README or release notes and fix th
 | MCP Java SDK | `io.modelcontextprotocol.sdk:mcp` | `modelcontextprotocol/java-sdk` | |
 | A2A Java SDK | `org.a2aproject.sdk:a2a-java-sdk-client` | `a2aproject/a2a-java` | Not `io.github.a2asdk`, which stopped at 1.0.0.Alpha3 |
 | Koog (JetBrains) | `ai.koog:koog-agents-jvm` | `JetBrains/koog` | |
-| AgentScope Java | `io.agentscope:agentscope-core` | `agentscope-ai/agentscope-java` | `2.1.0-BETA1` (Oct 8, 2026) predates the stable 2.0.5, so it gets no News item; compare the stable version |
+| AgentScope Java | `io.agentscope:agentscope-core` | `agentscope-ai/agentscope-java` | Pre-release tags change case (`v2.1.0-BETA1`, `v2.1.0-beta2`). A beta gets a News item only if it was published after the latest stable release (`2.1.0-beta2`, Dec 7, 2026, does) |
 | LangGraph4j | `org.bsc.langgraph4j:langgraph4j-core` | `langgraph4j/langgraph4j` | Maintains 1.8.x and 1.9.x; GitHub's "Latest" can be the older line. Maven Central can lag GitHub releases by days: also check the releases page, and take the year from the tag |
 | Spring AI Alibaba | `com.alibaba.cloud.ai:spring-ai-alibaba-agent-framework` | `alibaba/spring-ai-alibaba` | Maven Central has builds with no GitHub release or tag (`1.1.2.4-security-fix`, Sep 16, 2026). These get no News item. Use the newest GitHub release |
-| Semantic Kernel (Java) | `com.microsoft.semantic-kernel:semantickernel-api` | `microsoft/semantic-kernel-java` | GitHub releases lag Maven Central; tags are `java-<version>` |
+| Semantic Kernel (Java) | `com.microsoft.semantic-kernel:semantickernel-api` | `microsoft/semantic-kernel-java` | GitHub releases lag Maven Central; tags are `java-<version>`. `1.5.0` (Apr 23, 2026, Maven Central) has no tag or release |
 | Akka Agents | none on Maven Central | `akka/akka-sdk` | `io.akka:akka-javasdk` is only on `repo.akka.io`, which needs a token; use GitHub releases |
 | Anthropic Java SDK | `com.anthropic:anthropic-java` | `anthropics/anthropic-sdk-java` | |
 | OpenAI Java SDK | `com.openai:openai-java` | `openai/openai-java` | |
 | Google Gen AI Java SDK | `com.google.genai:google-genai` | `googleapis/java-genai` | |
 | TornadoVM | `io.github.beehive-lab:tornado-api` | `beehive-lab/TornadoVM` | Versions carry a JDK suffix (`8.1.0-jdk22plus` is tag `v8.1.0`) |
-| Deep Java Library (DJL) | `ai.djl:api` | `deepjavalibrary/djl` | GitHub releases can lag Maven Central |
+| Deep Java Library (DJL) | `ai.djl:api` | `deepjavalibrary/djl` | GitHub releases can lag Maven Central: a version with no GitHub tag or release yet gets no News item until the release page exists |
 
 ## Publishing
 
@@ -73,6 +76,14 @@ resolving, find the new ones in the project's README or release notes and fix th
   `CONTRIBUTING.md`, regenerates the site, and merges or escalates (see `.factory/MAINTENANCE.md`).
   There are no slash-command workflows any more. Maintainer comments such as `/review`, `/regen` or
   `/update` are handled on the next routine run.
+
+## Agent readiness
+
+isitagentready level 2 (Bot-Aware) is the expected result. These failing checks are accepted. The routine reports only failures outside this list:
+linkHeaders and markdownNegotiation (they need CloudFront changes in `jamesward/domains`), dnsAid (DNS),
+searchForAgents, apiCatalog, mcpServerCard, a2aAgentCard, agentSkills, webMcp, ard, personalAgentProtocol
+(the site has nothing to advertise), and the auth checks (oauthDiscovery, oauthProtectedResource, authMd).
+webMcp's result flips between runs with no site change; treat a pass or a fail as expected.
 
 ## Exceptions to zen-of-projects
 
