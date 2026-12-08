@@ -6,7 +6,14 @@
     <description>The curated guide to AI on the JVM — compare Java AI agent frameworks (Spring AI, LangChain4j, Koog), run LLMs locally, and find MCP tools and resources.</description>
     <language>en-us</language>
     <atom:link href="https://ai4jvm.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Google Gen AI Java SDK 2.8.0 Released</title>
+      <link>https://github.com/googleapis/java-genai/releases/tag/v2.8.0</link>
+      <guid isPermaLink="true">https://github.com/googleapis/java-genai/releases/tag/v2.8.0</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>adds image background and task options and image metadata, image config, metadata and citation fields in the Interactions API, and request-object overloads that deprecate positional ones, and exposes &lt;code&gt;service_tier&lt;/code&gt; in usage metadata</description>
+    </item>
     <item>
       <title>ADK for Kotlin 2.0.0 Released</title>
       <link>https://github.com/google/adk-kotlin/releases/tag/v2.0.0</link>
@@ -20,6 +27,20 @@
       <guid isPermaLink="true">https://github.com/agentscope-ai/agentscope-java/releases/tag/v2.1.0-beta2</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <description>second beta of 2.1: durable execution that checkpoints a turn so another instance can resume it, a Super Agent pattern with a Router coordinating named Workers, per-call model selection and structured output with validation retries; A2A moves to protocol 1.0 and MCP integrations need SDK 2.0</description>
+    </item>
+    <item>
+      <title>Anthropic Java SDK 3.18.0 Released</title>
+      <link>https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.18.0</link>
+      <guid isPermaLink="true">https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.18.0</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description>retries when the connection drops part-way through a response (which can resend a POST; disable with &lt;code&gt;maxRetries(0)&lt;/code&gt;), throws &lt;code&gt;AnthropicIoException&lt;/code&gt; for dropped connections, keeps base URL passwords out of logs, and adds policy attestations and eligibility lists to beta user profiles</description>
+    </item>
+    <item>
+      <title>Deep Java Library 0.41.0 Released</title>
+      <link>https://github.com/deepjavalibrary/djl/releases/tag/v0.41.0</link>
+      <guid isPermaLink="true">https://github.com/deepjavalibrary/djl/releases/tag/v0.41.0</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description>fixes biased shuffling in &lt;code&gt;RandomSampler&lt;/code&gt;, reversed gradients in sigmoid binary cross-entropy loss and PyTorch complex64 tensor creation, and stops model-metadata keys from becoming RPC headers</description>
     </item>
     <item>
       <title>OpenAI Java SDK 5.0.0 Released</title>
@@ -55,20 +76,6 @@
       <guid isPermaLink="true">https://spring.io/blog/2026/12/03/spring-ai-agent-announcement</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <description>S&amp;eacute;bastien Deleuze announces Spring AI Agent 0.8.0, a new project incubating in &lt;code&gt;spring-projects-experimental&lt;/code&gt; that builds on Spring AI 2.1 with an &lt;code&gt;Agent&amp;lt;I, O&amp;gt;&lt;/code&gt; abstraction, graph-based agent composition, durability and A2A support, planned to merge into Spring AI 3.0 in May 2027</description>
-    </item>
-    <item>
-      <title>Anthropic Java SDK 3.17.0 Released</title>
-      <link>https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.17.0</link>
-      <guid isPermaLink="true">https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.17.0</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <description>adds the beta analytics list of projects and the &lt;code&gt;organization_url_fetch_disabled&lt;/code&gt; error code, hides secret values in &lt;code&gt;toString()&lt;/code&gt;, and makes connection error messages name the host, cause and timeout</description>
-    </item>
-    <item>
-      <title>Google Gen AI Java SDK 2.7.0 Released</title>
-      <link>https://github.com/googleapis/java-genai/releases/tag/v2.7.0</link>
-      <guid isPermaLink="true">https://github.com/googleapis/java-genai/releases/tag/v2.7.0</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <description>adds streaming of function-call arguments, Agent Templates and an agents update operation, a system input step in the Interactions API, text normalization in &lt;code&gt;SpeechConfig&lt;/code&gt;, server-side tool invocations on the Gemini Enterprise API and &lt;code&gt;Client.isDefaultApiVersion()&lt;/code&gt;, and keeps &lt;code&gt;Candidate.finishMessage&lt;/code&gt; in Gemini Developer API responses</description>
     </item>
     <item>
       <title>Google ADK for Java 1.16.0 Released</title>
@@ -223,13 +230,6 @@
       <guid isPermaLink="true">https://github.com/helidon-io/helidon/releases/tag/4.5.7</guid>
       <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
       <description>a Helidon 4 bug-fix release, recommended for all Helidon 4 users, that also ships the Helidon LangChain4j integration at 4.5.7; requires Java 21, with Java 25 recommended</description>
-    </item>
-    <item>
-      <title>Deep Java Library 0.40.0 Released</title>
-      <link>https://github.com/deepjavalibrary/djl/releases/tag/v0.40.0</link>
-      <guid isPermaLink="true">https://github.com/deepjavalibrary/djl/releases/tag/v0.40.0</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-      <description>updates dependencies including Jackson, JavaCV and Spark, and changes how model artifact metadata is handled</description>
     </item>
     <item>
       <title>MCP Java SDK 2.2.0 Released</title>
