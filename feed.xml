@@ -6,7 +6,14 @@
     <description>The curated guide to AI on the JVM — compare Java AI agent frameworks (Spring AI, LangChain4j, Koog), run LLMs locally, and find MCP tools and resources.</description>
     <language>en-us</language>
     <atom:link href="https://ai4jvm.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>You Don't Need Python to Add AI to Your Java App</title>
+      <link>https://foojay.io/today/you-dont-need-python-for-ai-in-java/</link>
+      <guid isPermaLink="true">https://foojay.io/today/you-dont-need-python-for-ai-in-java/</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Somil Garg adds semantic job search, LLM-generated match explanations and a CI search-evaluation pipeline to a Spring Boot job portal with Spring AI &lt;code&gt;ChatClient&lt;/code&gt;, Gemini and pgvector or TiDB vector search, and explains where Python still fits better: model training, research and data science</description>
+    </item>
     <item>
       <title>Google Gen AI Java SDK 2.8.0 Released</title>
       <link>https://github.com/googleapis/java-genai/releases/tag/v2.8.0</link>

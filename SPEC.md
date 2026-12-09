@@ -132,6 +132,7 @@ Note: No duplicates or overlapping items. Each of these gets at most one item, t
   foojay or InfoQ coverage): keep the most informative source.
 Note: Every item starts with its own date, the release's or the article's publication date as the page itself shows it, in the form `Nov 4, 2026`, then a colon and the link. The published item shows the same date.
 
+- Dec 9, 2026: https://foojay.io/today/you-dont-need-python-for-ai-in-java/
 - Dec 8, 2026: https://github.com/googleapis/java-genai/releases/tag/v2.8.0
 - Dec 7, 2026: https://github.com/google/adk-kotlin/releases/tag/v2.0.0
 - Dec 7, 2026: https://github.com/agentscope-ai/agentscope-java/releases/tag/v2.1.0-beta2
