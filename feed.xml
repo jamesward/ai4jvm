@@ -6,7 +6,35 @@
     <description>The curated guide to AI on the JVM — compare Java AI agent frameworks (Spring AI, LangChain4j, Koog), run LLMs locally, and find MCP tools and resources.</description>
     <language>en-us</language>
     <atom:link href="https://ai4jvm.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>LangChain4j 1.25.0 Released</title>
+      <link>https://github.com/langchain4j/langchain4j/releases/tag/1.25.0</link>
+      <guid isPermaLink="true">https://github.com/langchain4j/langchain4j/releases/tag/1.25.0</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>adds tool call approval and policies to AI Services, input and output guardrails for tool calls, and an &lt;code&gt;McpTransportCustomizer&lt;/code&gt; hook for customizing MCP transports</description>
+    </item>
+    <item>
+      <title>TornadoVM 8.3.0 Released</title>
+      <link>https://github.com/beehive-lab/TornadoVM/releases/tag/v8.3.0</link>
+      <guid isPermaLink="true">https://github.com/beehive-lab/TornadoVM/releases/tag/v8.3.0</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>adds TF32 tensor-core MMA and matrix fragments to &lt;code&gt;KernelContext&lt;/code&gt;, float and 16-bit &lt;code&gt;cp.async&lt;/code&gt; copies, a strict FP32 switch for cuDNN convolutions, and publishes the HIP driver for AMD GPUs to Maven Central</description>
+    </item>
+    <item>
+      <title>Anthropic Java SDK 3.19.0 Released</title>
+      <link>https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.19.0</link>
+      <guid isPermaLink="true">https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.19.0</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>adds async tools and Managed Agents custom tool policies, Admin API endpoints for connectors and the IP allowlist, aborts the HTTP request when its future is canceled, and stops cutting off healthy streams after 10 minutes</description>
+    </item>
+    <item>
+      <title>OpenAI Java SDK 5.0.1 Released</title>
+      <link>https://github.com/openai/openai-java/releases/tag/v5.0.1</link>
+      <guid isPermaLink="true">https://github.com/openai/openai-java/releases/tag/v5.0.1</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>a patch release that keeps the SDK version number in repackaged JAR files and corrects the examples in the Java SDK v5 docs</description>
+    </item>
     <item>
       <title>You Don't Need Python to Add AI to Your Java App</title>
       <link>https://foojay.io/today/you-dont-need-python-for-ai-in-java/</link>
@@ -36,25 +64,11 @@
       <description>second beta of 2.1: durable execution that checkpoints a turn so another instance can resume it, a Super Agent pattern with a Router coordinating named Workers, per-call model selection and structured output with validation retries; A2A moves to protocol 1.0 and MCP integrations need SDK 2.0</description>
     </item>
     <item>
-      <title>Anthropic Java SDK 3.18.0 Released</title>
-      <link>https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.18.0</link>
-      <guid isPermaLink="true">https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.18.0</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>retries when the connection drops part-way through a response (which can resend a POST; disable with &lt;code&gt;maxRetries(0)&lt;/code&gt;), throws &lt;code&gt;AnthropicIoException&lt;/code&gt; for dropped connections, keeps base URL passwords out of logs, and adds policy attestations and eligibility lists to beta user profiles</description>
-    </item>
-    <item>
       <title>Deep Java Library 0.41.0 Released</title>
       <link>https://github.com/deepjavalibrary/djl/releases/tag/v0.41.0</link>
       <guid isPermaLink="true">https://github.com/deepjavalibrary/djl/releases/tag/v0.41.0</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <description>fixes biased shuffling in &lt;code&gt;RandomSampler&lt;/code&gt;, reversed gradients in sigmoid binary cross-entropy loss and PyTorch complex64 tensor creation, and stops model-metadata keys from becoming RPC headers</description>
-    </item>
-    <item>
-      <title>OpenAI Java SDK 5.0.0 Released</title>
-      <link>https://github.com/openai/openai-java/releases/tag/v5.0.0</link>
-      <guid isPermaLink="true">https://github.com/openai/openai-java/releases/tag/v5.0.0</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-      <description>a new major version: callers must recompile, required getters return &lt;code&gt;Optional&lt;/code&gt; (use &lt;code&gt;idOrThrow()&lt;/code&gt; and friends), the Assistants, Threads, Videos and Evals bindings are removed in favor of Responses and Conversations, and Kotlin consumers need Kotlin 2.3 or later</description>
     </item>
     <item>
       <title>Quarkus Flow 2.0.0-CR1 Released</title>
@@ -141,13 +155,6 @@
       <description>the 2.0 GA release for Quarkus 4: since the release candidate, &lt;code&gt;@RegisterAiService&lt;/code&gt; classes are injectable CDI beans, Azure OpenAI v1 endpoints are supported for chat and embedding models, Ollama batches embedding segments into fewer requests, Mistral streaming reports tool calls, and Easy RAG dev mode works on Quarkus 4</description>
     </item>
     <item>
-      <title>LangChain4j 1.24.1 Released</title>
-      <link>https://github.com/langchain4j/langchain4j/releases/tag/1.24.1</link>
-      <guid isPermaLink="true">https://github.com/langchain4j/langchain4j/releases/tag/1.24.1</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <description>a security and stability release: media given by URL is passed to the provider instead of downloaded, the Tika and PDFBox parsers cap extracted text, &lt;code&gt;SqlFilterParser&lt;/code&gt; limits filter size, nesting and parse time, and the prompt injection guardrail avoids deep regex recursion; some of these limits are breaking changes</description>
-    </item>
-    <item>
       <title>Building Token Budgets for Spring AI: The Problems I Didn't Expect</title>
       <link>https://foojay.io/today/building-token-budgets-for-spring-ai-the-problems-i-didnt-expect/</link>
       <guid isPermaLink="true">https://foojay.io/today/building-token-budgets-for-spring-ai-the-problems-i-didnt-expect/</guid>
@@ -167,13 +174,6 @@
       <guid isPermaLink="true">https://inside.java/podcast/76/</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       <description>Lize Raes talks with Paul Sandoz, lead of Project Babylon, at JavaOne 2026 about adding AI features to existing applications, running Java code on GPUs, Java-native models, and longer-term plans for model training</description>
-    </item>
-    <item>
-      <title>TornadoVM 8.2.0 Released</title>
-      <link>https://github.com/beehive-lab/TornadoVM/releases/tag/v8.2.0</link>
-      <guid isPermaLink="true">https://github.com/beehive-lab/TornadoVM/releases/tag/v8.2.0</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <description>adds a HIP backend for AMD GPUs, support for Eclipse OpenJ9/IBM Semeru, bulk copies between Java and native arrays, a &lt;code&gt;KernelContext.simdShuffle&lt;/code&gt; call for reading any warp lane, and new cuBLASLt and cuDNN convolution epilogues</description>
     </item>
     <item>
       <title>Human in the Loop with Spring AI 2.1: Tool Calls That Survive a Restart</title>
@@ -363,20 +363,6 @@
       <guid isPermaLink="true">https://www.wildfly.org/news/2026/09/10/A2A-Jakarta-1-0-0-Final-is-released/</guid>
       <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
       <description>first stable release of Jakarta integrations for the A2A Java SDK's JSON-RPC, gRPC, and HTTP+JSON/REST transports, built on a2a-java 1.3.2.Final, with a new example demonstrating A2A agent deployment across multiple WildFly cluster nodes using JPA and Kafka for shared state</description>
-    </item>
-    <item>
-      <title>One Base URL, Many Coding Agents</title>
-      <link>https://foojay.io/today/one-base-url-many-coding-agents-what-an-openai-compatible-gateway-looks-like-from-java-net-http/</link>
-      <guid isPermaLink="true">https://foojay.io/today/one-base-url-many-coding-agents-what-an-openai-compatible-gateway-looks-like-from-java-net-http/</guid>
-      <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
-      <description>Yurii Kostyukov shows how to probe an OpenAI-compatible AI gateway's availability from Java's &lt;code&gt;java.net.http&lt;/code&gt; client, plus token-estimate calibration and credential-refresh lessons from building a multi-agent IDE gateway</description>
-    </item>
-    <item>
-      <title>Debugging Is Invariant Discovery</title>
-      <link>https://foojay.io/today/debugging-is-invariant-discovery-what-one-kafka-session-taught-us-about-ai-agents/</link>
-      <guid isPermaLink="true">https://foojay.io/today/debugging-is-invariant-discovery-what-one-kafka-session-taught-us-about-ai-agents/</guid>
-      <pubDate>Tue, 08 Sep 2026 00:00:00 +0000</pubDate>
-      <description>a Kotlin/Spring Boot/Kafka case study showing an AI agent was tactically useful (queries, log reads) but strategically passive without runtime access, and how making implicit business invariants explicit as tests helps both humans and agents spot related failures</description>
     </item>
   </channel>
 </rss>
