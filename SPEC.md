@@ -132,13 +132,15 @@ Note: No duplicates or overlapping items. Each of these gets at most one item, t
   foojay or InfoQ coverage): keep the most informative source.
 Note: Every item starts with its own date, the release's or the article's publication date as the page itself shows it, in the form `Nov 4, 2026`, then a colon and the link. The published item shows the same date.
 
+- Dec 10, 2026: https://github.com/langchain4j/langchain4j/releases/tag/1.25.0
+- Dec 10, 2026: https://github.com/beehive-lab/TornadoVM/releases/tag/v8.3.0
+- Dec 9, 2026: https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.19.0
+- Dec 9, 2026: https://github.com/openai/openai-java/releases/tag/v5.0.1
 - Dec 9, 2026: https://foojay.io/today/you-dont-need-python-for-ai-in-java/
 - Dec 8, 2026: https://github.com/googleapis/java-genai/releases/tag/v2.8.0
 - Dec 7, 2026: https://github.com/google/adk-kotlin/releases/tag/v2.0.0
 - Dec 7, 2026: https://github.com/agentscope-ai/agentscope-java/releases/tag/v2.1.0-beta2
-- Dec 7, 2026: https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.18.0
 - Dec 7, 2026: https://github.com/deepjavalibrary/djl/releases/tag/v0.41.0
-- Dec 6, 2026: https://github.com/openai/openai-java/releases/tag/v5.0.0
 - Dec 6, 2026: https://github.com/quarkiverse/quarkus-flow/releases/tag/2.0.0-CR1
 - Dec 6, 2026: https://github.com/embabel/embabel-agent/releases/tag/v1.5.5
 - Dec 4, 2026: https://github.com/langgraph4j/langgraph4j/releases/tag/v2.0.0-beta2
@@ -151,11 +153,9 @@ Note: Every item starts with its own date, the release's or the article's public
 - Nov 29, 2026: https://inside.java/2026/11/29/jvm-memory-debugging/
 - Nov 29, 2026: https://github.com/alibaba/spring-ai-alibaba/releases/tag/v2.1.0.1
 - Nov 28, 2026: https://github.com/quarkiverse/quarkus-langchain4j/releases/tag/2.0.0
-- Nov 27, 2026: https://github.com/langchain4j/langchain4j/releases/tag/1.24.1
 - Nov 27, 2026: https://foojay.io/today/building-token-budgets-for-spring-ai-the-problems-i-didnt-expect/
 - Nov 26, 2026: https://spring.io/blog/2026/11/26/spring-ai-decision-models-guardrails-judges
 - Nov 26, 2026: https://inside.java/podcast/76/
-- Nov 24, 2026: https://github.com/beehive-lab/TornadoVM/releases/tag/v8.2.0
 - Nov 24, 2026: https://spring.io/blog/2026/11/24/spring-ai-tool-call-confirmation-park-resume
 - Nov 24, 2026: https://foojay.io/today/evaluating-java-ai-agents-with-harness-evals/
 - Nov 23, 2026: https://github.com/akka/akka-sdk/releases/tag/v3.7.3
@@ -183,8 +183,6 @@ Note: Every item starts with its own date, the release's or the article's public
 - Sep 15, 2026: https://foojay.io/today/how-i-built-an-ai-assistant-for-my-career-with-java-spring-ai-and-mongodb/
 - Sep 15, 2026: https://foojay.io/today/can-you-explain-the-diff-your-ai-agent-just-wrote/
 - Sep 10, 2026: https://www.wildfly.org/news/2026/09/10/A2A-Jakarta-1-0-0-Final-is-released/
-- Sep 9, 2026: https://foojay.io/today/one-base-url-many-coding-agents-what-an-openai-compatible-gateway-looks-like-from-java-net-http/
-- Sep 8, 2026: https://foojay.io/today/debugging-is-invariant-discovery-what-one-kafka-session-taught-us-about-ai-agents/
 
 ---
 
