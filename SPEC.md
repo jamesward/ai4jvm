@@ -130,6 +130,13 @@ Note: No duplicates or overlapping items. Each of these gets at most one item, t
   parts there are.
 - the same news from several sources (a GitHub release and its blog post, an announcement and its
   foojay or InfoQ coverage): keep the most informative source.
+- a follow-up article on a project or feature that already has an item (a deep dive after its
+  announcement): keep one item, the more informative of the two.
+Note: A recurring series' newest part replaces the older one only when it covers Java AI; an
+off-topic part (a roundup with no AI project in it) gets no item and leaves the older item in place.
+Note: Articles about using AI coding assistants on Java code count as Java AI news only when they
+are Java-specific (a Java build, tool, IDE or library is central to them). General advice on
+reviewing or trusting AI-written code gets no item.
 Note: Every item starts with its own date, the release's or the article's publication date as the page itself shows it, in the form `Nov 4, 2026`, then a colon and the link. The published item shows the same date.
 
 - Dec 11, 2026: https://github.com/akka/akka-sdk/releases/tag/v3.7.4
@@ -138,8 +145,10 @@ Note: Every item starts with its own date, the release's or the article's public
 - Dec 10, 2026: https://github.com/modelcontextprotocol/java-sdk/releases/tag/v2.2.1
 - Dec 10, 2026: https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.21.0
 - Dec 10, 2026: https://github.com/googleapis/java-genai/releases/tag/v2.9.0
+- Dec 10, 2026: https://foojay.io/today/build-enforced-rules-for-ai-written-java/
 - Dec 9, 2026: https://github.com/openai/openai-java/releases/tag/v5.0.1
 - Dec 9, 2026: https://foojay.io/today/you-dont-need-python-for-ai-in-java/
+- Dec 9, 2026: https://foojay.io/today/verifying-java-security-fixes-with-local-ai/
 - Dec 7, 2026: https://github.com/google/adk-kotlin/releases/tag/v2.0.0
 - Dec 7, 2026: https://github.com/agentscope-ai/agentscope-java/releases/tag/v2.1.0-beta2
 - Dec 7, 2026: https://github.com/deepjavalibrary/djl/releases/tag/v0.41.0
@@ -151,7 +160,6 @@ Note: Every item starts with its own date, the release's or the article's public
 - Nov 30, 2026: https://github.com/JetBrains/koog/releases/tag/1.4.0
 - Nov 30, 2026: https://spring.io/blog/2026/11/30/spring-ai-chat-memory-to-session-api
 - Nov 30, 2026: https://quarkus.io/blog/context-compaction/
-- Nov 30, 2026: https://foojay.io/today/foojay-podcast-106/
 - Nov 29, 2026: https://inside.java/2026/11/29/jvm-memory-debugging/
 - Nov 29, 2026: https://github.com/alibaba/spring-ai-alibaba/releases/tag/v2.1.0.1
 - Nov 28, 2026: https://github.com/quarkiverse/quarkus-langchain4j/releases/tag/2.0.0
@@ -181,7 +189,6 @@ Note: Every item starts with its own date, the release's or the article's public
 - Sep 17, 2026: https://camel.apache.org/blog/2026/09/securing-ai-agent-tools/
 - Sep 16, 2026: https://foojay.io/today/whats-new-in-the-september-2026-azul-payara-release/
 - Sep 15, 2026: https://foojay.io/today/how-i-built-an-ai-assistant-for-my-career-with-java-spring-ai-and-mongodb/
-- Sep 15, 2026: https://foojay.io/today/can-you-explain-the-diff-your-ai-agent-just-wrote/
 
 ---
 
