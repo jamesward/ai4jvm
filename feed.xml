@@ -50,6 +50,13 @@
       <description>adds language codes to audio transcription results, agent environment settings, cache control in content generation config, and deterministic GraalVM native-image metadata for SDK models, and redacts sensitive fields in &lt;code&gt;toString&lt;/code&gt; output</description>
     </item>
     <item>
+      <title>Making the Build Enforce the Rules When an AI Writes Most of Your Java</title>
+      <link>https://foojay.io/today/build-enforced-rules-for-ai-written-java/</link>
+      <guid isPermaLink="true">https://foojay.io/today/build-enforced-rules-for-ai-written-java/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Adrian De Leon shows how Editora, a 700k-line JavaFX editor written mostly with Claude Code, turns its rules into build checks: NullAway and JSpecify in Error Prone, JUnit architecture guard tests, a CI job that makes bug-fix tests fail on the old code, count-based performance budgets, and a JEP 514 AOT cache</description>
+    </item>
+    <item>
       <title>OpenAI Java SDK 5.0.1 Released</title>
       <link>https://github.com/openai/openai-java/releases/tag/v5.0.1</link>
       <guid isPermaLink="true">https://github.com/openai/openai-java/releases/tag/v5.0.1</guid>
@@ -62,6 +69,13 @@
       <guid isPermaLink="true">https://foojay.io/today/you-dont-need-python-for-ai-in-java/</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <description>Somil Garg adds semantic job search, LLM-generated match explanations and a CI search-evaluation pipeline to a Spring Boot job portal with Spring AI &lt;code&gt;ChatClient&lt;/code&gt;, Gemini and pgvector or TiDB vector search, and explains where Python still fits better: model training, research and data science</description>
+    </item>
+    <item>
+      <title>Verifying Local AI-Generated Java Security Fixes with Regression Tests</title>
+      <link>https://foojay.io/today/verifying-java-security-fixes-with-local-ai/</link>
+      <guid isPermaLink="true">https://foojay.io/today/verifying-java-security-fixes-with-local-ai/</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Matthaios Stavrou checks an AI-suggested JDBC fix with a JUnit and Mockito regression test that fails before the patch and passes after it, reruns it with Maven in an offline Docker container, and shows where his Hushavyr extension and Ollama fit into the review</description>
     </item>
     <item>
       <title>ADK for Kotlin 2.0.0 Released</title>
@@ -139,13 +153,6 @@
       <guid isPermaLink="true">https://quarkus.io/blog/context-compaction/</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <description>Clement Escoffier introduces the experimental &lt;code&gt;context-compaction&lt;/code&gt; extension in Quarkus LangChain4j 2.0, which keeps the full history but sends the model a smaller view, and compares eight strategies, from message and token windows to rolling summaries, relevance and the default pipeline, on recall, token savings and latency</description>
-    </item>
-    <item>
-      <title>Foojay Podcast #106: Are We Still Writing Code? How AI Changes the Way Java Developers Work</title>
-      <link>https://foojay.io/today/foojay-podcast-106/</link>
-      <guid isPermaLink="true">https://foojay.io/today/foojay-podcast-106/</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <description>recorded at JFall, Frank Delporte talks with Adam Bien, Maaike van Putten, Sayf Jawad and Stéphane Philippart, with responses from Anton Arhipov, about code quality and guardrails, growing into senior roles, and the cost of AI tools</description>
     </item>
     <item>
       <title>Transforming JVM Memory Troubleshooting: AI Agents and LangChain4j in Action</title>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://foojay.io/today/how-i-built-an-ai-assistant-for-my-career-with-java-spring-ai-and-mongodb/</guid>
       <pubDate>Tue, 15 Sep 2026 00:00:00 +0000</pubDate>
       <description>Ricardo Mello builds "RicAI," a Spring Boot career assistant combining Spring AI's &lt;code&gt;VectorStore&lt;/code&gt; (MongoDB Atlas + OpenAI embeddings) for semantic search, a &lt;code&gt;ChatClient&lt;/code&gt; with MongoDB-backed conversation memory, and &lt;code&gt;@Tool&lt;/code&gt;-annotated methods for structured queries and Calendly meeting scheduling</description>
-    </item>
-    <item>
-      <title>Can You Explain the Diff Your AI Agent Just Wrote?</title>
-      <link>https://foojay.io/today/can-you-explain-the-diff-your-ai-agent-just-wrote/</link>
-      <guid isPermaLink="true">https://foojay.io/today/can-you-explain-the-diff-your-ai-agent-just-wrote/</guid>
-      <pubDate>Tue, 15 Sep 2026 00:00:00 +0000</pubDate>
-      <description>Viktoria Evdokimova argues passing tests prove correctness but not comprehension, and shows how JetBrains-IDE agents like Explyt surface debugger state and structured test results &amp;mdash; with a rule of thumb: if you can't explain what an AI-generated diff breaks when reverted, you don't understand it well enough to merge it</description>
     </item>
   </channel>
 </rss>

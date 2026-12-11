@@ -23,14 +23,19 @@ Merging: in a cloud session, merge with the GitHub tools' merge, `mcp__github__m
 instead, as the routine's saved prompt allows: `gh api -X PUT 'repos/{owner}/{repo}/pulls/<n>/merge'
 -f merge_method=squash -f sha=<the head commit's full 40-character sha>`. Don't use `gh pr merge` or
 `gh pr`/`gh issue` subcommands in a cloud session: they use GraphQL, which the GitHub proxy rejects;
-use `gh api` REST calls. If a merge is denied anyway, don't retry it another way: add the
-`needs-human` label (the `claude/factory-sync` PR stays unlabeled, as above), say so in the report,
-and go on with the rest of the run. A denied merge doesn't end the run; steps 8 and 9 still apply.
+use `gh api` REST calls. Make the merge its own tool call, after a separate call has shown every
+check completed with `success`. Never put it in the same command as the check (`check && merge` or
+`check; merge`): the merge then runs whatever the checks say, and the classifier denies it as
+"Destructive or Unwanted Actions" (rss2mcp#11, 2026-12-11, chained right after a poll that showed
+the checks still running). If a merge is denied anyway, don't retry it another way and don't add
+`needs-human`: a denied merge isn't a decision for the owner, and the next run decides the PR again
+and merges it. Say so in the report and go on with the rest of the run. A denied merge doesn't end
+the run; steps 8 and 9 still apply.
 
 Branches: a cloud routine session names one branch for its work (`claude/<name>-<id>`), and each
 run gets a new one. The routine's saved prompt also allows pushing to the open rolling PR's head
 branch when it is a `claude/` branch (an earlier run's assigned branch), so add this run's commits
-there rather than opening a second rolling PR, and to the other `claude/` branches this Skill names
+there rather than opening a second rolling PR, and to the other `claude/` branches the routine names
 for a separate PR in this repository (step 9's `claude/issue-<n>`, an alignment PR labeled
 `needs-human`), so open those PRs as the steps say. Push no other branch.
 
@@ -69,17 +74,20 @@ maintainer has to act: the routine emails its result, and the report (step 7) is
 
 ## 1. Load guidance
 
-- This is a static site with no build, so there are no SkillsJars to extract. Read the `zen-of-websites`
-  and `zen-of-projects` Skills from their repository (a fetch of https://start.jamesward.com gets
-  HTTP 403 in cloud sessions):
+- This is a static site with no build, so there are no SkillsJars to extract. Read the `zen-of-websites`,
+  `zen-of-maintenance` and `zen-of-projects` Skills from their repository (a fetch of
+  https://start.jamesward.com gets HTTP 403 in cloud sessions):
   `git clone -q --depth 1 https://github.com/jamesward/skills /tmp/jamesward-skills || git -C /tmp/jamesward-skills pull -q`,
-  then read `/tmp/jamesward-skills/skills/zen-of-websites/SKILL.md` and
+  then read `/tmp/jamesward-skills/skills/zen-of-websites/SKILL.md`,
+  `/tmp/jamesward-skills/skills/zen-of-maintenance/SKILL.md` and
   `/tmp/jamesward-skills/skills/zen-of-projects/SKILL.md` (or their `.factory/skills/<skill>/SKILL.md`
-  copies while an unreleased version is being tested). Follow zen-of-projects' "Maintenance Routine"
-  steps that apply to a site, including step 8 ("Improve the factory").
+  copies while an unreleased version is being tested). Follow zen-of-maintenance's "Maintenance
+  Routine" steps that apply to a site, including step 8 ("Improve the factory") and step 9 ("Work on
+  open issues").
 - `zen-of-websites` holds everything specific to sites; this file refers to it rather than repeating
-  it. From `zen-of-projects`, follow the general rules: one source of truth, the rolling PR, the merge /
-  human-review / escalation policy. Its sbt, Maven and Gradle sections don't apply.
+  it. From `zen-of-maintenance`, follow the rolling PR and the merge / human-review / escalation
+  policy; from `zen-of-projects`, the general rules (one source of truth). Their sbt, Maven and
+  Gradle parts don't apply.
 - Read `AGENTS.md` (site rules, generated files, publishing) and `CONTRIBUTING.md` (the editorial policy
   every entry must meet).
 
@@ -131,8 +139,15 @@ nothing is not an action: even "waiting on the contributor" gets recorded.
   - the policy review says Exclude or Needs discussion;
   - the contributor disagrees with a review;
   - it asks for a new section, a process change, or an integration with another site;
-  - it touches `AGENTS.md`, `CONTRIBUTING.md`, `.factory/` or `.github/`;
+  - it changes `CONTRIBUTING.md` (the editorial policy) or `.github/`;
   - you're unsure.
+
+  That list is for contributions. The routine's own findings about its procedure (zen-of-maintenance
+  step 8) don't need a human: fixes to this file, to `AGENTS.md`'s Release sources table and notes,
+  and `SPEC.md` News notes that settle a case the notes leave open. For a News note, pick the reading
+  that fits `CONTRIBUTING.md` and the items already listed, and say why in the PR. Make them in the
+  rolling PR, as `zen-of-websites` "Maintenance routine" says. A change to `CONTRIBUTING.md`'s
+  inclusion rules, the design or `.github/` still needs the owner.
 
 ## 4. Update the site content
 
@@ -148,16 +163,21 @@ nothing is not an action: even "waiting on the contributor" gets recorded.
     has lagged a new stable release by hours (jamesward/javadoccentral#277). It reads Maven Central's
     metadata, so it gives the same versions as Maven Central without sending requests there. The API
     is described at `https://www.javadocs.dev/openapi.json`.
-  - **`git ls-remote --tags --refs https://github.com/<repo>`** for the newest tags of a row whose
-    Notes say it isn't on Maven Central or that GitHub and Maven Central disagree. It needs no
-    API access and doesn't clone. Sort with `sort -V`; fetch the release page only for a new tag.
+  - **`git ls-remote --tags --refs https://github.com/<repo>`** for the newest tags of every row,
+    not only the rows whose Notes say GitHub and Maven Central disagree: any project's GitHub
+    release can come before its Maven Central artifact (TornadoVM `v8.3.0`, Dec 10, 2026). It
+    needs no API access and doesn't clone. Sort with `sort -V`; fetch the release page only for a
+    new tag.
   - **Maven Central** for a new version's date, and as the fallback when javadocs.dev fails:
     `curl -fsS --retry 5 --retry-delay 10 --retry-all-errors https://repo.maven.apache.org/maven2/<group path>/<artifact>/maven-metadata.xml`
     (`<release>` and `<lastUpdated>`). Maven Central rate-limits cloud sessions with HTTP 429; the
     retries cover that, and fetching it only for new versions keeps the request count low.
     Under load it can also answer 404 for metadata that exists, even after the retries; a single
     request a minute later usually succeeds. The same holds for a 429 that outlasts the retries:
-    one more request a minute later, with `--retry 3 --retry-delay 20`, usually succeeds. For a new version's date,
+    one more request a minute later, with `--retry 3 --retry-delay 20`, usually succeeds. In a
+    cloud session a foreground `sleep` is blocked: run that request in the background
+    (`run_in_background`) or wait with the Monitor tool. If it still fails, take the year from the
+    tag date (see "the date of one tag" below). For a new version's date,
     `curl -fsSI https://repo.maven.apache.org/maven2/<group path>/<artifact>/<version>/<artifact>-<version>.pom`
     (its `Last-Modified` header) works too.
   - **WebFetch** of `https://github.com/<repo>/releases` or `.../releases/tag/<tag>` for the
@@ -176,12 +196,21 @@ nothing is not an action: even "waiting on the contributor" gets recorded.
     Describe the release from that commit log. The tag date can be a day off from the published
     release date because of time zones, so use the day and month the GitHub page shows and take
     only the year from the tag.
+  - **The date of one tag**, when you only need a release's year (a project that isn't on Maven
+    Central, or Maven Central still answering 429): fetch just that tag, which downloads a few
+    hundred KB at most, instead of cloning:
+    ```bash
+    git init -q --bare <scratchpad>/<name>.git
+    git -C <scratchpad>/<name>.git fetch -q --depth 1 --filter=tree:0 https://github.com/<repo> refs/tags/<tag>:refs/tags/<tag>
+    git -C <scratchpad>/<name>.git for-each-ref --format='%(creatordate:iso)' refs/tags/<tag>
+    ```
+    As above, take only the year from it.
 
   If a row's coordinates return 404 or a version older than the GitHub releases page shows, the
   project may have moved. A 404 from Maven Central alone isn't enough (see above): treat it as a
   coordinates problem only when javadocs.dev also fails for that row and a single retry a minute
   later still returns 404. Then find the current coordinates in its README or release notes and fix
-  the row (that's an `AGENTS.md` change, so it follows step 3's "Needs a human" rule). If a source
+  the row in the rolling PR (a routine-procedure change, see step 3). If a source
   still fails, report which projects you couldn't check and why, and check the rest.
 - Search for missing, important items that meet `CONTRIBUTING.md`: news, new releases, frameworks,
   people, resources. Update or retire stale ones.
@@ -195,6 +224,9 @@ nothing is not an action: even "waiting on the contributor" gets recorded.
   day, the stable one) gets a News item while it's within 3 months, replacing that project's
   older item. A pre-release that was published before the project's latest stable release is
   left out, even when its version number is higher.
+- When a Release sources row's latest version is newer than a version its `SPEC.md` card names
+  ("Version 2.2.0 adds ..."), rewrite that sentence from the new release's fetched notes, or drop
+  the version from it.
 - **Dates:** every news item carries its own date, as `SPEC.md`'s News notes say: the release's or
   article's publication date taken from the fetched page (for a GitHub release, its published
   date; Maven Central's `<lastUpdated>` confirms the year), never the date you found it.
@@ -237,7 +269,8 @@ All of the site's own changes go in the single rolling maintenance PR, titled `M
    review.
 3. **Merge** the rolling PR and any `Contribution:` PR from step 3 when all of these hold:
    - its CI passed;
-   - its changes are entry and content updates that follow `CONTRIBUTING.md` and `SPEC.md`;
+   - its changes are entry and content updates that follow `CONTRIBUTING.md` and `SPEC.md`, or
+     routine-procedure changes (step 3);
    - the generated files match `SPEC.md`;
    - every link it adds or changes was fetched and checked in this run;
    - nothing in it is unconfirmed.
@@ -247,7 +280,7 @@ All of the site's own changes go in the single rolling maintenance PR, titled `M
 
 ## 7. Report
 
-Before the report, do the `zen-of-projects` Skill's step 8 ("Improve the factory"): every finding
+Before the report, do the `zen-of-maintenance` Skill's step 8 ("Improve the factory"): every finding
 gets a link to the issue or PR you filed for it (`jamesward/skills`, `jamesward/projects`, or here),
 or "none" with what you reviewed.
 
@@ -263,4 +296,4 @@ line per step, 1 to 6 and step 8; "skipped" isn't an allowed outcome:
 - anything merged, with its CI result;
 - anything that needs the maintainer;
 - step 8's findings, each with its link.
-- Issues (zen-of-projects step 9): each issue worked on, with its PR or comment, or "none eligible" with why.
+- Issues (zen-of-maintenance step 9): each issue worked on, with its PR or comment, or "none eligible" with why.

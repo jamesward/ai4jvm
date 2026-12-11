@@ -2,8 +2,8 @@
 
 Single-page website (`index.html`) — HTML + inline CSS, no build step. Published at https://ai4jvm.com.
 
-Follow the `zen-of-websites` and `zen-of-projects` Skills (in https://github.com/jamesward/skills); this file records
-only site-specific facts. The maintenance routine is `.factory/MAINTENANCE.md`.
+Follow the `zen-of-websites`, `zen-of-maintenance` and `zen-of-projects` Skills (in https://github.com/jamesward/skills);
+this file records only site-specific facts. The maintenance routine is `.factory/MAINTENANCE.md`.
 
 ## Spec
 
@@ -64,7 +64,7 @@ resolving, find the new ones in the project's README or release notes and fix th
 | Anthropic Java SDK | `com.anthropic:anthropic-java` | `anthropics/anthropic-sdk-java` | |
 | OpenAI Java SDK | `com.openai:openai-java` | `openai/openai-java` | |
 | Google Gen AI Java SDK | `com.google.genai:google-genai` | `googleapis/java-genai` | |
-| TornadoVM | `io.github.beehive-lab:tornado-api` | `beehive-lab/TornadoVM` | Versions carry a JDK suffix (`8.1.0-jdk22plus` is tag `v8.1.0`) |
+| TornadoVM | `io.github.beehive-lab:tornado-api` | `beehive-lab/TornadoVM` | Versions carry a JDK suffix (`8.1.0-jdk22plus` is tag `v8.1.0`). GitHub releases can come before Maven Central (`v8.3.0`, Dec 10, 2026) |
 | Deep Java Library (DJL) | `ai.djl:api` | `deepjavalibrary/djl` | GitHub releases can lag Maven Central: a version with no GitHub tag or release yet gets no News item until the release page exists |
 
 ## Publishing
