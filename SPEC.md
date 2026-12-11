@@ -132,12 +132,14 @@ Note: No duplicates or overlapping items. Each of these gets at most one item, t
   foojay or InfoQ coverage): keep the most informative source.
 Note: Every item starts with its own date, the release's or the article's publication date as the page itself shows it, in the form `Nov 4, 2026`, then a colon and the link. The published item shows the same date.
 
+- Dec 11, 2026: https://github.com/akka/akka-sdk/releases/tag/v3.7.4
 - Dec 10, 2026: https://github.com/langchain4j/langchain4j/releases/tag/1.25.0
 - Dec 10, 2026: https://github.com/beehive-lab/TornadoVM/releases/tag/v8.3.0
-- Dec 9, 2026: https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.19.0
+- Dec 10, 2026: https://github.com/modelcontextprotocol/java-sdk/releases/tag/v2.2.1
+- Dec 10, 2026: https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.21.0
+- Dec 10, 2026: https://github.com/googleapis/java-genai/releases/tag/v2.9.0
 - Dec 9, 2026: https://github.com/openai/openai-java/releases/tag/v5.0.1
 - Dec 9, 2026: https://foojay.io/today/you-dont-need-python-for-ai-in-java/
-- Dec 8, 2026: https://github.com/googleapis/java-genai/releases/tag/v2.8.0
 - Dec 7, 2026: https://github.com/google/adk-kotlin/releases/tag/v2.0.0
 - Dec 7, 2026: https://github.com/agentscope-ai/agentscope-java/releases/tag/v2.1.0-beta2
 - Dec 7, 2026: https://github.com/deepjavalibrary/djl/releases/tag/v0.41.0
@@ -158,14 +160,12 @@ Note: Every item starts with its own date, the release's or the article's public
 - Nov 26, 2026: https://inside.java/podcast/76/
 - Nov 24, 2026: https://spring.io/blog/2026/11/24/spring-ai-tool-call-confirmation-park-resume
 - Nov 24, 2026: https://foojay.io/today/evaluating-java-ai-agents-with-harness-evals/
-- Nov 23, 2026: https://github.com/akka/akka-sdk/releases/tag/v3.7.3
 - Nov 23, 2026: https://quarkus.io/blog/quarkus-insights-269-ai-assisted-migration-tools-for-quarkus/
 - Nov 23, 2026: https://www.infoq.com/news/2026/11/java-news-roundup-nov16-2026/
 - Nov 20, 2026: https://github.com/spring-projects/spring-ai/releases/tag/v2.1.0
 - Nov 19, 2026: https://foojay.io/today/agent-tool-calls-run-twice/
 - Nov 17, 2026: https://quarkus.io/blog/ai-root-cause-analysis-deep-dive/
 - Nov 17, 2026: https://github.com/helidon-io/helidon/releases/tag/4.5.7
-- Nov 13, 2026: https://github.com/modelcontextprotocol/java-sdk/releases/tag/v2.2.0
 - Nov 11, 2026: https://github.com/micronaut-projects/micronaut-langchain4j/releases/tag/v2.4.0
 - Nov 11, 2026: https://foojay.io/today/java-ai-agent-mysql-rest-service-cancellations/
 - Nov 9, 2026: https://github.com/a2aproject/a2a-java/releases/tag/v1.5.1.Final
@@ -182,7 +182,6 @@ Note: Every item starts with its own date, the release's or the article's public
 - Sep 16, 2026: https://foojay.io/today/whats-new-in-the-september-2026-azul-payara-release/
 - Sep 15, 2026: https://foojay.io/today/how-i-built-an-ai-assistant-for-my-career-with-java-spring-ai-and-mongodb/
 - Sep 15, 2026: https://foojay.io/today/can-you-explain-the-diff-your-ai-agent-just-wrote/
-- Sep 10, 2026: https://www.wildfly.org/news/2026/09/10/A2A-Jakarta-1-0-0-Final-is-released/
 
 ---
 
@@ -230,7 +229,7 @@ Note: Every item starts with its own date, the release's or the article's public
 
 ### Micronaut LangChain4j
 - **Badge:** Framework
-- **Description:** Official Micronaut integration for LangChain4j. Compile-time-generated AI services with modules for OpenAI, Anthropic, Azure, Bedrock, Google AI, and Mistral, plus embedding stores for PostgreSQL, Redis, MongoDB, Elasticsearch, Neo4j, Chroma, and Qdrant. Version 2.2.0 adds agentic support, Chroma embedding stores, and guardrails resolved from Micronaut beans.
+- **Description:** Official Micronaut integration for LangChain4j. Compile-time-generated AI services with modules for OpenAI, Anthropic, Azure, Bedrock, Google AI, and Mistral, plus embedding stores for PostgreSQL, Redis, MongoDB, Elasticsearch, Neo4j, Chroma, and Qdrant. Version 2.4.0 adds structured outputs from Micronaut JSON Schema, async and reactive AI services, MCP client tools, supervisor agents and Micrometer metrics.
 - **Links:** [Docs](https://micronaut-projects.github.io/micronaut-langchain4j/latest/guide/) · [GitHub](https://github.com/micronaut-projects/micronaut-langchain4j)
 
 ### LangChain4j-CDI
