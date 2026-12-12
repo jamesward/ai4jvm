@@ -6,13 +6,27 @@
     <description>The curated guide to AI on the JVM — compare Java AI agent frameworks (Spring AI, LangChain4j, Koog), run LLMs locally, and find MCP tools and resources.</description>
     <language>en-us</language>
     <atom:link href="https://ai4jvm.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>OpenAI Java SDK 5.2.0 Released</title>
+      <link>https://github.com/openai/openai-java/releases/tag/v5.2.0</link>
+      <guid isPermaLink="true">https://github.com/openai/openai-java/releases/tag/v5.2.0</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <description>adds agent session expiration to the API; the day-earlier 5.1.0 added GPT-6.3 Astra to Responses and Chat Completions, Responses audio inputs, hosted and client-side video reads, and persistent reasoning and clock tools</description>
+    </item>
     <item>
       <title>Akka SDK 3.7.4 Released</title>
       <link>https://github.com/akka/akka-sdk/releases/tag/v3.7.4</link>
       <guid isPermaLink="true">https://github.com/akka/akka-sdk/releases/tag/v3.7.4</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <description>adds adaptive thinking and effort settings to the Anthropic model provider, lets a Consumer read ledger records and topic consumers set a starting point, and fixes TestKit startup for projects without components</description>
+    </item>
+    <item>
+      <title>LangGraph4j 2.0.0-beta3 Released</title>
+      <link>https://github.com/langgraph4j/langgraph4j/releases/tag/v2.0.0-beta3</link>
+      <guid isPermaLink="true">https://github.com/langgraph4j/langgraph4j/releases/tag/v2.0.0-beta3</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>third beta of 2.0, moving state serialization into new langgraph4j-jackson2 and langgraph4j-jackson3 modules (the Spring AI integration now uses Jackson 3), and fixing state channels re-applied in EdgeHooks.BeforeCalls and YAML folded blocks in skill front matter</description>
     </item>
     <item>
       <title>LangChain4j 1.25.0 Released</title>
@@ -57,13 +71,6 @@
       <description>Adrian De Leon shows how Editora, a 700k-line JavaFX editor written mostly with Claude Code, turns its rules into build checks: NullAway and JSpecify in Error Prone, JUnit architecture guard tests, a CI job that makes bug-fix tests fail on the old code, count-based performance budgets, and a JEP 514 AOT cache</description>
     </item>
     <item>
-      <title>OpenAI Java SDK 5.0.1 Released</title>
-      <link>https://github.com/openai/openai-java/releases/tag/v5.0.1</link>
-      <guid isPermaLink="true">https://github.com/openai/openai-java/releases/tag/v5.0.1</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <description>a patch release that keeps the SDK version number in repackaged JAR files and corrects the examples in the Java SDK v5 docs</description>
-    </item>
-    <item>
       <title>You Don't Need Python to Add AI to Your Java App</title>
       <link>https://foojay.io/today/you-dont-need-python-for-ai-in-java/</link>
       <guid isPermaLink="true">https://foojay.io/today/you-dont-need-python-for-ai-in-java/</guid>
@@ -99,6 +106,13 @@
       <description>fixes biased shuffling in &lt;code&gt;RandomSampler&lt;/code&gt;, reversed gradients in sigmoid binary cross-entropy loss and PyTorch complex64 tensor creation, and stops model-metadata keys from becoming RPC headers</description>
     </item>
     <item>
+      <title>Quarkus Insights #271: Garbage In, Insight Out: Document Intelligence for AI-Infused Java Apps</title>
+      <link>https://quarkus.io/blog/quarkus-insights-271-garbage-in-insight-out-document-intelligence-for-ai-infused-java-apps/</link>
+      <guid isPermaLink="true">https://quarkus.io/blog/quarkus-insights-271-garbage-in-insight-out-document-intelligence-for-ai-infused-java-apps/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Holly Cummins and Eric Deandrea compare Apache Tika and Docling ingestion for a local RAG demo built with LangChain4j, pgvector and Ollama, showing how structure-aware extraction and chunking with Docling Java and the Quarkus Docling extension give more accurate answers with traceable sources</description>
+    </item>
+    <item>
       <title>Quarkus Flow 2.0.0-CR1 Released</title>
       <link>https://github.com/quarkiverse/quarkus-flow/releases/tag/2.0.0-CR1</link>
       <guid isPermaLink="true">https://github.com/quarkiverse/quarkus-flow/releases/tag/2.0.0-CR1</guid>
@@ -111,13 +125,6 @@
       <guid isPermaLink="true">https://github.com/embabel/embabel-agent/releases/tag/v1.5.5</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
       <description>serves the agent card at the A2A 0.3 path and adds task lookup and cancellation, adds GPT-6 variants and Gemini 4 models, counts Anthropic prompt-cache and Gemini thinking tokens in usage, cost and budgets, passes reasoning effort to OpenAI, Claude and Gemini, and adds a confirmation-guarded tool</description>
-    </item>
-    <item>
-      <title>LangGraph4j 2.0.0-beta2 Released</title>
-      <link>https://github.com/langgraph4j/langgraph4j/releases/tag/v2.0.0-beta2</link>
-      <guid isPermaLink="true">https://github.com/langgraph4j/langgraph4j/releases/tag/v2.0.0-beta2</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description>second beta of 2.0, fixing removal and reset markers in generator state updates, resumed edges that route to END, null values beside a generator in parallel branches and compile-option snapshots, and updating to spring-ai-agent-utils 0.14.0</description>
     </item>
     <item>
       <title>Introducing Spring AI Agent: Type-Safe Agentic Foundations for Java and Kotlin</title>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://foojay.io/today/evaluating-java-ai-agents-with-harness-evals/</guid>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
       <description>Geertjan Wielenga runs repeatable, scored evaluations of Spring AI and LangChain4j agents with the Apache 2.0 harness-evals framework: exposing the agent over HTTP, defining goldens and metrics, importing OpenTelemetry data, and failing CI builds on evaluation regressions</description>
-    </item>
-    <item>
-      <title>Quarkus Insights #269: AI-assisted migration tools for Quarkus</title>
-      <link>https://quarkus.io/blog/quarkus-insights-269-ai-assisted-migration-tools-for-quarkus/</link>
-      <guid isPermaLink="true">https://quarkus.io/blog/quarkus-insights-269-ai-assisted-migration-tools-for-quarkus/</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <description>how Quarkit pairs an agent skill with a deterministic MCP server of analyzers, reference mappings and validators to migrate Spring Boot applications to Quarkus with Claude Code, Codex or IBM Bob, and how a Quarkus-based Agent Client Protocol client tests the skills in CI</description>
     </item>
     <item>
       <title>InfoQ Java News Roundup</title>

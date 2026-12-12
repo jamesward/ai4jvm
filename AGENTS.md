@@ -52,7 +52,7 @@ resolving, find the new ones in the project's README or release notes and fix th
 | Quarkus LangChain4j | `io.quarkiverse.langchain4j:quarkus-langchain4j-core` | `quarkiverse/quarkus-langchain4j` | 1.x stable and 2.0 pre-releases are published side by side |
 | Quarkus Flow | `io.quarkiverse.flow:quarkus-flow` | `quarkiverse/quarkus-flow` | |
 | Micronaut LangChain4j | `io.micronaut.langchain4j:micronaut-langchain4j-core` | `micronaut-projects/micronaut-langchain4j` | |
-| Helidon LangChain4j | `io.helidon.integrations.langchain4j:helidon-integrations-langchain4j` | `helidon-io/helidon` | Versioned with Helidon 4.x; the repo also tags other Helidon lines |
+| Helidon LangChain4j | `io.helidon.integrations.langchain4j:helidon-integrations-langchain4j` | `helidon-io/helidon` | Versioned with Helidon 4.x; the repo also tags other Helidon lines. The 27.x line (27.0.0 to 27.0.2, Sep to Nov 2026) doesn't publish this artifact, so `sort -V` of the tags ends at 27.x: compare the 4.x tags (`grep '^4\.'`) |
 | MCP Java SDK | `io.modelcontextprotocol.sdk:mcp` | `modelcontextprotocol/java-sdk` | |
 | A2A Java SDK | `org.a2aproject.sdk:a2a-java-sdk-client` | `a2aproject/a2a-java` | Not `io.github.a2asdk`, which stopped at 1.0.0.Alpha3 |
 | Koog (JetBrains) | `ai.koog:koog-agents-jvm` | `JetBrains/koog` | |
