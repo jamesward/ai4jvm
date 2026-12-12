@@ -139,22 +139,23 @@ are Java-specific (a Java build, tool, IDE or library is central to them). Gener
 reviewing or trusting AI-written code gets no item.
 Note: Every item starts with its own date, the release's or the article's publication date as the page itself shows it, in the form `Nov 4, 2026`, then a colon and the link. The published item shows the same date.
 
+- Dec 12, 2026: https://github.com/openai/openai-java/releases/tag/v5.2.0
 - Dec 11, 2026: https://github.com/akka/akka-sdk/releases/tag/v3.7.4
+- Dec 11, 2026: https://github.com/langgraph4j/langgraph4j/releases/tag/v2.0.0-beta3
 - Dec 10, 2026: https://github.com/langchain4j/langchain4j/releases/tag/1.25.0
 - Dec 10, 2026: https://github.com/beehive-lab/TornadoVM/releases/tag/v8.3.0
 - Dec 10, 2026: https://github.com/modelcontextprotocol/java-sdk/releases/tag/v2.2.1
 - Dec 10, 2026: https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.21.0
 - Dec 10, 2026: https://github.com/googleapis/java-genai/releases/tag/v2.9.0
 - Dec 10, 2026: https://foojay.io/today/build-enforced-rules-for-ai-written-java/
-- Dec 9, 2026: https://github.com/openai/openai-java/releases/tag/v5.0.1
 - Dec 9, 2026: https://foojay.io/today/you-dont-need-python-for-ai-in-java/
 - Dec 9, 2026: https://foojay.io/today/verifying-java-security-fixes-with-local-ai/
 - Dec 7, 2026: https://github.com/google/adk-kotlin/releases/tag/v2.0.0
 - Dec 7, 2026: https://github.com/agentscope-ai/agentscope-java/releases/tag/v2.1.0-beta2
 - Dec 7, 2026: https://github.com/deepjavalibrary/djl/releases/tag/v0.41.0
+- Dec 7, 2026: https://quarkus.io/blog/quarkus-insights-271-garbage-in-insight-out-document-intelligence-for-ai-infused-java-apps/
 - Dec 6, 2026: https://github.com/quarkiverse/quarkus-flow/releases/tag/2.0.0-CR1
 - Dec 6, 2026: https://github.com/embabel/embabel-agent/releases/tag/v1.5.5
-- Dec 4, 2026: https://github.com/langgraph4j/langgraph4j/releases/tag/v2.0.0-beta2
 - Dec 3, 2026: https://spring.io/blog/2026/12/03/spring-ai-agent-announcement
 - Nov 30, 2026: https://github.com/google/adk-java/releases/tag/v1.16.0
 - Nov 30, 2026: https://github.com/JetBrains/koog/releases/tag/1.4.0
@@ -168,7 +169,6 @@ Note: Every item starts with its own date, the release's or the article's public
 - Nov 26, 2026: https://inside.java/podcast/76/
 - Nov 24, 2026: https://spring.io/blog/2026/11/24/spring-ai-tool-call-confirmation-park-resume
 - Nov 24, 2026: https://foojay.io/today/evaluating-java-ai-agents-with-harness-evals/
-- Nov 23, 2026: https://quarkus.io/blog/quarkus-insights-269-ai-assisted-migration-tools-for-quarkus/
 - Nov 23, 2026: https://www.infoq.com/news/2026/11/java-news-roundup-nov16-2026/
 - Nov 20, 2026: https://github.com/spring-projects/spring-ai/releases/tag/v2.1.0
 - Nov 19, 2026: https://foojay.io/today/agent-tool-calls-run-twice/
