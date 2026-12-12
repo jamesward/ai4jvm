@@ -184,6 +184,10 @@ nothing is not an action: even "waiting on the contributor" gets recorded.
     release notes you describe. GitHub leaves the year out of dates from the current year, on both
     the list page and the tag page, so take the year from Maven Central, or from the tag in a git
     clone for a project that isn't there (such as Akka).
+    When the notes are in a `CHANGELOG.md`, fetch
+    `https://raw.githubusercontent.com/<repo>/<branch>/CHANGELOG.md` with `curl`: WebFetch of the
+    github.com page for the file returns only the page chrome (openai-java, Dec 12, 2026). Its
+    release-please headings carry the year.
   - **A blob-less bare clone** of the project, when a release has no notes (only "Release version
     x.y.z") and `.../compare/<prev-tag>...<tag>` says "This comparison is taking too long to
     generate", or when a project isn't on Maven Central and you need the year. It runs in the
