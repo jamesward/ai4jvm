@@ -139,6 +139,7 @@ are Java-specific (a Java build, tool, IDE or library is central to them). Gener
 reviewing or trusting AI-written code gets no item.
 Note: Every item starts with its own date, the release's or the article's publication date as the page itself shows it, in the form `Nov 4, 2026`, then a colon and the link. The published item shows the same date.
 
+- Dec 13, 2026: https://github.com/quarkiverse/quarkus-langchain4j/releases/tag/2.1.0.CR1
 - Dec 12, 2026: https://github.com/openai/openai-java/releases/tag/v5.2.0
 - Dec 11, 2026: https://github.com/akka/akka-sdk/releases/tag/v3.7.4
 - Dec 11, 2026: https://github.com/langgraph4j/langgraph4j/releases/tag/v2.0.0-beta3
@@ -163,7 +164,6 @@ Note: Every item starts with its own date, the release's or the article's public
 - Nov 30, 2026: https://quarkus.io/blog/context-compaction/
 - Nov 29, 2026: https://inside.java/2026/11/29/jvm-memory-debugging/
 - Nov 29, 2026: https://github.com/alibaba/spring-ai-alibaba/releases/tag/v2.1.0.1
-- Nov 28, 2026: https://github.com/quarkiverse/quarkus-langchain4j/releases/tag/2.0.0
 - Nov 27, 2026: https://foojay.io/today/building-token-budgets-for-spring-ai-the-problems-i-didnt-expect/
 - Nov 26, 2026: https://spring.io/blog/2026/11/26/spring-ai-decision-models-guardrails-judges
 - Nov 26, 2026: https://inside.java/podcast/76/
