@@ -139,8 +139,9 @@ are Java-specific (a Java build, tool, IDE or library is central to them). Gener
 reviewing or trusting AI-written code gets no item.
 Note: Every item starts with its own date, the release's or the article's publication date as the page itself shows it, in the form `Nov 4, 2026`, then a colon and the link. The published item shows the same date.
 
+- Dec 14, 2026: https://github.com/google/adk-java/releases/tag/v2.0.0
+- Dec 14, 2026: https://github.com/openai/openai-java/releases/tag/v5.3.0
 - Dec 13, 2026: https://github.com/quarkiverse/quarkus-langchain4j/releases/tag/2.1.0.CR1
-- Dec 12, 2026: https://github.com/openai/openai-java/releases/tag/v5.2.0
 - Dec 11, 2026: https://github.com/akka/akka-sdk/releases/tag/v3.7.4
 - Dec 11, 2026: https://github.com/langgraph4j/langgraph4j/releases/tag/v2.0.0-beta3
 - Dec 10, 2026: https://github.com/langchain4j/langchain4j/releases/tag/1.25.0
@@ -158,7 +159,6 @@ Note: Every item starts with its own date, the release's or the article's public
 - Dec 6, 2026: https://github.com/quarkiverse/quarkus-flow/releases/tag/2.0.0-CR1
 - Dec 6, 2026: https://github.com/embabel/embabel-agent/releases/tag/v1.5.5
 - Dec 3, 2026: https://spring.io/blog/2026/12/03/spring-ai-agent-announcement
-- Nov 30, 2026: https://github.com/google/adk-java/releases/tag/v1.16.0
 - Nov 30, 2026: https://github.com/JetBrains/koog/releases/tag/1.4.0
 - Nov 30, 2026: https://spring.io/blog/2026/11/30/spring-ai-chat-memory-to-session-api
 - Nov 30, 2026: https://quarkus.io/blog/context-compaction/

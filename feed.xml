@@ -6,20 +6,27 @@
     <description>The curated guide to AI on the JVM — compare Java AI agent frameworks (Spring AI, LangChain4j, Koog), run LLMs locally, and find MCP tools and resources.</description>
     <language>en-us</language>
     <atom:link href="https://ai4jvm.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 13 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Google ADK for Java 2.0.0 Released</title>
+      <link>https://github.com/google/adk-java/releases/tag/v2.0.0</link>
+      <guid isPermaLink="true">https://github.com/google/adk-java/releases/tag/v2.0.0</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>adds graph workflows that compose agents, typed Java functions, tools and nested workflows with routing, parallel branches, loops and model-chosen routes, per-node timeouts, retries and &lt;code&gt;requestInput&lt;/code&gt; pauses, and OpenTelemetry spans for workflows; defaults tighten for file URIs, code execution containers, YAML &lt;code&gt;config_path&lt;/code&gt; and the dev server</description>
+    </item>
+    <item>
+      <title>OpenAI Java SDK 5.3.0 Released</title>
+      <link>https://github.com/openai/openai-java/releases/tag/v5.3.0</link>
+      <guid isPermaLink="true">https://github.com/openai/openai-java/releases/tag/v5.3.0</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>lets Java callers observe retry waits and final call outcomes; the 5.2.0 release two days earlier added agent session expiration</description>
+    </item>
     <item>
       <title>Quarkus LangChain4j 2.1.0.CR1 Released</title>
       <link>https://github.com/quarkiverse/quarkus-langchain4j/releases/tag/2.1.0.CR1</link>
       <guid isPermaLink="true">https://github.com/quarkiverse/quarkus-langchain4j/releases/tag/2.1.0.CR1</guid>
       <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
       <description>first release candidate of 2.1, moving to LangChain4j 1.25.0: adds Responses API support and per-request reasoning effort for Azure OpenAI chat models, records AI service arguments, results and cache and reasoning token counts on tracing spans, adds email and SSH chat route connectors and an Infinispan memory store, and honors &lt;code&gt;max-tool-calling-round-trips&lt;/code&gt; in blocking AI service methods</description>
-    </item>
-    <item>
-      <title>OpenAI Java SDK 5.2.0 Released</title>
-      <link>https://github.com/openai/openai-java/releases/tag/v5.2.0</link>
-      <guid isPermaLink="true">https://github.com/openai/openai-java/releases/tag/v5.2.0</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>adds agent session expiration to the API; the day-earlier 5.1.0 added GPT-6.3 Astra to Responses and Chat Completions, Responses audio inputs, hosted and client-side video reads, and persistent reasoning and clock tools</description>
     </item>
     <item>
       <title>Akka SDK 3.7.4 Released</title>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://spring.io/blog/2026/12/03/spring-ai-agent-announcement</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <description>S&amp;eacute;bastien Deleuze announces Spring AI Agent 0.8.0, a new project incubating in &lt;code&gt;spring-projects-experimental&lt;/code&gt; that builds on Spring AI 2.1 with an &lt;code&gt;Agent&amp;lt;I, O&amp;gt;&lt;/code&gt; abstraction, graph-based agent composition, durability and A2A support, planned to merge into Spring AI 3.0 in May 2027</description>
-    </item>
-    <item>
-      <title>Google ADK for Java 1.16.0 Released</title>
-      <link>https://github.com/google/adk-java/releases/tag/v1.16.0</link>
-      <guid isPermaLink="true">https://github.com/google/adk-java/releases/tag/v1.16.0</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <description>adds chat and task agent modes for workflows, single-turn sub-agents callable as tools, run-time schema validation of node inputs, outputs and state writes, and model callbacks in live runs, plus adk-web 1.0.7 under &lt;code&gt;/dev/apps&lt;/code&gt; and streaming function-call fixes</description>
     </item>
     <item>
       <title>Koog 1.4.0 Released</title>
