@@ -1446,7 +1446,7 @@ Yes. Most Java AI frameworks run on any JVM language. Embabel is written in Kotl
 ## Year in Review: `/2026/`
 
 A standalone page at `2026/index.html` (same theme and inline-CSS, no-build rules as `index.html`) summarizing
-2026 on AI4JVM: headline numbers, the year's 1.0 and major-version milestones, monthly growth charts, the
+2026 on AI4JVM: headline numbers, public adoption data (Datadog, Azul, BellSoft, GitHub stars), the year's 1.0 and major-version milestones, monthly growth charts, the
 projects with the most release headlines, and the top News sources. Every figure is counted from this
 repository's Git history (Mar 16 to Dec 14, 2026); milestone dates come from Maven Central or the linked
 announcement. The page's footer explains the counting method. Not linked from `index.html` or `sitemap.xml`

@@ -129,6 +129,26 @@
     .sources b { display: block; font-family: var(--font-heading); font-size: 1.5rem; color: var(--text-bright); font-variant-numeric: tabular-nums; }
     .sources span { color: var(--text-muted); font-size: .8125rem; }
 
+    /* Adoption */
+    .adopt { display: grid; grid-template-columns: 1.3fr 1fr; gap: 1px; background: var(--border); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
+    .adopt > div { background: var(--card); padding: 1.5rem 1.35rem; min-width: 0; }
+    .adopt .hero-stat { grid-row: span 3; }
+    .adopt .num { font-family: var(--font-heading); font-size: clamp(2.25rem, 6vw, 3.25rem); font-weight: 800; color: var(--gold); line-height: 1; letter-spacing: -.03em; }
+    .adopt h3 { font-family: var(--font-heading); color: var(--text-bright); font-size: 1rem; margin: .5rem 0 .25rem; }
+    .adopt p { color: var(--text-muted); font-size: .875rem; }
+    .adopt .src { display: block; margin-top: .5rem; font-size: .75rem; color: var(--text-muted); }
+    .adopt .src a { color: var(--link); }
+    .pair { display: grid; grid-template-columns: 4.5rem 1fr 3.5rem; gap: .6rem; align-items: center; margin-top: 1.1rem; font-size: .8125rem; }
+    .pair .track { height: 22px; background: var(--surface); border-radius: 4px; overflow: hidden; }
+    .pair .track span { display: block; height: 100%; background: var(--gold); border-radius: 0 4px 4px 0; }
+    .pair .track span.muted { background: #6b5a3c; }
+    .pair b { color: var(--text-bright); text-align: right; font-variant-numeric: tabular-nums; }
+    .stars { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; margin-top: 1.5rem; }
+    .stars li { background: var(--card); padding: .9rem 1.1rem; }
+    .stars b { display: block; font-family: var(--font-heading); font-size: 1.375rem; color: var(--text-bright); }
+    .stars a { font-size: .8125rem; color: var(--text-muted); text-decoration: none; }
+    .stars a:hover { color: var(--link-hover); }
+
     .cta { margin: 3.5rem 0 0; padding: 2rem 1.75rem; border: 1px solid rgba(201,160,92,.35); border-radius: var(--radius); background: linear-gradient(135deg, rgba(201,160,92,.12), rgba(201,160,92,.02)); }
     .cta h2 { font-family: var(--font-heading); color: var(--text-bright); font-size: 1.375rem; margin-bottom: .4rem; }
     .cta .actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1rem; }
@@ -145,6 +165,9 @@
       .stats { grid-template-columns: repeat(2, 1fr); }
       .charts { grid-template-columns: 1fr; }
       .sources { grid-template-columns: repeat(2, 1fr); }
+      .adopt { grid-template-columns: 1fr; }
+      .adopt .hero-stat { grid-row: auto; }
+      .stars { grid-template-columns: repeat(2, 1fr); }
     }
     @media (max-width: 560px) {
       .container, .nav-inner { padding-left: 1.1rem; padding-right: 1.1rem; }
@@ -178,6 +201,7 @@
     <a class="nav-logo" href="/"><span class="ai">AI</span>4JVM</a>
     <div class="nav-links">
       <a href="#numbers">Numbers</a>
+      <a href="#adoption">Adoption</a>
       <a href="#milestones">Milestones</a>
       <a href="#growth">Growth</a>
       <a href="#releases">Releases</a>
@@ -223,6 +247,47 @@
       </div>
     </div>
   </div>
+</section>
+
+<section id="adoption">
+  <h2 class="section-title">Java AI Adoption in 2026</h2>
+  <p class="section-subtitle">What public industry data says about AI on the JVM this year.</p>
+  <div class="adopt">
+    <div class="hero-stat">
+      <div class="num">3&times;</div>
+      <h3>Java services with an AI or ML dependency</h3>
+      <p>Java's AI adoption has tripled since early 2025, and grew faster than other ecosystems in relative terms. Datadog names Spring AI and LangChain4j as the libraries behind it.</p>
+      <div class="pair" role="img" aria-label="4.6% of Java services in January 2025, 14.1% in October 2026">
+        <span>Jan 2025</span><span class="track"><span class="muted" style="width:32.6%"></span></span><b>4.6%</b>
+        <span>Oct 2026</span><span class="track"><span style="width:100%"></span></span><b>14.1%</b>
+      </div>
+      <span class="src">Source: <a href="https://www.datadoghq.com/state-of-java/">Datadog, State of Java 2026</a> (APM data from Java services)</span>
+    </div>
+    <div>
+      <div class="num">62%</div>
+      <h3>of organizations use Java to code AI functionality</h3>
+      <p>Up from 50% the year before. 31% say more than half of the Java applications they build now contain AI functionality.</p>
+      <span class="src">Source: <a href="https://www.azul.com/newsroom/azul-2026-state-of-java-survey-report-62-of-enterprises-now-leverage-java-to-power-ai-functionality-41-rely-on-high-performance-java-platforms-to-reduce-cloud-compute-costs/">Azul, 2026 State of Java Survey</a> (2,039 respondents, Feb 10, 2026)</span>
+    </div>
+    <div>
+      <div class="num">98%</div>
+      <h3>of Java developers use AI</h3>
+      <p>93% debug with AI and 77% use it in code review, but fewer than 1% of teams let AI approve most pull requests.</p>
+      <span class="src">Source: <a href="https://itbusinessnet.com/2026/11/bellsoft-survey-java-developers-not-quite-ready-for-ai-that-acts-on-its-own/">BellSoft survey</a> (360 developers at Devoxx Belgium 2026, Nov 17, 2026)</span>
+    </div>
+  </div>
+  <h3 class="section-title" style="font-size:1.125rem;margin-top:2.5rem">GitHub Stars, Year-End Snapshot</h3>
+  <p class="section-subtitle">Stars on the main repositories of this year's headline frameworks and SDKs, as shown by GitHub on December 14, 2026.</p>
+  <ul class="stars">
+    <li><b>13.5k</b><a href="https://github.com/langchain4j/langchain4j">LangChain4j</a></li>
+    <li><b>9.8k</b><a href="https://github.com/spring-projects/spring-ai">Spring AI</a></li>
+    <li><b>6.7k</b><a href="https://github.com/agentscope-ai/agentscope-java">AgentScope Java</a></li>
+    <li><b>4.7k</b><a href="https://github.com/JetBrains/koog">Koog</a></li>
+    <li><b>4.6k</b><a href="https://github.com/embabel/embabel-agent">Embabel</a></li>
+    <li><b>3.8k</b><a href="https://github.com/modelcontextprotocol/java-sdk">MCP Java SDK</a></li>
+    <li><b>1.8k</b><a href="https://github.com/google/adk-java">Google ADK for Java</a></li>
+    <li><b>522</b><a href="https://github.com/a2aproject/a2a-java">A2A Java SDK</a></li>
+  </ul>
 </section>
 
 <section id="milestones">
@@ -331,7 +396,7 @@
 
 <div class="method">
   <p><strong>How these numbers were counted.</strong> All figures come from the <a href="https://github.com/jamesward/ai4jvm">ai4jvm repository</a>'s Git history from March 16 to December 14, 2026. Headlines are distinct items ever listed in the News section; three items that repeated the same news from a second source are counted once. Release headlines count News items about a project's own releases. Listings are cards in the Frameworks, Code Assistants, Inference and Resources sections. Community contributors are distinct commit authors other than the maintainer and bots.</p>
-  <p>Milestone dates are the release's publication date on Maven Central or its announcement, as shown in the linked page.</p>
+  <p>Adoption figures are quoted from the linked reports, which use different methods: Datadog measures instrumented Java services, Azul surveys Java professionals, and BellSoft surveyed conference attendees. Milestone dates are the release's publication date on Maven Central or its announcement, as shown in the linked page.</p>
 </div>
 
 </main>
