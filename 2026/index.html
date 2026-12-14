@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Java AI in 2026: Year in Review — AI4JVM</title>
+  <meta name="description" content="2026 on AI4JVM: eight Java AI projects reached 1.0, Spring AI 2.0 and MCP Java SDK 2.0 shipped, and the guide grew from 28 to 136 listings. The year in numbers.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="James Ward">
+  <meta name="theme-color" content="#111113">
+  <link rel="canonical" href="https://ai4jvm.com/2026/">
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/favicon-192.png">
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="AI4JVM News (RSS)">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Java AI in 2026: Year in Review — AI4JVM">
+  <meta property="og:description" content="Eight Java AI projects reached 1.0, Spring AI 2.0 and MCP Java SDK 2.0 shipped, and AI4JVM grew from 28 to 136 listings.">
+  <meta property="og:url" content="https://ai4jvm.com/2026/">
+  <meta property="og:site_name" content="AI4JVM">
+  <meta property="og:image" content="https://ai4jvm.com/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@_jamesward">
+  <style>
+    :root {
+      --bg: #111113; --surface: #18181b; --card: #1f1f23; --card-hover: #242429;
+      --border: #2a2a2e; --gold: #c9a05c; --gold-light: #e8d5a8; --gold-dim: rgba(201,160,92,.15);
+      --link: #8aaccc; --link-hover: #b8d4ec; --text: #c8c8cc; --text-muted: #87878c; --text-bright: #eaeaed;
+      --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      --font-heading: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      --radius: 8px; --max-w: 1080px;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: var(--font-body); background: var(--bg); color: var(--text); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+    body::before {
+      content: ''; position: fixed; inset: 0; z-index: 9999; pointer-events: none; opacity: .035;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      background-size: 200px 200px;
+    }
+    a { color: var(--link); text-decoration: none; transition: color .15s; }
+    a:hover { color: var(--link-hover); }
+    p a, li a { text-decoration: underline; text-underline-offset: 2px; }
+    .container { max-width: var(--max-w); margin: 0 auto; padding: 0 1.5rem; }
+
+    nav { position: sticky; top: 0; z-index: 100; background: rgba(17,17,19,.92); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); }
+    .nav-inner { max-width: var(--max-w); margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .625rem 1.5rem; }
+    .nav-logo { font-family: var(--font-heading); font-size: 1.125rem; font-weight: 800; color: var(--text-bright); letter-spacing: -.01em; text-decoration: none; }
+    .nav-logo .ai { color: var(--gold); }
+    .nav-links { display: flex; gap: 1.25rem; overflow-x: auto; scrollbar-width: none; }
+    .nav-links::-webkit-scrollbar { display: none; }
+    .nav-links a { color: var(--text-muted); font-size: .8125rem; font-weight: 500; white-space: nowrap; text-decoration: none; }
+    .nav-links a:hover { color: var(--text-bright); }
+
+    .hero { border-bottom: 1px solid var(--border); background:
+      radial-gradient(ellipse 70% 90% at 85% 0%, rgba(201,160,92,.16), transparent 60%),
+      radial-gradient(ellipse 50% 70% at 0% 100%, rgba(138,172,204,.08), transparent 60%); }
+    .hero .container { padding-top: 4.5rem; padding-bottom: 3.5rem; }
+    .kicker { font-size: .75rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); margin-bottom: .75rem; }
+    h1 { font-family: var(--font-heading); font-size: clamp(2.25rem, 7vw, 4rem); font-weight: 800; color: var(--text-bright); letter-spacing: -.03em; line-height: 1.05; margin-bottom: 1rem; }
+    h1 em {
+      font-style: normal;
+      background: linear-gradient(90deg, var(--gold) 0%, var(--gold-light) 25%, var(--gold) 50%, var(--gold-light) 75%, var(--gold) 100%);
+      background-size: 200% auto; -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+      animation: shimmer 6s linear infinite;
+    }
+    @keyframes shimmer { 0% { background-position: -200% center; } 100% { background-position: 200% center; } }
+    .hero p.lede { font-size: clamp(1rem, 2.4vw, 1.175rem); max-width: 44rem; color: var(--text); }
+
+    section { padding: 3.5rem 0 0; }
+    .section-title { font-family: var(--font-heading); font-size: 1.5rem; font-weight: 700; color: var(--text-bright); letter-spacing: -.01em; padding-top: 1.25rem; border-top: 1px solid var(--border); margin-bottom: .35rem; }
+    .section-subtitle { color: var(--text-muted); font-size: .9375rem; margin-bottom: 1.5rem; max-width: 44rem; }
+
+    /* Headline numbers */
+    .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
+    .stat { background: var(--card); padding: 1.5rem 1.25rem; transition: background .15s; }
+    .stat:hover { background: var(--card-hover); }
+    .stat .num { font-family: var(--font-heading); font-size: clamp(2.25rem, 6vw, 3.25rem); font-weight: 800; color: var(--gold); line-height: 1; letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+    .stat .label { color: var(--text-bright); font-weight: 600; margin-top: .5rem; }
+    .stat .detail { color: var(--text-muted); font-size: .8125rem; margin-top: .15rem; }
+
+    /* Big callout */
+    .callout { display: grid; grid-template-columns: auto 1fr; gap: 1.5rem; align-items: center; background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.75rem; }
+    .callout .big { font-family: var(--font-heading); font-size: clamp(3.5rem, 12vw, 6rem); font-weight: 800; color: var(--gold); line-height: .9; letter-spacing: -.04em; }
+    .callout h3 { font-family: var(--font-heading); color: var(--text-bright); font-size: 1.25rem; margin-bottom: .5rem; }
+    .chips { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .75rem; }
+    .chip { font-size: .8125rem; padding: .2rem .6rem; border-radius: 999px; background: var(--gold-dim); color: var(--gold-light); border: 1px solid rgba(201,160,92,.3); white-space: nowrap; }
+    .chip.alt { background: rgba(138,172,204,.1); color: var(--link-hover); border-color: rgba(138,172,204,.3); }
+
+    /* Timeline */
+    .timeline { list-style: none; position: relative; margin-left: .35rem; }
+    .timeline::before { content: ''; position: absolute; left: 0; top: .5rem; bottom: .5rem; width: 1px; background: var(--border); }
+    .timeline li { position: relative; padding: 0 0 1.4rem 1.5rem; }
+    .timeline li::before { content: ''; position: absolute; left: -4px; top: .5rem; width: 9px; height: 9px; border-radius: 50%; background: var(--bg); border: 2px solid var(--gold); }
+    .timeline li.major::before { background: var(--gold); }
+    .timeline time { display: block; font-size: .75rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--gold); }
+    .timeline .t { font-family: var(--font-heading); font-weight: 700; color: var(--text-bright); font-size: 1.0625rem; }
+    .timeline .t a { color: var(--text-bright); text-decoration-color: rgba(234,234,237,.35); }
+    .timeline .t a:hover { color: var(--gold-light); }
+    .timeline p { color: var(--text-muted); font-size: .9rem; max-width: 46rem; }
+
+    /* Charts */
+    .charts { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--border); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
+    .chart { background: var(--card); padding: 1.25rem 1.25rem 1rem; min-width: 0; }
+    .chart h3 { font-family: var(--font-heading); color: var(--text-bright); font-size: 1rem; }
+    .chart .sub { color: var(--text-muted); font-size: .8125rem; margin-bottom: 1rem; }
+    .bars { display: grid; grid-template-columns: repeat(10, 1fr); gap: 4px; align-items: end; height: 180px; border-bottom: 1px solid var(--border); }
+    .bar { position: relative; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; cursor: default; }
+    .bar .fill { width: 100%; max-width: 34px; background: var(--gold); border-radius: 4px 4px 0 0; min-height: 2px; transition: background .15s; }
+    .bar .v { font-size: .6875rem; color: var(--text); margin-bottom: 3px; font-variant-numeric: tabular-nums; }
+    .bar:hover .fill, .bar:focus .fill { background: var(--gold-light); }
+    .bar:hover .v { color: var(--text-bright); }
+    .bars-x { display: grid; grid-template-columns: repeat(10, 1fr); gap: 4px; margin-top: .35rem; }
+    .bars-x span { text-align: center; font-size: .6875rem; color: var(--text-muted); }
+    .chart .note { color: var(--text-muted); font-size: .75rem; margin-top: .75rem; }
+
+    /* Leaderboard */
+    .board { list-style: none; background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: .5rem 1.25rem; }
+    .board li { display: grid; grid-template-columns: minmax(8rem, 13rem) 1fr 2rem; align-items: center; gap: .75rem; padding: .55rem 0; border-bottom: 1px solid var(--border); }
+    .board li:last-child { border-bottom: 0; }
+    .board .name { color: var(--text-bright); font-weight: 500; font-size: .9375rem; }
+    .board .track { height: 8px; background: var(--surface); border-radius: 4px; overflow: hidden; }
+    .board .track span { display: block; height: 100%; background: var(--gold); border-radius: 0 4px 4px 0; }
+    .board .n { text-align: right; font-variant-numeric: tabular-nums; color: var(--text-bright); font-weight: 600; }
+
+    /* Sources */
+    .sources { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
+    .sources div { background: var(--card); padding: 1rem 1.1rem; }
+    .sources b { display: block; font-family: var(--font-heading); font-size: 1.5rem; color: var(--text-bright); font-variant-numeric: tabular-nums; }
+    .sources span { color: var(--text-muted); font-size: .8125rem; }
+
+    .cta { margin: 3.5rem 0 0; padding: 2rem 1.75rem; border: 1px solid rgba(201,160,92,.35); border-radius: var(--radius); background: linear-gradient(135deg, rgba(201,160,92,.12), rgba(201,160,92,.02)); }
+    .cta h2 { font-family: var(--font-heading); color: var(--text-bright); font-size: 1.375rem; margin-bottom: .4rem; }
+    .cta .actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1rem; }
+    .btn { display: inline-block; padding: .55rem 1.1rem; border-radius: 6px; font-weight: 600; font-size: .9rem; text-decoration: none; border: 1px solid var(--border); color: var(--text-bright); background: var(--surface); }
+    .btn.primary { background: var(--gold); border-color: var(--gold); color: #1a1408; }
+    .btn:hover { color: var(--text-bright); border-color: var(--gold); }
+    .btn.primary:hover { color: #1a1408; background: var(--gold-light); }
+
+    .method { color: var(--text-muted); font-size: .8125rem; margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--border); }
+    .method p + p { margin-top: .5rem; }
+    footer { text-align: center; padding: 2.5rem 1.5rem; color: var(--text-muted); font-size: .8125rem; }
+
+    @media (max-width: 860px) {
+      .stats { grid-template-columns: repeat(2, 1fr); }
+      .charts { grid-template-columns: 1fr; }
+      .sources { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 560px) {
+      .container, .nav-inner { padding-left: 1.1rem; padding-right: 1.1rem; }
+      .hero .container { padding-top: 3rem; padding-bottom: 2.5rem; }
+      .stat { padding: 1.1rem 1rem; }
+      .callout { grid-template-columns: 1fr; gap: .75rem; padding: 1.35rem; }
+      .board { padding: .25rem 1rem; }
+      .board li { grid-template-columns: 1fr 2rem; row-gap: .35rem; }
+      .board .track { grid-column: 1 / -1; grid-row: 2; }
+      .bars { height: 150px; gap: 3px; }
+      .bars-x { gap: 3px; }
+    }
+    @media (prefers-reduced-motion: reduce) { h1 em { animation: none; } html { scroll-behavior: auto; } }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Java AI in 2026: Year in Review",
+    "url": "https://ai4jvm.com/2026/",
+    "datePublished": "2026-12-14",
+    "author": { "@type": "Person", "name": "James Ward" },
+    "isPartOf": { "@id": "https://ai4jvm.com/#website" },
+    "about": ["Java", "Kotlin", "JVM", "AI", "LLMs", "MCP"]
+  }
+  </script>
+</head>
+<body>
+<nav>
+  <div class="nav-inner">
+    <a class="nav-logo" href="/"><span class="ai">AI</span>4JVM</a>
+    <div class="nav-links">
+      <a href="#numbers">Numbers</a>
+      <a href="#milestones">Milestones</a>
+      <a href="#growth">Growth</a>
+      <a href="#releases">Releases</a>
+      <a href="/">The Guide &rarr;</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="container">
+    <div class="kicker">AI4JVM &middot; Year in Review</div>
+    <h1>2026: the year Java AI <em>went 1.0</em></h1>
+    <p class="lede">AI4JVM launched on March 16, 2026. In the nine months since, eight JVM AI projects shipped their first 1.0, Spring AI&nbsp;2.0 and the MCP Java SDK&nbsp;2.0 went GA, and the guide grew almost fivefold. Here is the year in numbers.</p>
+  </div>
+</header>
+
+<main class="container">
+
+<section id="numbers">
+  <h2 class="section-title">2026 by the Numbers</h2>
+  <p class="section-subtitle">Everything here is counted from the site's own history, March 16 to December 14, 2026.</p>
+  <div class="stats">
+    <div class="stat"><div class="num">231</div><div class="label">News headlines</div><div class="detail">releases, articles, podcasts and talks</div></div>
+    <div class="stat"><div class="num">119</div><div class="label">Release notes covered</div><div class="detail">GitHub releases from 25 projects</div></div>
+    <div class="stat"><div class="num">136</div><div class="label">Listings in the guide</div><div class="detail">up from 28 at launch (4.9&times;)</div></div>
+    <div class="stat"><div class="num">58</div><div class="label">People to follow</div><div class="detail">up from 16 at launch</div></div>
+    <div class="stat"><div class="num">168</div><div class="label">Pull requests merged</div><div class="detail">406 commits to the site</div></div>
+    <div class="stat"><div class="num">21</div><div class="label">Community contributors</div><div class="detail">who added commits to the site</div></div>
+  </div>
+</section>
+
+<section id="ga">
+  <div class="callout">
+    <div class="big">8</div>
+    <div>
+      <h3>projects reached 1.0 this year</h3>
+      <p>And seven more shipped a new major version. Java and Kotlin developers now have stable, supported foundations for agents, tools and agent-to-agent protocols.</p>
+      <div class="chips">
+        <span class="chip">ADK for Java 1.0</span><span class="chip">Koog 1.0</span><span class="chip">A2A Java SDK 1.0</span><span class="chip">Embabel 1.0</span><span class="chip">GPULlama3.java 1.0</span><span class="chip">Quarkus Flow 1.0</span><span class="chip">Gen AI SDK for Kotlin 1.0</span><span class="chip">ADK for Kotlin 1.0</span>
+      </div>
+      <div class="chips">
+        <span class="chip alt">Micronaut 5.0</span><span class="chip alt">MCP Java SDK 2.0</span><span class="chip alt">Spring AI 2.0</span><span class="chip alt">AgentScope Java 2.0</span><span class="chip alt">Quarkus LangChain4j 2.0</span><span class="chip alt">OpenAI Java SDK 5.0</span><span class="chip alt">ADK for Kotlin 2.0</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="milestones">
+  <h2 class="section-title">Milestones</h2>
+  <p class="section-subtitle">The releases and announcements that defined Java AI in 2026.</p>
+  <ol class="timeline">
+    <li class="major"><time datetime="2026-03-16">Mar 16</time><div class="t"><a href="/">AI4JVM launches</a></div><p>A curated guide to AI on the JVM, starting with 28 listings and 16 people to follow.</p></li>
+    <li class="major"><time datetime="2026-03-30">Mar 30</time><div class="t"><a href="https://developers.googleblog.com/announcing-adk-for-java-100-building-the-future-of-ai-agents-in-java/">Google ADK for Java 1.0.0</a></div><p>Google's Agent Development Kit for Java hits 1.0 with a plugin architecture, context compaction and human-in-the-loop support.</p></li>
+    <li><time datetime="2026-05-20">May 20</time><div class="t"><a href="https://micronaut.io/2026/05/20/micronaut-framework-5-0-0-released/">Micronaut Framework 5.0.0</a></div><p>A platform refresh across 70+ modules, including a new Micronaut MCP module built on the MCP Java SDK.</p></li>
+    <li class="major"><time datetime="2026-05-21">May 21</time><div class="t"><a href="https://blog.jetbrains.com/ai/2026/05/koog-1-0-is-out-stable-core-better-interop-and-multiplatform-observability/">Koog 1.0</a></div><p>JetBrains' agent framework reaches a stable core with a one-year API guarantee and a redesigned Java interop layer.</p></li>
+    <li class="major"><time datetime="2026-06-10">Jun 10</time><div class="t"><a href="https://quarkus.io/blog/a2a-java-sdk-1-0-0-final-released/">A2A Java SDK 1.0</a></div><p>The Agent2Agent Java SDK ships 1.0.0.Final with JSON-RPC, gRPC and REST transports and a cross-SDK interop test kit.</p></li>
+    <li class="major"><time datetime="2026-06-11">Jun 11</time><div class="t"><a href="https://github.com/modelcontextprotocol/java-sdk/releases/tag/v2.0.0">MCP Java SDK 2.0.0</a></div><p>The first major version since 1.x tracks the 2025-11-25 MCP spec and deprecates SSE in favor of Streamable HTTP.</p></li>
+    <li class="major"><time datetime="2026-06-12">Jun 12</time><div class="t"><a href="https://spring.io/blog/2026/06/12/spring-ai-2-0-0-GA-available-now">Spring AI 2.0.0 GA</a></div><p>Built on Spring Boot 4, with tool calling as a composable advisor-chain component and annotation-driven MCP integration.</p></li>
+    <li><time datetime="2026-07-10">Jul 10</time><div class="t"><a href="https://java.agentscope.io/v2/en/blogs/agentscope-v2-release.html">AgentScope Java 2.0</a></div><p>Alibaba's JVM-native agent framework goes GA with event streaming, permission-gated tools and sandboxed workspaces.</p></li>
+    <li class="major"><time datetime="2026-07-20">Jul 20</time><div class="t"><a href="https://github.com/embabel/embabel-agent/releases/tag/v1.0.0">Embabel 1.0.0</a></div><p>The agent framework's first stable release promotes its RAG APIs to production status and resolves entirely from Maven Central.</p></li>
+    <li class="major"><time datetime="2026-07-28">Jul 28</time><div class="t"><a href="https://github.com/beehive-lab/GPULlama3.java/releases/tag/v1.0.0">GPULlama3.java 1.0.0</a></div><p>TornadoVM-backed GPU inference for Llama models becomes a plain Maven or Gradle dependency.</p></li>
+    <li class="major"><time datetime="2026-08-20">Aug 20</time><div class="t"><a href="https://quarkus.io/blog/quarkus-flow-1-0-0-released/">Quarkus Flow 1.0.0</a></div><p>Quarkus's embedded workflow engine goes stable, with LangChain4j integration for agentic pipelines.</p></li>
+    <li class="major"><time datetime="2026-09-03">Sep 3</time><div class="t"><a href="https://cloud.google.com/blog/topics/developers-practitioners/announcing-the-google-gen-ai-sdk-for-kotlin-10-idiomatic-multiplatform-access-to-gemini">Google Gen AI SDK for Kotlin 1.0</a></div><p>A Kotlin Multiplatform SDK for Gemini with coroutine-based streaming and automatic function calling.</p></li>
+    <li class="major"><time datetime="2026-09-09">Sep 9</time><div class="t"><a href="https://developers.googleblog.com/announcing-adk-for-kotlin-10-building-production-ready-ai-agents-in-kotlin-android-and-beyond/">ADK for Kotlin 1.0</a></div><p>Feature parity with ADK Core, plus on-device inference and compile-time tool-schema generation.</p></li>
+    <li><time datetime="2026-11-20">Nov 20</time><div class="t"><a href="https://github.com/spring-projects/spring-ai/releases/tag/v2.1.0">Spring AI 2.1.0</a></div><p>Adds async MCP client and server APIs and session recall, followed by a run of posts on decision models, tool-call confirmation and the Session API.</p></li>
+    <li><time datetime="2026-11-28">Nov 28</time><div class="t"><a href="https://github.com/quarkiverse/quarkus-langchain4j/releases/tag/2.0.0">Quarkus LangChain4j 2.0.0</a></div><p>The 2.0 GA for Quarkus 4, with AI services that are injectable CDI beans.</p></li>
+    <li><time datetime="2026-12-03">Dec 3</time><div class="t"><a href="https://spring.io/blog/2026/12/03/spring-ai-agent-announcement">Spring AI Agent announced</a></div><p>A new type-safe <code>Agent&lt;I, O&gt;</code> abstraction with graph composition and A2A support, planned to merge into Spring AI 3.0.</p></li>
+    <li><time datetime="2026-12-06">Dec 6</time><div class="t"><a href="https://github.com/openai/openai-java/releases/tag/v5.0.0">OpenAI Java SDK 5.0.0</a></div><p>A new major version that drops the Assistants and Threads bindings in favor of Responses and Conversations.</p></li>
+    <li><time datetime="2026-12-07">Dec 7</time><div class="t"><a href="https://github.com/google/adk-kotlin/releases/tag/v2.0.0">ADK for Kotlin 2.0.0</a></div><p>Graph workflows that compose agents, tools and nested workflows with routing, parallel branches and loops.</p></li>
+  </ol>
+</section>
+
+<section id="growth">
+  <h2 class="section-title">How the Guide Grew</h2>
+  <p class="section-subtitle">A quiet spring, then a summer surge: July and August added 68 listings, and November was the busiest month for news.</p>
+  <div class="charts">
+    <div class="chart">
+      <h3>Listings in the guide</h3>
+      <div class="sub">Projects, tools and resources at the end of each month</div>
+      <div class="bars" role="img" aria-label="Listings at month end: Mar 44, Apr 52, May 52, Jun 52, Jul 103, Aug 120, Sep 133, Oct 135, Nov 136, Dec 136">
+        <div class="bar" title="Mar: 44 listings"><span class="v">44</span><div class="fill" style="height:32%"></div></div>
+        <div class="bar" title="Apr: 52 listings"><span class="v">52</span><div class="fill" style="height:38%"></div></div>
+        <div class="bar" title="May: 52 listings"><span class="v">52</span><div class="fill" style="height:38%"></div></div>
+        <div class="bar" title="Jun: 52 listings"><span class="v">52</span><div class="fill" style="height:38%"></div></div>
+        <div class="bar" title="Jul: 103 listings"><span class="v">103</span><div class="fill" style="height:76%"></div></div>
+        <div class="bar" title="Aug: 120 listings"><span class="v">120</span><div class="fill" style="height:88%"></div></div>
+        <div class="bar" title="Sep: 133 listings"><span class="v">133</span><div class="fill" style="height:98%"></div></div>
+        <div class="bar" title="Oct: 135 listings"><span class="v">135</span><div class="fill" style="height:99%"></div></div>
+        <div class="bar" title="Nov: 136 listings"><span class="v">136</span><div class="fill" style="height:100%"></div></div>
+        <div class="bar" title="Dec 14: 136 listings"><span class="v">136</span><div class="fill" style="height:100%"></div></div>
+      </div>
+      <div class="bars-x"><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span></div>
+      <p class="note">28 on launch day; 44 by the end of March.</p>
+    </div>
+    <div class="chart">
+      <h3>News headlines added</h3>
+      <div class="sub">New items in the News section each month</div>
+      <div class="bars" role="img" aria-label="News headlines added per month: Mar 10, Apr 1, May 2, Jun 2, Jul 29, Aug 37, Sep 47, Oct 10, Nov 56, Dec 37">
+        <div class="bar" title="Mar: 10 headlines"><span class="v">10</span><div class="fill" style="height:18%"></div></div>
+        <div class="bar" title="Apr: 1 headline"><span class="v">1</span><div class="fill" style="height:2%"></div></div>
+        <div class="bar" title="May: 2 headlines"><span class="v">2</span><div class="fill" style="height:4%"></div></div>
+        <div class="bar" title="Jun: 2 headlines"><span class="v">2</span><div class="fill" style="height:4%"></div></div>
+        <div class="bar" title="Jul: 29 headlines"><span class="v">29</span><div class="fill" style="height:52%"></div></div>
+        <div class="bar" title="Aug: 37 headlines"><span class="v">37</span><div class="fill" style="height:66%"></div></div>
+        <div class="bar" title="Sep: 47 headlines"><span class="v">47</span><div class="fill" style="height:84%"></div></div>
+        <div class="bar" title="Oct: 10 headlines"><span class="v">10</span><div class="fill" style="height:18%"></div></div>
+        <div class="bar" title="Nov: 56 headlines"><span class="v">56</span><div class="fill" style="height:100%"></div></div>
+        <div class="bar" title="Dec 1–14: 37 headlines"><span class="v">37</span><div class="fill" style="height:66%"></div></div>
+      </div>
+      <div class="bars-x"><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span></div>
+      <p class="note">December counts through Dec 14.</p>
+    </div>
+  </div>
+</section>
+
+<section id="releases">
+  <h2 class="section-title">Most Release Headlines</h2>
+  <p class="section-subtitle">Projects whose releases made the News section most often in 2026.</p>
+  <ol class="board">
+    <li><span class="name">Spring AI</span><span class="track"><span style="width:100%"></span></span><span class="n">12</span></li>
+    <li><span class="name">LangChain4j</span><span class="track"><span style="width:100%"></span></span><span class="n">12</span></li>
+    <li><span class="name">Quarkus LangChain4j</span><span class="track"><span style="width:83%"></span></span><span class="n">10</span></li>
+    <li><span class="name">OpenAI Java SDK</span><span class="track"><span style="width:83%"></span></span><span class="n">10</span></li>
+    <li><span class="name">Anthropic Java SDK</span><span class="track"><span style="width:75%"></span></span><span class="n">9</span></li>
+    <li><span class="name">A2A Java SDK</span><span class="track"><span style="width:75%"></span></span><span class="n">9</span></li>
+    <li><span class="name">TornadoVM</span><span class="track"><span style="width:67%"></span></span><span class="n">8</span></li>
+  </ol>
+  <h3 class="section-title" style="font-size:1.125rem;margin-top:2.5rem">Where the News Came From</h3>
+  <p class="section-subtitle">231 headlines from 23 sources. The top eight:</p>
+  <div class="sources">
+    <div><b>119</b><span>GitHub releases</span></div>
+    <div><b>29</b><span>foojay.io</span></div>
+    <div><b>16</b><span>spring.io</span></div>
+    <div><b>16</b><span>quarkus.io</span></div>
+    <div><b>8</b><span>inside.java</span></div>
+    <div><b>8</b><span>camel.apache.org</span></div>
+    <div><b>6</b><span>javapro.io</span></div>
+    <div><b>5</b><span>InfoQ</span></div>
+  </div>
+</section>
+
+<div class="cta">
+  <h2>Thank you for a great first year</h2>
+  <p>AI4JVM is built in the open. Suggest a project, a person or a headline, and follow along for 2027.</p>
+  <div class="actions">
+    <a class="btn primary" href="/">Explore the guide</a>
+    <a class="btn" href="/feed.xml">Subscribe via RSS</a>
+    <a class="btn" href="https://github.com/jamesward/ai4jvm">Contribute on GitHub</a>
+  </div>
+</div>
+
+<div class="method">
+  <p><strong>How these numbers were counted.</strong> All figures come from the <a href="https://github.com/jamesward/ai4jvm">ai4jvm repository</a>'s Git history from March 16 to December 14, 2026. Headlines are distinct items ever listed in the News section; three items that repeated the same news from a second source are counted once. Release headlines count News items about a project's own releases. Listings are cards in the Frameworks, Code Assistants, Inference and Resources sections. Community contributors are distinct commit authors other than the maintainer and bots.</p>
+  <p>Milestone dates are the release's publication date on Maven Central or its announcement, as shown in the linked page.</p>
+</div>
+
+</main>
+<footer>
+  <p>AI4JVM &mdash; Curating the Java AI ecosystem. Contributions welcome on <a href="https://github.com/jamesward/ai4jvm">GitHub</a>.</p>
+</footer>
+</body>
+</html>
