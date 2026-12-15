@@ -6,20 +6,41 @@
     <description>The curated guide to AI on the JVM — compare Java AI agent frameworks (Spring AI, LangChain4j, Koog), run LLMs locally, and find MCP tools and resources.</description>
     <language>en-us</language>
     <atom:link href="https://ai4jvm.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>ADK for Kotlin 2.1.0 Released</title>
+      <link>https://github.com/google/adk-kotlin/releases/tag/v2.1.0</link>
+      <guid isPermaLink="true">https://github.com/google/adk-kotlin/releases/tag/v2.1.0</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description>adds Gemini speech-to-text and text-to-speech stages to CascadeLive, which can now wait for a user to finish speaking and run tool calls in the background, lets live sessions run workflow nodes and graph agents, sends media in function responses to Claude and OpenAI, and supports &lt;code&gt;CompletionStage&lt;/code&gt; returns in &lt;code&gt;@tool&lt;/code&gt; methods</description>
+    </item>
+    <item>
+      <title>Anthropic Java SDK 3.22.0 Released</title>
+      <link>https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.22.0</link>
+      <guid isPermaLink="true">https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.22.0</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>moves plugins and plugin marketplaces out of beta, renaming several beta plugin types and methods, adds named resource IDs such as &lt;code&gt;session_id&lt;/code&gt; to webhook event data, and adds chat and session tags to the usage and cost reports</description>
+    </item>
+    <item>
+      <title>OpenAI Java SDK 5.4.0 Released</title>
+      <link>https://github.com/openai/openai-java/releases/tag/v5.4.0</link>
+      <guid isPermaLink="true">https://github.com/openai/openai-java/releases/tag/v5.4.0</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>adds organization and project text watermarking settings; the 5.3.0 release earlier the same day lets Java callers observe retry waits and final call outcomes</description>
+    </item>
+    <item>
+      <title>InfoQ Java News Roundup</title>
+      <link>https://www.infoq.com/news/2026/12/java-news-roundup-dec07-2026/</link>
+      <guid isPermaLink="true">https://www.infoq.com/news/2026/12/java-news-roundup-dec07-2026/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>weekly Java ecosystem roundup covering ADK for Kotlin 2.0, the experimental Spring AI Agent, TornadoVM 8.3.0 and its read-only MCP server for TornadoVM docs and examples, Spring Tools 5.5.0, Hibernate ORM 8.0.0.CR3 and the new Jakarta EE 12 schedule</description>
+    </item>
     <item>
       <title>Google ADK for Java 2.0.0 Released</title>
       <link>https://github.com/google/adk-java/releases/tag/v2.0.0</link>
       <guid isPermaLink="true">https://github.com/google/adk-java/releases/tag/v2.0.0</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <description>adds graph workflows that compose agents, typed Java functions, tools and nested workflows with routing, parallel branches, loops and model-chosen routes, per-node timeouts, retries and &lt;code&gt;requestInput&lt;/code&gt; pauses, and OpenTelemetry spans for workflows; defaults tighten for file URIs, code execution containers, YAML &lt;code&gt;config_path&lt;/code&gt; and the dev server</description>
-    </item>
-    <item>
-      <title>OpenAI Java SDK 5.3.0 Released</title>
-      <link>https://github.com/openai/openai-java/releases/tag/v5.3.0</link>
-      <guid isPermaLink="true">https://github.com/openai/openai-java/releases/tag/v5.3.0</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <description>lets Java callers observe retry waits and final call outcomes; the 5.2.0 release two days earlier added agent session expiration</description>
     </item>
     <item>
       <title>Quarkus LangChain4j 2.1.0.CR1 Released</title>
@@ -64,13 +85,6 @@
       <description>a patch release that fixes a race condition in the tools list filter, reverts Jackson 2 to 2.21.x, and moves to Reactor 2026.0.0</description>
     </item>
     <item>
-      <title>Anthropic Java SDK 3.21.0 Released</title>
-      <link>https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.21.0</link>
-      <guid isPermaLink="true">https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.21.0</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <description>adds the &lt;code&gt;mcp_server_name_invalid&lt;/code&gt; error code and reports automatic approvals of spend-limit increases, and deprecates three &lt;code&gt;delivery_health&lt;/code&gt; fields on telemetry destinations</description>
-    </item>
-    <item>
       <title>Google Gen AI Java SDK 2.9.0 Released</title>
       <link>https://github.com/googleapis/java-genai/releases/tag/v2.9.0</link>
       <guid isPermaLink="true">https://github.com/googleapis/java-genai/releases/tag/v2.9.0</guid>
@@ -97,13 +111,6 @@
       <guid isPermaLink="true">https://foojay.io/today/verifying-java-security-fixes-with-local-ai/</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <description>Matthaios Stavrou checks an AI-suggested JDBC fix with a JUnit and Mockito regression test that fails before the patch and passes after it, reruns it with Maven in an offline Docker container, and shows where his Hushavyr extension and Ollama fit into the review</description>
-    </item>
-    <item>
-      <title>ADK for Kotlin 2.0.0 Released</title>
-      <link>https://github.com/google/adk-kotlin/releases/tag/v2.0.0</link>
-      <guid isPermaLink="true">https://github.com/google/adk-kotlin/releases/tag/v2.0.0</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>adds graph workflows that compose agents, typed Kotlin functions, tools and nested workflows with routing, parallel branches and loops, live workflows through &lt;code&gt;Runner.runLive&lt;/code&gt;, and per-node timeouts, retries and &lt;code&gt;requestInput&lt;/code&gt; pauses; &lt;code&gt;AgentLoader&lt;/code&gt; is removed in favor of &lt;code&gt;AppLoader&lt;/code&gt;</description>
     </item>
     <item>
       <title>AgentScope Java 2.1.0-beta2 Released</title>
@@ -216,13 +223,6 @@
       <guid isPermaLink="true">https://foojay.io/today/evaluating-java-ai-agents-with-harness-evals/</guid>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
       <description>Geertjan Wielenga runs repeatable, scored evaluations of Spring AI and LangChain4j agents with the Apache 2.0 harness-evals framework: exposing the agent over HTTP, defining goldens and metrics, importing OpenTelemetry data, and failing CI builds on evaluation regressions</description>
-    </item>
-    <item>
-      <title>InfoQ Java News Roundup</title>
-      <link>https://www.infoq.com/news/2026/11/java-news-roundup-nov16-2026/</link>
-      <guid isPermaLink="true">https://www.infoq.com/news/2026/11/java-news-roundup-nov16-2026/</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <description>weekly Java ecosystem roundup covering LangChain4j 1.24.0 (a decision-model-based agentic pattern with &lt;code&gt;DecisionSchedulerPlanner&lt;/code&gt; and &lt;code&gt;DecisionModels&lt;/code&gt;, and resuming suspended agentic systems through &lt;code&gt;AgentMonitor&lt;/code&gt;), GA releases of Spring AI and other Spring projects, the November 2026 Oracle and BellSoft CPU releases, Lazy Constants targeted for JDK 28, and Helidon 27.0.2</description>
     </item>
     <item>
       <title>Spring AI 2.1.0 Released</title>
