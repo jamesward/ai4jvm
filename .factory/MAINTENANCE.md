@@ -183,7 +183,11 @@ nothing is not an action: even "waiting on the contributor" gets recorded.
   - **WebFetch** of `https://github.com/<repo>/releases` or `.../releases/tag/<tag>` for the
     release notes you describe. GitHub leaves the year out of dates from the current year, on both
     the list page and the tag page, so take the year from Maven Central, or from the tag in a git
-    clone for a project that isn't there (such as Akka).
+    clone for a project that isn't there (such as Akka). The time WebFetch shows has no zone but
+    is UTC (openai-java `v5.6.0` showed "16 Dec 07:06"; its pom's `Last-Modified` was 07:40 GMT),
+    so a release shown just after midnight is dated that day, even when its tag is from the day
+    before (Helidon `4.5.8`: tagged Dec 15, release page "16 Dec 01:09", dated Dec 16). `curl` of
+    github.com release pages gets HTTP 403 in cloud sessions, so WebFetch is the only reader.
     When the notes are in a `CHANGELOG.md`, fetch
     `https://raw.githubusercontent.com/<repo>/<branch>/CHANGELOG.md` with `curl`: WebFetch of the
     github.com page for the file returns only the page chrome (openai-java, Dec 12, 2026). Its
