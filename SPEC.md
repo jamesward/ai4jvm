@@ -139,9 +139,11 @@ are Java-specific (a Java build, tool, IDE or library is central to them). Gener
 reviewing or trusting AI-written code gets no item.
 Note: Every item starts with its own date, the release's or the article's publication date as the page itself shows it, in the form `Nov 4, 2026`, then a colon and the link. The published item shows the same date.
 
+- Dec 16, 2026: https://github.com/openai/openai-java/releases/tag/v5.6.0
+- Dec 16, 2026: https://github.com/helidon-io/helidon/releases/tag/4.5.8
 - Dec 15, 2026: https://github.com/google/adk-kotlin/releases/tag/v2.1.0
+- Dec 15, 2026: https://github.com/googleapis/java-genai/releases/tag/v2.10.0
 - Dec 14, 2026: https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.22.0
-- Dec 14, 2026: https://github.com/openai/openai-java/releases/tag/v5.4.0
 - Dec 14, 2026: https://www.infoq.com/news/2026/12/java-news-roundup-dec07-2026/
 - Dec 14, 2026: https://github.com/google/adk-java/releases/tag/v2.0.0
 - Dec 13, 2026: https://github.com/quarkiverse/quarkus-langchain4j/releases/tag/2.1.0.CR1
@@ -150,7 +152,6 @@ Note: Every item starts with its own date, the release's or the article's public
 - Dec 10, 2026: https://github.com/langchain4j/langchain4j/releases/tag/1.25.0
 - Dec 10, 2026: https://github.com/beehive-lab/TornadoVM/releases/tag/v8.3.0
 - Dec 10, 2026: https://github.com/modelcontextprotocol/java-sdk/releases/tag/v2.2.1
-- Dec 10, 2026: https://github.com/googleapis/java-genai/releases/tag/v2.9.0
 - Dec 10, 2026: https://foojay.io/today/build-enforced-rules-for-ai-written-java/
 - Dec 9, 2026: https://foojay.io/today/you-dont-need-python-for-ai-in-java/
 - Dec 9, 2026: https://foojay.io/today/verifying-java-security-fixes-with-local-ai/
@@ -173,7 +174,6 @@ Note: Every item starts with its own date, the release's or the article's public
 - Nov 20, 2026: https://github.com/spring-projects/spring-ai/releases/tag/v2.1.0
 - Nov 19, 2026: https://foojay.io/today/agent-tool-calls-run-twice/
 - Nov 17, 2026: https://quarkus.io/blog/ai-root-cause-analysis-deep-dive/
-- Nov 17, 2026: https://github.com/helidon-io/helidon/releases/tag/4.5.7
 - Nov 11, 2026: https://github.com/micronaut-projects/micronaut-langchain4j/releases/tag/v2.4.0
 - Nov 11, 2026: https://foojay.io/today/java-ai-agent-mysql-rest-service-cancellations/
 - Nov 9, 2026: https://github.com/a2aproject/a2a-java/releases/tag/v1.5.1.Final
@@ -188,7 +188,6 @@ Note: Every item starts with its own date, the release's or the article's public
 - Sep 21, 2026: https://quarkus.io/blog/mcp-stateless/
 - Sep 17, 2026: https://camel.apache.org/blog/2026/09/securing-ai-agent-tools/
 - Sep 16, 2026: https://foojay.io/today/whats-new-in-the-september-2026-azul-payara-release/
-- Sep 15, 2026: https://foojay.io/today/how-i-built-an-ai-assistant-for-my-career-with-java-spring-ai-and-mongodb/
 
 ---
 

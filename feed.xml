@@ -6,7 +6,21 @@
     <description>The curated guide to AI on the JVM — compare Java AI agent frameworks (Spring AI, LangChain4j, Koog), run LLMs locally, and find MCP tools and resources.</description>
     <language>en-us</language>
     <atom:link href="https://ai4jvm.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>OpenAI Java SDK 5.6.0 Released</title>
+      <link>https://github.com/openai/openai-java/releases/tag/v5.6.0</link>
+      <guid isPermaLink="true">https://github.com/openai/openai-java/releases/tag/v5.6.0</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>adds management of organization webhook endpoints and documents model retirements with their current alternatives; 5.5.0, earlier the same day, adds agent budget percentage events and image results in web search</description>
+    </item>
+    <item>
+      <title>Helidon 4.5.8 Released</title>
+      <link>https://github.com/helidon-io/helidon/releases/tag/4.5.8</link>
+      <guid isPermaLink="true">https://github.com/helidon-io/helidon/releases/tag/4.5.8</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>a Helidon 4 patch release with security and HTTP/2 fixes, recommended for all Helidon 4 users, that also ships the Helidon LangChain4j integration at 4.5.8; requires Java 21, with Java 25 recommended</description>
+    </item>
     <item>
       <title>ADK for Kotlin 2.1.0 Released</title>
       <link>https://github.com/google/adk-kotlin/releases/tag/v2.1.0</link>
@@ -15,18 +29,18 @@
       <description>adds Gemini speech-to-text and text-to-speech stages to CascadeLive, which can now wait for a user to finish speaking and run tool calls in the background, lets live sessions run workflow nodes and graph agents, sends media in function responses to Claude and OpenAI, and supports &lt;code&gt;CompletionStage&lt;/code&gt; returns in &lt;code&gt;@tool&lt;/code&gt; methods</description>
     </item>
     <item>
+      <title>Google Gen AI Java SDK 2.10.0 Released</title>
+      <link>https://github.com/googleapis/java-genai/releases/tag/v2.10.0</link>
+      <guid isPermaLink="true">https://github.com/googleapis/java-genai/releases/tag/v2.10.0</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description>adds a &lt;code&gt;MediaProcessing.AUTO&lt;/code&gt; value for video processing and updated Interactions model enums, and marks the agents, environments, triggers and credentials clients as &lt;code&gt;@BetaApi&lt;/code&gt;</description>
+    </item>
+    <item>
       <title>Anthropic Java SDK 3.22.0 Released</title>
       <link>https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.22.0</link>
       <guid isPermaLink="true">https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.22.0</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <description>moves plugins and plugin marketplaces out of beta, renaming several beta plugin types and methods, adds named resource IDs such as &lt;code&gt;session_id&lt;/code&gt; to webhook event data, and adds chat and session tags to the usage and cost reports</description>
-    </item>
-    <item>
-      <title>OpenAI Java SDK 5.4.0 Released</title>
-      <link>https://github.com/openai/openai-java/releases/tag/v5.4.0</link>
-      <guid isPermaLink="true">https://github.com/openai/openai-java/releases/tag/v5.4.0</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <description>adds organization and project text watermarking settings; the 5.3.0 release earlier the same day lets Java callers observe retry waits and final call outcomes</description>
     </item>
     <item>
       <title>InfoQ Java News Roundup</title>
@@ -83,13 +97,6 @@
       <guid isPermaLink="true">https://github.com/modelcontextprotocol/java-sdk/releases/tag/v2.2.1</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <description>a patch release that fixes a race condition in the tools list filter, reverts Jackson 2 to 2.21.x, and moves to Reactor 2026.0.0</description>
-    </item>
-    <item>
-      <title>Google Gen AI Java SDK 2.9.0 Released</title>
-      <link>https://github.com/googleapis/java-genai/releases/tag/v2.9.0</link>
-      <guid isPermaLink="true">https://github.com/googleapis/java-genai/releases/tag/v2.9.0</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <description>adds language codes to audio transcription results, agent environment settings, cache control in content generation config, and deterministic GraalVM native-image metadata for SDK models, and redacts sensitive fields in &lt;code&gt;toString&lt;/code&gt; output</description>
     </item>
     <item>
       <title>Making the Build Enforce the Rules When an AI Writes Most of Your Java</title>
@@ -246,13 +253,6 @@
       <description>Ales Justin's follow-up to his Nov 10 introduction (two posts so far): how the open-source Quarkus app lets an LLM investigate OpenTelemetry traces, logs and metrics from a Grafana LGTM stack through LangChain4j &lt;code&gt;@RegisterAiService&lt;/code&gt; interfaces, filters telemetry to fit context limits, uses Quarkus Dev MCP for source examination and dashboards, and is evaluated with Toxiproxy chaos tests scored by an LLM-as-judge across OpenAI and Grok</description>
     </item>
     <item>
-      <title>Helidon 4.5.7 Released</title>
-      <link>https://github.com/helidon-io/helidon/releases/tag/4.5.7</link>
-      <guid isPermaLink="true">https://github.com/helidon-io/helidon/releases/tag/4.5.7</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <description>a Helidon 4 bug-fix release, recommended for all Helidon 4 users, that also ships the Helidon LangChain4j integration at 4.5.7; requires Java 21, with Java 25 recommended</description>
-    </item>
-    <item>
       <title>Micronaut LangChain4j 2.4.0 Released</title>
       <link>https://github.com/micronaut-projects/micronaut-langchain4j/releases/tag/v2.4.0</link>
       <guid isPermaLink="true">https://github.com/micronaut-projects/micronaut-langchain4j/releases/tag/v2.4.0</guid>
@@ -349,13 +349,6 @@
       <guid isPermaLink="true">https://foojay.io/today/whats-new-in-the-september-2026-azul-payara-release/</guid>
       <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
       <description>MicroProfile 7.1 lands across Payara's product lines, Jakarta Agentic AI support expands to Payara Micro and Embedded (an agent as a CDI bean annotated with &lt;code&gt;@Agent&lt;/code&gt;), and a jackson-databind security patch ships across all supported branches</description>
-    </item>
-    <item>
-      <title>How I Built an AI Assistant for My Career with Java, Spring AI, and MongoDB</title>
-      <link>https://foojay.io/today/how-i-built-an-ai-assistant-for-my-career-with-java-spring-ai-and-mongodb/</link>
-      <guid isPermaLink="true">https://foojay.io/today/how-i-built-an-ai-assistant-for-my-career-with-java-spring-ai-and-mongodb/</guid>
-      <pubDate>Tue, 15 Sep 2026 00:00:00 +0000</pubDate>
-      <description>Ricardo Mello builds "RicAI," a Spring Boot career assistant combining Spring AI's &lt;code&gt;VectorStore&lt;/code&gt; (MongoDB Atlas + OpenAI embeddings) for semantic search, a &lt;code&gt;ChatClient&lt;/code&gt; with MongoDB-backed conversation memory, and &lt;code&gt;@Tool&lt;/code&gt;-annotated methods for structured queries and Calendly meeting scheduling</description>
     </item>
   </channel>
 </rss>
