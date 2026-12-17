@@ -6,13 +6,34 @@
     <description>The curated guide to AI on the JVM — compare Java AI agent frameworks (Spring AI, LangChain4j, Koog), run LLMs locally, and find MCP tools and resources.</description>
     <language>en-us</language>
     <atom:link href="https://ai4jvm.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
     <item>
-      <title>OpenAI Java SDK 5.6.0 Released</title>
-      <link>https://github.com/openai/openai-java/releases/tag/v5.6.0</link>
-      <guid isPermaLink="true">https://github.com/openai/openai-java/releases/tag/v5.6.0</guid>
+      <title>Spring Tools for coding agents: Ten things to ask your agent</title>
+      <link>https://spring.io/blog/2026/12/17/spring-tools-for-all-your-agents</link>
+      <guid isPermaLink="true">https://spring.io/blog/2026/12/17/spring-tools-for-all-your-agents</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Martin Lippert shows how the Spring Tools 5.5 agent plugin gives Claude Code, GitHub Copilot CLI, Codex and OpenCode access to the Spring language server, so agents can validate configuration, find request mappings and bean injection points, and check Spring Boot support dates, with skills, a reviewer agent and 76 diagnostic fix playbooks</description>
+    </item>
+    <item>
+      <title>Anthropic Java SDK 3.24.0 Released</title>
+      <link>https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.24.0</link>
+      <guid isPermaLink="true">https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.24.0</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>adds management of organization webhook endpoints and documents model retirements with their current alternatives; 5.5.0, earlier the same day, adds agent budget percentage events and image results in web search</description>
+      <description>adds token counting on the Bedrock client, fixes MCP clients failing to start in Maven apps, removes deprecated beta header values, and refuses credentials and config files that other users can read or write</description>
+    </item>
+    <item>
+      <title>OpenAI Java SDK 5.7.0 Released</title>
+      <link>https://github.com/openai/openai-java/releases/tag/v5.7.0</link>
+      <guid isPermaLink="true">https://github.com/openai/openai-java/releases/tag/v5.7.0</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>adds agent session outcome commands and events and prompt cache breakpoints on video inputs, reduces the SDK's binary size, and honors &lt;code&gt;Retry-After&lt;/code&gt; when &lt;code&gt;Retry-After-Ms&lt;/code&gt; is invalid</description>
+    </item>
+    <item>
+      <title>Google Gen AI Java SDK 2.11.0 Released</title>
+      <link>https://github.com/googleapis/java-genai/releases/tag/v2.11.0</link>
+      <guid isPermaLink="true">https://github.com/googleapis/java-genai/releases/tag/v2.11.0</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>adds an "auto" video processing mode to the Interactions API, and lets the Live API's &lt;code&gt;speechConfig&lt;/code&gt; accept &lt;code&gt;multiSpeakerVoiceConfig&lt;/code&gt;</description>
     </item>
     <item>
       <title>Helidon 4.5.8 Released</title>
@@ -27,20 +48,6 @@
       <guid isPermaLink="true">https://github.com/google/adk-kotlin/releases/tag/v2.1.0</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <description>adds Gemini speech-to-text and text-to-speech stages to CascadeLive, which can now wait for a user to finish speaking and run tool calls in the background, lets live sessions run workflow nodes and graph agents, sends media in function responses to Claude and OpenAI, and supports &lt;code&gt;CompletionStage&lt;/code&gt; returns in &lt;code&gt;@tool&lt;/code&gt; methods</description>
-    </item>
-    <item>
-      <title>Google Gen AI Java SDK 2.10.0 Released</title>
-      <link>https://github.com/googleapis/java-genai/releases/tag/v2.10.0</link>
-      <guid isPermaLink="true">https://github.com/googleapis/java-genai/releases/tag/v2.10.0</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description>adds a &lt;code&gt;MediaProcessing.AUTO&lt;/code&gt; value for video processing and updated Interactions model enums, and marks the agents, environments, triggers and credentials clients as &lt;code&gt;@BetaApi&lt;/code&gt;</description>
-    </item>
-    <item>
-      <title>Anthropic Java SDK 3.22.0 Released</title>
-      <link>https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.22.0</link>
-      <guid isPermaLink="true">https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.22.0</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <description>moves plugins and plugin marketplaces out of beta, renaming several beta plugin types and methods, adds named resource IDs such as &lt;code&gt;session_id&lt;/code&gt; to webhook event data, and adds chat and session tags to the usage and cost reports</description>
     </item>
     <item>
       <title>InfoQ Java News Roundup</title>
@@ -342,13 +349,6 @@
       <guid isPermaLink="true">https://camel.apache.org/blog/2026/09/securing-ai-agent-tools/</guid>
       <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
       <description>rather than relying on prompts for security, enforces AI agent tool calls at the boundary using SPIFFE for identity and Open Policy Agent (OPA) for authorization, so a &lt;code&gt;camel-ai-tool&lt;/code&gt;-exposed route can safely expose different capabilities to different callers based on verified identity</description>
-    </item>
-    <item>
-      <title>What's New in the September 2026 Azul Payara Release?</title>
-      <link>https://foojay.io/today/whats-new-in-the-september-2026-azul-payara-release/</link>
-      <guid isPermaLink="true">https://foojay.io/today/whats-new-in-the-september-2026-azul-payara-release/</guid>
-      <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
-      <description>MicroProfile 7.1 lands across Payara's product lines, Jakarta Agentic AI support expands to Payara Micro and Embedded (an agent as a CDI bean annotated with &lt;code&gt;@Agent&lt;/code&gt;), and a jackson-databind security patch ships across all supported branches</description>
     </item>
   </channel>
 </rss>
