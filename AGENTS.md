@@ -44,7 +44,7 @@ resolving, find the new ones in the project's README or release notes and fix th
 
 | Project | Maven coordinates | GitHub repo | Notes |
 |---|---|---|---|
-| Spring AI | `org.springframework.ai:spring-ai-model` | `spring-projects/spring-ai` | |
+| Spring AI | `org.springframework.ai:spring-ai-model` | `spring-projects/spring-ai` | Maven Central can get a version before its GitHub tag, release page or spring.io post (`2.1.1` was there on Dec 17, 2026 with none of the three). It gets a News item once a release page or announcement gives its date and notes |
 | LangChain4j | `dev.langchain4j:langchain4j` | `langchain4j/langchain4j` | |
 | Embabel | `com.embabel.agent:embabel-agent-api` | `embabel/embabel-agent` | |
 | Google ADK for Java | `com.google.adk:google-adk` | `google/adk-java` | |
