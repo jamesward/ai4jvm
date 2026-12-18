@@ -6,7 +6,56 @@
     <description>The curated guide to AI on the JVM — compare Java AI agent frameworks (Spring AI, LangChain4j, Koog), run LLMs locally, and find MCP tools and resources.</description>
     <language>en-us</language>
     <atom:link href="https://ai4jvm.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Spring AI 2.1.1 and 2.0.4 Available Now</title>
+      <link>https://spring.io/blog/2026/12/18/spring-ai-2-1-1-and-2-0-4-available-now</link>
+      <guid isPermaLink="true">https://spring.io/blog/2026/12/18/spring-ai-2-1-1-and-2-0-4-available-now</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>the first maintenance release of Spring AI 2.1, on Spring Boot 4.2.1, fixes three CVEs (a missing MCP session idle timeout, a denial of service in &lt;code&gt;ParagraphPdfDocumentReader&lt;/code&gt; and unbounded request bodies in the WebMVC MCP transport), adds Amazon Bedrock Guardrails for the Converse chat model, STDIO connections for the modern MCP client and a Gemini-backed &lt;code&gt;GoogleGenAiDecisionModel&lt;/code&gt;, and changes the default OpenAI chat and image models after &lt;code&gt;gpt-5-mini&lt;/code&gt; was retired; 2.0.4 brings the CVE fixes to the 2.0.x line</description>
+    </item>
+    <item>
+      <title>Google ADK for Java 2.0.1 Released</title>
+      <link>https://github.com/google/adk-java/releases/tag/v2.0.1</link>
+      <guid isPermaLink="true">https://github.com/google/adk-java/releases/tag/v2.0.1</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>fixes session event tracking, a missing-session error, concurrent SQLite migrations and a Flyway history-table race, finds skill resources inside executable JARs, and keeps reasoning content across model turns with Spring AI</description>
+    </item>
+    <item>
+      <title>ADK for Kotlin 2.2.0 Released</title>
+      <link>https://github.com/google/adk-kotlin/releases/tag/v2.2.0</link>
+      <guid isPermaLink="true">https://github.com/google/adk-kotlin/releases/tag/v2.2.0</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>reports artifact version metadata from the file and GCS artifact services, sends function-response media to Firebase, Spring AI and LiteRT-LM models, and adds a &lt;code&gt;Plugin.onAgentError&lt;/code&gt; hook, a &lt;code&gt;RunConfig.sessionLoadConfig&lt;/code&gt; limit on the session events a run loads and a webserver PATCH endpoint for session state</description>
+    </item>
+    <item>
+      <title>OpenAI Java SDK 5.8.0 Released</title>
+      <link>https://github.com/openai/openai-java/releases/tag/v5.8.0</link>
+      <guid isPermaLink="true">https://github.com/openai/openai-java/releases/tag/v5.8.0</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>adds audio in Responses tool results and saved agent environments in sessions, plus sync and async pagination examples for the Files API</description>
+    </item>
+    <item>
+      <title>Spring AI Agent meets A2A: calling and exposing agents across the network</title>
+      <link>https://spring.io/blog/2026/12/17/spring-ai-agent-meets-a2a</link>
+      <guid isPermaLink="true">https://spring.io/blog/2026/12/17/spring-ai-agent-meets-a2a</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Ilayaperumal Gopinathan shows Spring AI Agent's incubating A2A modules: &lt;code&gt;A2ARemoteAgent&lt;/code&gt; calls a remote A2A agent as a typed &lt;code&gt;Agent&amp;lt;I, O&amp;gt;&lt;/code&gt; node in a graph, any Spring AI agent can be exposed as an A2A server over JSON-RPC, HTTP+JSON or gRPC, and checkpoints let a human approval step cross the network</description>
+    </item>
+    <item>
+      <title>BTrace 3.0: an 18-year-old JVM tracer, rebuilt with coding agents and now driven by them</title>
+      <link>https://foojay.io/today/btrace-3-rebuilt-with-coding-agents/</link>
+      <guid isPermaLink="true">https://foojay.io/today/btrace-3-rebuilt-with-coding-agents/</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Jaroslav Bachorik on BTrace 3.0, the dynamic tracer for live JVMs: most of the release was written with coding agents under rules turned into automated checks, and a local MCP server in the btrace-observability plugin lets agents list JVMs and deploy, trigger and remove probes within limits the operator sets</description>
+    </item>
+    <item>
+      <title>A2A Java SDK 1.6.0.Final Released</title>
+      <link>https://github.com/a2aproject/a2a-java/releases/tag/v1.6.0.Final</link>
+      <guid isPermaLink="true">https://github.com/a2aproject/a2a-java/releases/tag/v1.6.0.Final</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>validates and normalizes client transport endpoints, binds credentials to trusted recipients and forwards only allowlisted headers on POST redirects, returns the interrupted state from blocking &lt;code&gt;SendMessage&lt;/code&gt; calls, sends push notifications for tasks from non-streaming sends, and fixes SSE streaming on Quarkus 4</description>
+    </item>
     <item>
       <title>Spring Tools for coding agents: Ten things to ask your agent</title>
       <link>https://spring.io/blog/2026/12/17/spring-tools-for-all-your-agents</link>
@@ -20,13 +69,6 @@
       <guid isPermaLink="true">https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.24.0</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <description>adds token counting on the Bedrock client, fixes MCP clients failing to start in Maven apps, removes deprecated beta header values, and refuses credentials and config files that other users can read or write</description>
-    </item>
-    <item>
-      <title>OpenAI Java SDK 5.7.0 Released</title>
-      <link>https://github.com/openai/openai-java/releases/tag/v5.7.0</link>
-      <guid isPermaLink="true">https://github.com/openai/openai-java/releases/tag/v5.7.0</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>adds agent session outcome commands and events and prompt cache breakpoints on video inputs, reduces the SDK's binary size, and honors &lt;code&gt;Retry-After&lt;/code&gt; when &lt;code&gt;Retry-After-Ms&lt;/code&gt; is invalid</description>
     </item>
     <item>
       <title>Google Gen AI Java SDK 2.11.0 Released</title>
@@ -43,25 +85,11 @@
       <description>a Helidon 4 patch release with security and HTTP/2 fixes, recommended for all Helidon 4 users, that also ships the Helidon LangChain4j integration at 4.5.8; requires Java 21, with Java 25 recommended</description>
     </item>
     <item>
-      <title>ADK for Kotlin 2.1.0 Released</title>
-      <link>https://github.com/google/adk-kotlin/releases/tag/v2.1.0</link>
-      <guid isPermaLink="true">https://github.com/google/adk-kotlin/releases/tag/v2.1.0</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description>adds Gemini speech-to-text and text-to-speech stages to CascadeLive, which can now wait for a user to finish speaking and run tool calls in the background, lets live sessions run workflow nodes and graph agents, sends media in function responses to Claude and OpenAI, and supports &lt;code&gt;CompletionStage&lt;/code&gt; returns in &lt;code&gt;@tool&lt;/code&gt; methods</description>
-    </item>
-    <item>
       <title>InfoQ Java News Roundup</title>
       <link>https://www.infoq.com/news/2026/12/java-news-roundup-dec07-2026/</link>
       <guid isPermaLink="true">https://www.infoq.com/news/2026/12/java-news-roundup-dec07-2026/</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <description>weekly Java ecosystem roundup covering ADK for Kotlin 2.0, the experimental Spring AI Agent, TornadoVM 8.3.0 and its read-only MCP server for TornadoVM docs and examples, Spring Tools 5.5.0, Hibernate ORM 8.0.0.CR3 and the new Jakarta EE 12 schedule</description>
-    </item>
-    <item>
-      <title>Google ADK for Java 2.0.0 Released</title>
-      <link>https://github.com/google/adk-java/releases/tag/v2.0.0</link>
-      <guid isPermaLink="true">https://github.com/google/adk-java/releases/tag/v2.0.0</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <description>adds graph workflows that compose agents, typed Java functions, tools and nested workflows with routing, parallel branches, loops and model-chosen routes, per-node timeouts, retries and &lt;code&gt;requestInput&lt;/code&gt; pauses, and OpenTelemetry spans for workflows; defaults tighten for file URIs, code execution containers, YAML &lt;code&gt;config_path&lt;/code&gt; and the dev server</description>
     </item>
     <item>
       <title>Quarkus LangChain4j 2.1.0.CR1 Released</title>
@@ -239,13 +267,6 @@
       <description>Geertjan Wielenga runs repeatable, scored evaluations of Spring AI and LangChain4j agents with the Apache 2.0 harness-evals framework: exposing the agent over HTTP, defining goldens and metrics, importing OpenTelemetry data, and failing CI builds on evaluation regressions</description>
     </item>
     <item>
-      <title>Spring AI 2.1.0 Released</title>
-      <link>https://github.com/spring-projects/spring-ai/releases/tag/v2.1.0</link>
-      <guid isPermaLink="true">https://github.com/spring-projects/spring-ai/releases/tag/v2.1.0</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <description>the 2.1 GA release adds async client and server API types for MCP, session recall through a &lt;code&gt;conversation_search&lt;/code&gt; tool over session logs, Couchbase and MongoDB Atlas vector store upserts, a SQL Server dialect for &lt;code&gt;JdbcSessionRepository&lt;/code&gt;, and provider-agnostic &lt;code&gt;FinishReasonCategory&lt;/code&gt; normalization</description>
-    </item>
-    <item>
       <title>Your Agent’s Tool Calls Will Run Twice: Idempotency and Evaluation Gates in Java Services</title>
       <link>https://foojay.io/today/agent-tool-calls-run-twice/</link>
       <guid isPermaLink="true">https://foojay.io/today/agent-tool-calls-run-twice/</guid>
@@ -272,13 +293,6 @@
       <guid isPermaLink="true">https://foojay.io/today/java-ai-agent-mysql-rest-service-cancellations/</guid>
       <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
       <description>A N M Bazlur Rahman extends a Java order assistant so a local-LLM LangChain4j agent can list a signed-in customer's orders and create pending cancellation requests through MySQL REST Service endpoints, while a separate trusted path reviews and confirms each request</description>
-    </item>
-    <item>
-      <title>A2A Java SDK 1.5.1.Final Released</title>
-      <link>https://github.com/a2aproject/a2a-java/releases/tag/v1.5.1.Final</link>
-      <guid isPermaLink="true">https://github.com/a2aproject/a2a-java/releases/tag/v1.5.1.Final</guid>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
-      <description>patch release after 1.5.0.Final (OpenTelemetry tracing for streaming and push notifications, JPA ownership scopes): fixes REST stream completion, large SSE events in the Vert.x client and unset proto3 fields in JSON-RPC requests, and validates the requested protocol version</description>
     </item>
     <item>
       <title>Java and the Next Generation of Programming Models</title>
@@ -342,13 +356,6 @@
       <guid isPermaLink="true">https://quarkus.io/blog/mcp-stateless/</guid>
       <pubDate>Mon, 21 Sep 2026 00:00:00 +0000</pubDate>
       <description>Kevin Dubois explains how the MCP 2026-07-28 spec revision removes required session state so any server instance can handle any request, and how the Quarkus MCP Server's 2.0.x line already supports it while staying backward-compatible with stateful clients</description>
-    </item>
-    <item>
-      <title>Authorizing What an AI Agent May Do in Apache Camel</title>
-      <link>https://camel.apache.org/blog/2026/09/securing-ai-agent-tools/</link>
-      <guid isPermaLink="true">https://camel.apache.org/blog/2026/09/securing-ai-agent-tools/</guid>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
-      <description>rather than relying on prompts for security, enforces AI agent tool calls at the boundary using SPIFFE for identity and Open Policy Agent (OPA) for authorization, so a &lt;code&gt;camel-ai-tool&lt;/code&gt;-exposed route can safely expose different capabilities to different callers based on verified identity</description>
     </item>
   </channel>
 </rss>

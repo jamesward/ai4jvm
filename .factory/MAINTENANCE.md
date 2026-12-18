@@ -234,7 +234,10 @@ nothing is not an action: even "waiting on the contributor" gets recorded.
   left out, even when its version number is higher.
 - When a Release sources row's latest version is newer than a version its `SPEC.md` card names
   ("Version 2.2.0 adds ..."), rewrite that sentence from the new release's fetched notes, or drop
-  the version from it.
+  the version from it. That includes cards that list a release history ("1.2.0 (Aug 2026) adds
+  ...; 1.3.0 (Sep 2026) adds ..."): `grep -n -iE 'v?[0-9]+\.[0-9]+(\.[0-9]+)?' SPEC.md` on the
+  tracked projects' cards, not only "Version x adds" sentences (the A2A Java SDK card still ended
+  at 1.3.x on Dec 17, 2026, after 1.5.1.Final had been out for five weeks).
 - **Dates:** every news item carries its own date, as `SPEC.md`'s News notes say: the release's or
   article's publication date taken from the fetched page (for a GitHub release, its published
   date; Maven Central's `<lastUpdated>` confirms the year), never the date you found it.
