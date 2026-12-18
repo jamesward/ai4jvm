@@ -139,14 +139,18 @@ are Java-specific (a Java build, tool, IDE or library is central to them). Gener
 reviewing or trusting AI-written code gets no item.
 Note: Every item starts with its own date, the release's or the article's publication date as the page itself shows it, in the form `Nov 4, 2026`, then a colon and the link. The published item shows the same date.
 
+- Dec 18, 2026: https://spring.io/blog/2026/12/18/spring-ai-2-1-1-and-2-0-4-available-now
+- Dec 18, 2026: https://github.com/google/adk-java/releases/tag/v2.0.1
+- Dec 18, 2026: https://github.com/google/adk-kotlin/releases/tag/v2.2.0
+- Dec 18, 2026: https://github.com/openai/openai-java/releases/tag/v5.8.0
+- Dec 17, 2026: https://spring.io/blog/2026/12/17/spring-ai-agent-meets-a2a
+- Dec 17, 2026: https://foojay.io/today/btrace-3-rebuilt-with-coding-agents/
+- Dec 17, 2026: https://github.com/a2aproject/a2a-java/releases/tag/v1.6.0.Final
 - Dec 17, 2026: https://spring.io/blog/2026/12/17/spring-tools-for-all-your-agents
 - Dec 16, 2026: https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.24.0
-- Dec 16, 2026: https://github.com/openai/openai-java/releases/tag/v5.7.0
 - Dec 16, 2026: https://github.com/googleapis/java-genai/releases/tag/v2.11.0
 - Dec 16, 2026: https://github.com/helidon-io/helidon/releases/tag/4.5.8
-- Dec 15, 2026: https://github.com/google/adk-kotlin/releases/tag/v2.1.0
 - Dec 14, 2026: https://www.infoq.com/news/2026/12/java-news-roundup-dec07-2026/
-- Dec 14, 2026: https://github.com/google/adk-java/releases/tag/v2.0.0
 - Dec 13, 2026: https://github.com/quarkiverse/quarkus-langchain4j/releases/tag/2.1.0.CR1
 - Dec 11, 2026: https://github.com/akka/akka-sdk/releases/tag/v3.7.4
 - Dec 11, 2026: https://github.com/langgraph4j/langgraph4j/releases/tag/v2.0.0-beta3
@@ -172,12 +176,10 @@ Note: Every item starts with its own date, the release's or the article's public
 - Nov 26, 2026: https://inside.java/podcast/76/
 - Nov 24, 2026: https://spring.io/blog/2026/11/24/spring-ai-tool-call-confirmation-park-resume
 - Nov 24, 2026: https://foojay.io/today/evaluating-java-ai-agents-with-harness-evals/
-- Nov 20, 2026: https://github.com/spring-projects/spring-ai/releases/tag/v2.1.0
 - Nov 19, 2026: https://foojay.io/today/agent-tool-calls-run-twice/
 - Nov 17, 2026: https://quarkus.io/blog/ai-root-cause-analysis-deep-dive/
 - Nov 11, 2026: https://github.com/micronaut-projects/micronaut-langchain4j/releases/tag/v2.4.0
 - Nov 11, 2026: https://foojay.io/today/java-ai-agent-mysql-rest-service-cancellations/
-- Nov 9, 2026: https://github.com/a2aproject/a2a-java/releases/tag/v1.5.1.Final
 - Nov 8, 2026: https://inside.java/2026/11/08/devoxxbelgium-java-next-programming-models/
 - Nov 4, 2026: https://quarkus.io/blog/agentic-pr-reviewer/
 - Sep 26, 2026: https://foojay.io/today/one-database-two-models-mysql-json-duality-views-java/
@@ -187,7 +189,6 @@ Note: Every item starts with its own date, the release's or the article's public
 - Sep 22, 2026: https://camel.apache.org/blog/2026/09/camel-local-model-benchmark-round-2/
 - Sep 21, 2026: https://spring.io/blog/2026/09/21/spring-ai-typesafe-structured-judgment
 - Sep 21, 2026: https://quarkus.io/blog/mcp-stateless/
-- Sep 17, 2026: https://camel.apache.org/blog/2026/09/securing-ai-agent-tools/
 
 ---
 
@@ -315,7 +316,7 @@ Note: Every item starts with its own date, the release's or the article's public
 
 ### A2A Java SDK
 - **Badge:** SDK
-- **Description:** The official Java SDK for [Agent-2-Agent Protocol (A2A)](https://a2a-protocol.org) servers and clients. Reference implementation based on Quarkus. Reached 1.0 GA in June 2026 with full JSON-RPC/gRPC/REST transport support, OpenTelemetry integration, and a cross-SDK interop test kit; 1.2.0 (Aug 2026) adds programmatic auth wiring and a `TaskStreamLifecycleHook`; 1.3.0 (Sep 2026) adds multitenancy support and security hardening (CR/LF header-injection prevention, SSRF protection for push-notification URLs, fail-closed task-authorization enforcement), with 1.3.1 and 1.3.2 patch releases following.
+- **Description:** The official Java SDK for [Agent-2-Agent Protocol (A2A)](https://a2a-protocol.org) servers and clients. Reference implementation based on Quarkus. Reached 1.0 GA in June 2026 with full JSON-RPC/gRPC/REST transport support, OpenTelemetry integration, and a cross-SDK interop test kit; later releases add programmatic auth wiring, multitenancy and security hardening (CR/LF header-injection prevention, SSRF protection for push-notification URLs, fail-closed task-authorization enforcement), and 1.6.0 (Dec 2026) validates client transport endpoints, binds credentials to trusted recipients and fixes SSE streaming on Quarkus 4.
 - **Links:** [GitHub](https://github.com/a2aproject/a2a-java)
 
 ### A2A Java SDK for Jakarta Servers
@@ -763,7 +764,7 @@ Run models, train classifiers, and do ML inference directly on the JVM — no Py
 
 ### TornadoVM
 - **Badge:** Inference
-- **Description:** GPU programming framework for Java — JIT-compiles Java bytecode into CUDA, OpenCL, Apple Metal and AMD HIP at runtime, running on GPUs and multi-core CPUs. Powers jitLLM's GPU acceleration. v8.2.0 adds a HIP backend for AMD GPUs and support for Eclipse OpenJ9/IBM Semeru. From the University of Manchester's Beehive Lab.
+- **Description:** GPU programming framework for Java — JIT-compiles Java bytecode into CUDA, OpenCL, Apple Metal and AMD HIP at runtime, running on GPUs and multi-core CPUs. Powers jitLLM's GPU acceleration. Supports AMD GPUs through a HIP backend and Eclipse OpenJ9/IBM Semeru; v8.3.0 adds tensor-core matrix operations to `KernelContext` and publishes the HIP driver to Maven Central. From the University of Manchester's Beehive Lab.
 - **Links:** [Website](https://www.tornadovm.org) · [GitHub](https://github.com/beehive-lab/TornadoVM) · [Docs](https://tornadovm.readthedocs.io/en/latest/)
 
 ### ModelJARs
