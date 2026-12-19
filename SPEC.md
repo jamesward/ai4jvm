@@ -139,16 +139,17 @@ are Java-specific (a Java build, tool, IDE or library is central to them). Gener
 reviewing or trusting AI-written code gets no item.
 Note: Every item starts with its own date, the release's or the article's publication date as the page itself shows it, in the form `Nov 4, 2026`, then a colon and the link. The published item shows the same date.
 
+- Dec 19, 2026: https://foojay.io/today/ai-guardrails-jvm-projects/
 - Dec 18, 2026: https://spring.io/blog/2026/12/18/spring-ai-2-1-1-and-2-0-4-available-now
 - Dec 18, 2026: https://github.com/google/adk-java/releases/tag/v2.0.1
 - Dec 18, 2026: https://github.com/google/adk-kotlin/releases/tag/v2.2.0
-- Dec 18, 2026: https://github.com/openai/openai-java/releases/tag/v5.8.0
+- Dec 18, 2026: https://github.com/openai/openai-java/releases/tag/v5.10.0
+- Dec 18, 2026: https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.25.0
+- Dec 18, 2026: https://github.com/googleapis/java-genai/releases/tag/v2.12.0
 - Dec 17, 2026: https://spring.io/blog/2026/12/17/spring-ai-agent-meets-a2a
 - Dec 17, 2026: https://foojay.io/today/btrace-3-rebuilt-with-coding-agents/
 - Dec 17, 2026: https://github.com/a2aproject/a2a-java/releases/tag/v1.6.0.Final
 - Dec 17, 2026: https://spring.io/blog/2026/12/17/spring-tools-for-all-your-agents
-- Dec 16, 2026: https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.24.0
-- Dec 16, 2026: https://github.com/googleapis/java-genai/releases/tag/v2.11.0
 - Dec 16, 2026: https://github.com/helidon-io/helidon/releases/tag/4.5.8
 - Dec 14, 2026: https://www.infoq.com/news/2026/12/java-news-roundup-dec07-2026/
 - Dec 13, 2026: https://github.com/quarkiverse/quarkus-langchain4j/releases/tag/2.1.0.CR1
