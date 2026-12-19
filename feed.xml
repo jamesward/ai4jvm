@@ -6,7 +6,14 @@
     <description>The curated guide to AI on the JVM — compare Java AI agent frameworks (Spring AI, LangChain4j, Koog), run LLMs locally, and find MCP tools and resources.</description>
     <language>en-us</language>
     <atom:link href="https://ai4jvm.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>My AI-guardrails for JVM projects</title>
+      <link>https://foojay.io/today/ai-guardrails-jvm-projects/</link>
+      <guid isPermaLink="true">https://foojay.io/today/ai-guardrails-jvm-projects/</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Nicolas Frankel lists the JVM tooling he uses to keep coding assistants from degrading a codebase: Checkstyle and a formatter in a Gradle-installed pre-commit hook, JSpecify with NullAway or the Checker Framework, Error Prone and SpotBugs, JaCoCo coverage reports the assistant can read, ArchUnit architecture rules, and subagents that challenge plans and review code</description>
+    </item>
     <item>
       <title>Spring AI 2.1.1 and 2.0.4 Available Now</title>
       <link>https://spring.io/blog/2026/12/18/spring-ai-2-1-1-and-2-0-4-available-now</link>
@@ -29,11 +36,25 @@
       <description>reports artifact version metadata from the file and GCS artifact services, sends function-response media to Firebase, Spring AI and LiteRT-LM models, and adds a &lt;code&gt;Plugin.onAgentError&lt;/code&gt; hook, a &lt;code&gt;RunConfig.sessionLoadConfig&lt;/code&gt; limit on the session events a run loads and a webserver PATCH endpoint for session state</description>
     </item>
     <item>
-      <title>OpenAI Java SDK 5.8.0 Released</title>
-      <link>https://github.com/openai/openai-java/releases/tag/v5.8.0</link>
-      <guid isPermaLink="true">https://github.com/openai/openai-java/releases/tag/v5.8.0</guid>
+      <title>OpenAI Java SDK 5.10.0 Released</title>
+      <link>https://github.com/openai/openai-java/releases/tag/v5.10.0</link>
+      <guid isPermaLink="true">https://github.com/openai/openai-java/releases/tag/v5.10.0</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>adds audio in Responses tool results and saved agent environments in sessions, plus sync and async pagination examples for the Files API</description>
+      <description>supports tool changes in Responses configuration updates; 5.9.0, the same day, added Live speech eagerness, audio delegation and WebRTC video</description>
+    </item>
+    <item>
+      <title>Anthropic Java SDK 3.25.0 Released</title>
+      <link>https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.25.0</link>
+      <guid isPermaLink="true">https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.25.0</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>adds images in MCP tool results (with the &lt;code&gt;mcp-client-2026-11-21&lt;/code&gt; beta header, so code that assumes text must check each item's type), zero data retention for Workspace safeguards storage and a &lt;code&gt;schema_compilation_rate_limit_exceeded&lt;/code&gt; error code, and fixes loading profile credentials on interrupted threads on Java 11+</description>
+    </item>
+    <item>
+      <title>Google Gen AI Java SDK 2.12.0 Released</title>
+      <link>https://github.com/googleapis/java-genai/releases/tag/v2.12.0</link>
+      <guid isPermaLink="true">https://github.com/googleapis/java-genai/releases/tag/v2.12.0</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>updates the model enum of the Interactions API</description>
     </item>
     <item>
       <title>Spring AI Agent meets A2A: calling and exposing agents across the network</title>
@@ -62,20 +83,6 @@
       <guid isPermaLink="true">https://spring.io/blog/2026/12/17/spring-tools-for-all-your-agents</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
       <description>Martin Lippert shows how the Spring Tools 5.5 agent plugin gives Claude Code, GitHub Copilot CLI, Codex and OpenCode access to the Spring language server, so agents can validate configuration, find request mappings and bean injection points, and check Spring Boot support dates, with skills, a reviewer agent and 76 diagnostic fix playbooks</description>
-    </item>
-    <item>
-      <title>Anthropic Java SDK 3.24.0 Released</title>
-      <link>https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.24.0</link>
-      <guid isPermaLink="true">https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.24.0</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>adds token counting on the Bedrock client, fixes MCP clients failing to start in Maven apps, removes deprecated beta header values, and refuses credentials and config files that other users can read or write</description>
-    </item>
-    <item>
-      <title>Google Gen AI Java SDK 2.11.0 Released</title>
-      <link>https://github.com/googleapis/java-genai/releases/tag/v2.11.0</link>
-      <guid isPermaLink="true">https://github.com/googleapis/java-genai/releases/tag/v2.11.0</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>adds an "auto" video processing mode to the Interactions API, and lets the Live API's &lt;code&gt;speechConfig&lt;/code&gt; accept &lt;code&gt;multiSpeakerVoiceConfig&lt;/code&gt;</description>
     </item>
     <item>
       <title>Helidon 4.5.8 Released</title>
