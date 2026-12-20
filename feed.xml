@@ -6,7 +6,14 @@
     <description>The curated guide to AI on the JVM — compare Java AI agent frameworks (Spring AI, LangChain4j, Koog), run LLMs locally, and find MCP tools and resources.</description>
     <language>en-us</language>
     <atom:link href="https://ai4jvm.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>TornadoVM 8.3.1 Released</title>
+      <link>https://github.com/beehive-lab/TornadoVM/releases/tag/v8.3.1</link>
+      <guid isPermaLink="true">https://github.com/beehive-lab/TornadoVM/releases/tag/v8.3.1</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <description>adds MathDx tiles (cuSolverDx, cuBLASDx and cuFFTDx inside &lt;code&gt;TileContext&lt;/code&gt; kernels, with CUDA 13.5 launch hints), opt-in Java array bounds checks in kernels and one typed options API for every &lt;code&gt;tornado.*&lt;/code&gt; flag, removes the virtual device, and fixes JVM crashes when re-running a plan after a device out-of-memory error and on Metal when one plan closes while another launches</description>
+    </item>
     <item>
       <title>My AI-guardrails for JVM projects</title>
       <link>https://foojay.io/today/ai-guardrails-jvm-projects/</link>
@@ -125,13 +132,6 @@
       <guid isPermaLink="true">https://github.com/langchain4j/langchain4j/releases/tag/1.25.0</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <description>adds tool call approval and policies to AI Services, input and output guardrails for tool calls, and an &lt;code&gt;McpTransportCustomizer&lt;/code&gt; hook for customizing MCP transports</description>
-    </item>
-    <item>
-      <title>TornadoVM 8.3.0 Released</title>
-      <link>https://github.com/beehive-lab/TornadoVM/releases/tag/v8.3.0</link>
-      <guid isPermaLink="true">https://github.com/beehive-lab/TornadoVM/releases/tag/v8.3.0</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <description>adds TF32 tensor-core MMA and matrix fragments to &lt;code&gt;KernelContext&lt;/code&gt;, float and 16-bit &lt;code&gt;cp.async&lt;/code&gt; copies, a strict FP32 switch for cuDNN convolutions, and publishes the HIP driver for AMD GPUs to Maven Central</description>
     </item>
     <item>
       <title>MCP Java SDK 2.2.1 Released</title>

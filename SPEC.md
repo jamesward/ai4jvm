@@ -139,6 +139,7 @@ are Java-specific (a Java build, tool, IDE or library is central to them). Gener
 reviewing or trusting AI-written code gets no item.
 Note: Every item starts with its own date, the release's or the article's publication date as the page itself shows it, in the form `Nov 4, 2026`, then a colon and the link. The published item shows the same date.
 
+- Dec 20, 2026: https://github.com/beehive-lab/TornadoVM/releases/tag/v8.3.1
 - Dec 19, 2026: https://foojay.io/today/ai-guardrails-jvm-projects/
 - Dec 18, 2026: https://spring.io/blog/2026/12/18/spring-ai-2-1-1-and-2-0-4-available-now
 - Dec 18, 2026: https://github.com/google/adk-java/releases/tag/v2.0.1
@@ -156,7 +157,6 @@ Note: Every item starts with its own date, the release's or the article's public
 - Dec 11, 2026: https://github.com/akka/akka-sdk/releases/tag/v3.7.4
 - Dec 11, 2026: https://github.com/langgraph4j/langgraph4j/releases/tag/v2.0.0-beta3
 - Dec 10, 2026: https://github.com/langchain4j/langchain4j/releases/tag/1.25.0
-- Dec 10, 2026: https://github.com/beehive-lab/TornadoVM/releases/tag/v8.3.0
 - Dec 10, 2026: https://github.com/modelcontextprotocol/java-sdk/releases/tag/v2.2.1
 - Dec 10, 2026: https://foojay.io/today/build-enforced-rules-for-ai-written-java/
 - Dec 9, 2026: https://foojay.io/today/you-dont-need-python-for-ai-in-java/
@@ -765,7 +765,7 @@ Run models, train classifiers, and do ML inference directly on the JVM — no Py
 
 ### TornadoVM
 - **Badge:** Inference
-- **Description:** GPU programming framework for Java — JIT-compiles Java bytecode into CUDA, OpenCL, Apple Metal and AMD HIP at runtime, running on GPUs and multi-core CPUs. Powers jitLLM's GPU acceleration. Supports AMD GPUs through a HIP backend and Eclipse OpenJ9/IBM Semeru; v8.3.0 adds tensor-core matrix operations to `KernelContext` and publishes the HIP driver to Maven Central. From the University of Manchester's Beehive Lab.
+- **Description:** GPU programming framework for Java — JIT-compiles Java bytecode into CUDA, OpenCL, Apple Metal and AMD HIP at runtime, running on GPUs and multi-core CPUs. Powers jitLLM's GPU acceleration. Supports AMD GPUs through a HIP backend and Eclipse OpenJ9/IBM Semeru; v8.3.1 adds cuSolverDx, cuBLASDx and cuFFTDx calls inside `TileContext` kernels (CUDA 13.5) and opt-in Java array bounds checks in kernels. From the University of Manchester's Beehive Lab.
 - **Links:** [Website](https://www.tornadovm.org) · [GitHub](https://github.com/beehive-lab/TornadoVM) · [Docs](https://tornadovm.readthedocs.io/en/latest/)
 
 ### ModelJARs

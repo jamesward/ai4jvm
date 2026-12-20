@@ -155,7 +155,8 @@ nothing is not an action: even "waiting on the contributor" gets recorded.
   repo: `api.github.com` and `gh api` answer "GitHub access to this repository is not enabled for
   this session" for other repos, and `releases.atom` feeds get HTTP 403. Don't stop there. Check
   every row of the "Release sources" table in `AGENTS.md`, one request at a time, and list each
-  project you checked in the report:
+  project you checked in the report. `bash .factory/releases.sh` runs the first two lookups below
+  for every row (Akka's included) and prints one line per project; use the rest for new versions:
   - **javadocs.dev** for the latest version:
     `curl -fsS --retry 5 --retry-delay 10 --retry-all-errors 'https://www.javadocs.dev/api/latest-version?groupId=<group>&artifactId=<artifact>&includePreReleases=true'`
     and the same request without `includePreReleases` (the latest stable version). Make both calls for
