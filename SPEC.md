@@ -139,6 +139,7 @@ are Java-specific (a Java build, tool, IDE or library is central to them). Gener
 reviewing or trusting AI-written code gets no item.
 Note: Every item starts with its own date, the release's or the article's publication date as the page itself shows it, in the form `Nov 4, 2026`, then a colon and the link. The published item shows the same date.
 
+- Dec 21, 2026: https://foojay.io/today/a2a-in-action-agents-from-three-teams-vet-one-dependency/
 - Dec 20, 2026: https://github.com/beehive-lab/TornadoVM/releases/tag/v8.3.1
 - Dec 19, 2026: https://foojay.io/today/ai-guardrails-jvm-projects/
 - Dec 18, 2026: https://spring.io/blog/2026/12/18/spring-ai-2-1-1-and-2-0-4-available-now

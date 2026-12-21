@@ -6,7 +6,14 @@
     <description>The curated guide to AI on the JVM — compare Java AI agent frameworks (Spring AI, LangChain4j, Koog), run LLMs locally, and find MCP tools and resources.</description>
     <language>en-us</language>
     <atom:link href="https://ai4jvm.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>A2A in Action: Agents from Three Teams Vet One Dependency</title>
+      <link>https://foojay.io/today/a2a-in-action-agents-from-three-teams-vet-one-dependency/</link>
+      <guid isPermaLink="true">https://foojay.io/today/a2a-in-action-agents-from-three-teams-vet-one-dependency/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Hüseyin Akdoğan introduces the Agent2Agent protocol with a demo in which a Quarkus Dev Assistant built on the A2A Java SDK discovers a Spring AI A2A license agent and a Python security agent through their Agent Cards, relays streamed task progress and &lt;code&gt;input-required&lt;/code&gt; questions, and combines their structured decisions into one verdict on adding a Maven dependency</description>
+    </item>
     <item>
       <title>TornadoVM 8.3.1 Released</title>
       <link>https://github.com/beehive-lab/TornadoVM/releases/tag/v8.3.1</link>
