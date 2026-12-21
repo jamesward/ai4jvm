@@ -371,7 +371,7 @@
     "description": "The curated guide to AI on the JVM — compare Java AI agent frameworks (Spring AI, LangChain4j, Koog), run LLMs locally, and find MCP tools and resources.",
     "isPartOf": {"@id": "https://ai4jvm.com/#website"},
     "inLanguage": "en-US",
-    "dateModified": "2026-12-20",
+    "dateModified": "2026-12-21",
     "primaryImageOfPage": {
       "@type": "ImageObject",
       "url": "https://ai4jvm.com/og-image.png",
@@ -676,6 +676,7 @@
       <h2 class="section-title">Latest Java AI News</h2>
       <p class="section-subtitle">Latest news and releases from across the Java AI ecosystem &mdash; new framework versions, MCP updates, and inference engines.</p>
       <ul>
+        <li><time datetime="2026-12-21">Dec 21, 2026</time> <a href="https://foojay.io/today/a2a-in-action-agents-from-three-teams-vet-one-dependency/">A2A in Action: Agents from Three Teams Vet One Dependency</a> &mdash; Hüseyin Akdoğan introduces the Agent2Agent protocol with a demo in which a Quarkus Dev Assistant built on the A2A Java SDK discovers a Spring AI A2A license agent and a Python security agent through their Agent Cards, relays streamed task progress and <code>input-required</code> questions, and combines their structured decisions into one verdict on adding a Maven dependency</li>
         <li><time datetime="2026-12-20">Dec 20, 2026</time> <a href="https://github.com/beehive-lab/TornadoVM/releases/tag/v8.3.1">TornadoVM 8.3.1 Released</a> &mdash; adds MathDx tiles (cuSolverDx, cuBLASDx and cuFFTDx inside <code>TileContext</code> kernels, with CUDA 13.5 launch hints), opt-in Java array bounds checks in kernels and one typed options API for every <code>tornado.*</code> flag, removes the virtual device, and fixes JVM crashes when re-running a plan after a device out-of-memory error and on Metal when one plan closes while another launches</li>
         <li><time datetime="2026-12-19">Dec 19, 2026</time> <a href="https://foojay.io/today/ai-guardrails-jvm-projects/">My AI-guardrails for JVM projects</a> &mdash; Nicolas Frankel lists the JVM tooling he uses to keep coding assistants from degrading a codebase: Checkstyle and a formatter in a Gradle-installed pre-commit hook, JSpecify with NullAway or the Checker Framework, Error Prone and SpotBugs, JaCoCo coverage reports the assistant can read, ArchUnit architecture rules, and subagents that challenge plans and review code</li>
         <li><time datetime="2026-12-18">Dec 18, 2026</time> <a href="https://spring.io/blog/2026/12/18/spring-ai-2-1-1-and-2-0-4-available-now">Spring AI 2.1.1 and 2.0.4 Available Now</a> &mdash; the first maintenance release of Spring AI 2.1, on Spring Boot 4.2.1, fixes three CVEs (a missing MCP session idle timeout, a denial of service in <code>ParagraphPdfDocumentReader</code> and unbounded request bodies in the WebMVC MCP transport), adds Amazon Bedrock Guardrails for the Converse chat model, STDIO connections for the modern MCP client and a Gemini-backed <code>GoogleGenAiDecisionModel</code>, and changes the default OpenAI chat and image models after <code>gpt-5-mini</code> was retired; 2.0.4 brings the CVE fixes to the 2.0.x line</li>
