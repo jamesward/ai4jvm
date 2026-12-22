@@ -15,6 +15,20 @@
       <description>Hüseyin Akdoğan introduces the Agent2Agent protocol with a demo in which a Quarkus Dev Assistant built on the A2A Java SDK discovers a Spring AI A2A license agent and a Python security agent through their Agent Cards, relays streamed task progress and &lt;code&gt;input-required&lt;/code&gt; questions, and combines their structured decisions into one verdict on adding a Maven dependency</description>
     </item>
     <item>
+      <title>Anthropic Java SDK 3.26.0 Released</title>
+      <link>https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.26.0</link>
+      <guid isPermaLink="true">https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.26.0</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>adds Claude Opus 5.6 and Sonnet 5.6, a &lt;code&gt;schema_enforcement_failed&lt;/code&gt; stop reason, thinking titles (beta) and a &lt;code&gt;cmek_not_approved&lt;/code&gt; error code, deprecates &lt;code&gt;id&lt;/code&gt; in favor of resource-named ID fields in more delete responses, removes the endpoint that deletes Admin API keys, and fixes AWS region resolution from the chosen profile</description>
+    </item>
+    <item>
+      <title>InfoQ Java News Roundup</title>
+      <link>https://www.infoq.com/news/2026/12/java-news-roundup-dec14-2026/</link>
+      <guid isPermaLink="true">https://www.infoq.com/news/2026/12/java-news-roundup-dec14-2026/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>weekly Java ecosystem roundup covering jitNN, a new deep learning library for the JVM built on TornadoVM, LangChain4j CDI 1.6.0, Eclipse Conatia (an implementation of Jakarta Agentic AI), Eclipse JNoSQL 2.0.0-M2, Apache Grails 8.1 and JDK 28 early-access builds</description>
+    </item>
+    <item>
       <title>TornadoVM 8.3.1 Released</title>
       <link>https://github.com/beehive-lab/TornadoVM/releases/tag/v8.3.1</link>
       <guid isPermaLink="true">https://github.com/beehive-lab/TornadoVM/releases/tag/v8.3.1</guid>
@@ -55,13 +69,6 @@
       <guid isPermaLink="true">https://github.com/openai/openai-java/releases/tag/v5.10.0</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <description>supports tool changes in Responses configuration updates; 5.9.0, the same day, added Live speech eagerness, audio delegation and WebRTC video</description>
-    </item>
-    <item>
-      <title>Anthropic Java SDK 3.25.0 Released</title>
-      <link>https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.25.0</link>
-      <guid isPermaLink="true">https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.25.0</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>adds images in MCP tool results (with the &lt;code&gt;mcp-client-2026-11-21&lt;/code&gt; beta header, so code that assumes text must check each item's type), zero data retention for Workspace safeguards storage and a &lt;code&gt;schema_compilation_rate_limit_exceeded&lt;/code&gt; error code, and fixes loading profile credentials on interrupted threads on Java 11+</description>
     </item>
     <item>
       <title>Google Gen AI Java SDK 2.12.0 Released</title>
@@ -106,11 +113,11 @@
       <description>a Helidon 4 patch release with security and HTTP/2 fixes, recommended for all Helidon 4 users, that also ships the Helidon LangChain4j integration at 4.5.8; requires Java 21, with Java 25 recommended</description>
     </item>
     <item>
-      <title>InfoQ Java News Roundup</title>
-      <link>https://www.infoq.com/news/2026/12/java-news-roundup-dec07-2026/</link>
-      <guid isPermaLink="true">https://www.infoq.com/news/2026/12/java-news-roundup-dec07-2026/</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <description>weekly Java ecosystem roundup covering ADK for Kotlin 2.0, the experimental Spring AI Agent, TornadoVM 8.3.0 and its read-only MCP server for TornadoVM docs and examples, Spring Tools 5.5.0, Hibernate ORM 8.0.0.CR3 and the new Jakarta EE 12 schedule</description>
+      <title>LangChain4j CDI 1.6.0 Released</title>
+      <link>https://langchain4j.github.io/langchain4j-cdi/posts/langchain4j-cdi-1-6-0-released/</link>
+      <guid isPermaLink="true">https://langchain4j.github.io/langchain4j-cdi/posts/langchain4j-cdi-1-6-0-released/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description>moves to LangChain4j 1.25.0 and adds decision agents (&lt;code&gt;@RegisterDecisionAgent&lt;/code&gt;), agents from the LangChain4j registry as CDI beans (&lt;code&gt;@RegisterRegistryAgent&lt;/code&gt;), conditional routing, tool guardrails, error handlers and tool-loop limits, and tracing of planner model calls; the move to MCP Java annotations 1.1.0 is a breaking change</description>
     </item>
     <item>
       <title>Quarkus LangChain4j 2.1.0.CR1 Released</title>
@@ -356,20 +363,6 @@
       <guid isPermaLink="true">https://camel.apache.org/blog/2026/09/camel-local-model-benchmark-round-2/</guid>
       <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
       <description>follow-up to the original local-model benchmark post: 31 of 33 found issues fixed in Camel 4.23, with step-by-step accuracy improving from 81% to 92%</description>
-    </item>
-    <item>
-      <title>Spring AI and TypeSafe Jev: Fast, Cheap, Structured Decisions</title>
-      <link>https://spring.io/blog/2026/09/21/spring-ai-typesafe-structured-judgment</link>
-      <guid isPermaLink="true">https://spring.io/blog/2026/09/21/spring-ai-typesafe-structured-judgment</guid>
-      <pubDate>Mon, 21 Sep 2026 00:00:00 +0000</pubDate>
-      <description>introduces Spring AI TypeSafe 0.1.0, a Spring AI Community integration with TypeSafe AI's hosted Jev API for typed classification, scoring, judging, guardrails, RAG filtering and reranking, and tool selection without generating text</description>
-    </item>
-    <item>
-      <title>MCP Goes Stateless, and Quarkus Already Implements It</title>
-      <link>https://quarkus.io/blog/mcp-stateless/</link>
-      <guid isPermaLink="true">https://quarkus.io/blog/mcp-stateless/</guid>
-      <pubDate>Mon, 21 Sep 2026 00:00:00 +0000</pubDate>
-      <description>Kevin Dubois explains how the MCP 2026-07-28 spec revision removes required session state so any server instance can handle any request, and how the Quarkus MCP Server's 2.0.x line already supports it while staying backward-compatible with stateful clients</description>
     </item>
   </channel>
 </rss>
