@@ -223,6 +223,11 @@ nothing is not an action: even "waiting on the contributor" gets recorded.
   still fails, report which projects you couldn't check and why, and check the rest.
 - Search for missing, important items that meet `CONTRIBUTING.md`: news, new releases, frameworks,
   people, resources. Update or retire stale ones.
+  Read these listings on every run and name them in the report: https://spring.io/blog,
+  https://foojay.io/today/, https://quarkus.io/blog/, https://inside.java/,
+  https://www.infoq.com/java/news/ and https://camel.apache.org/blog/. The Camel blog wasn't checked
+  before Dec 23, 2026, so rounds 3 to 5 of its local-model benchmark were missed while the News list
+  still showed round 2.
 - **News:** apply the News notes in `SPEC.md` to the whole list on every run, not only to the items
   you add: remove items older than 3 months, and collapse duplicates and overlaps (one item per
   project's releases, per recurring series, per multi-part article, per story) to the newest one.

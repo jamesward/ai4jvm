@@ -65,6 +65,7 @@ resolving, find the new ones in the project's README or release notes and fix th
 | Anthropic Java SDK | `com.anthropic:anthropic-java` | `anthropics/anthropic-sdk-java` | |
 | OpenAI Java SDK | `com.openai:openai-java` | `openai/openai-java` | |
 | Google Gen AI Java SDK | `com.google.genai:google-genai` | `googleapis/java-genai` | |
+| MCP Toolbox Java SDK | `com.google.cloud.mcp:mcp-toolbox-sdk-java` | `googleapis/mcp-toolbox-sdk-java` | The changelog heading can be a day before the release page (`v1.1.0`: Dec 22 and Dec 23, 2026): use the release page's date |
 | TornadoVM | `io.github.beehive-lab:tornado-api` | `beehive-lab/TornadoVM` | Versions carry a JDK suffix (`8.1.0-jdk22plus` is tag `v8.1.0`). GitHub releases can come before Maven Central (`v8.3.0`, Dec 10, 2026) |
 | Deep Java Library (DJL) | `ai.djl:api` | `deepjavalibrary/djl` | GitHub releases can lag Maven Central: a version with no GitHub tag or release yet gets no News item until the release page exists |
 

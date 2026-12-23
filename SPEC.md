@@ -139,15 +139,18 @@ are Java-specific (a Java build, tool, IDE or library is central to them). Gener
 reviewing or trusting AI-written code gets no item.
 Note: Every item starts with its own date, the release's or the article's publication date as the page itself shows it, in the form `Nov 4, 2026`, then a colon and the link. The published item shows the same date.
 
+- Dec 23, 2026: https://github.com/JetBrains/koog/releases/tag/1.5.0
+- Dec 23, 2026: https://github.com/embabel/embabel-agent/releases/tag/v1.5.6
+- Dec 23, 2026: https://github.com/openai/openai-java/releases/tag/v5.12.1
+- Dec 23, 2026: https://github.com/googleapis/mcp-toolbox-sdk-java/releases/tag/v1.1.0
+- Dec 22, 2026: https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.27.0
 - Dec 21, 2026: https://foojay.io/today/a2a-in-action-agents-from-three-teams-vet-one-dependency/
-- Dec 21, 2026: https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.26.0
 - Dec 21, 2026: https://www.infoq.com/news/2026/12/java-news-roundup-dec14-2026/
 - Dec 20, 2026: https://github.com/beehive-lab/TornadoVM/releases/tag/v8.3.1
 - Dec 19, 2026: https://foojay.io/today/ai-guardrails-jvm-projects/
 - Dec 18, 2026: https://spring.io/blog/2026/12/18/spring-ai-2-1-1-and-2-0-4-available-now
 - Dec 18, 2026: https://github.com/google/adk-java/releases/tag/v2.0.1
 - Dec 18, 2026: https://github.com/google/adk-kotlin/releases/tag/v2.2.0
-- Dec 18, 2026: https://github.com/openai/openai-java/releases/tag/v5.10.0
 - Dec 18, 2026: https://github.com/googleapis/java-genai/releases/tag/v2.12.0
 - Dec 17, 2026: https://spring.io/blog/2026/12/17/spring-ai-agent-meets-a2a
 - Dec 17, 2026: https://foojay.io/today/btrace-3-rebuilt-with-coding-agents/
@@ -161,15 +164,15 @@ Note: Every item starts with its own date, the release's or the article's public
 - Dec 10, 2026: https://github.com/langchain4j/langchain4j/releases/tag/1.25.0
 - Dec 10, 2026: https://github.com/modelcontextprotocol/java-sdk/releases/tag/v2.2.1
 - Dec 10, 2026: https://foojay.io/today/build-enforced-rules-for-ai-written-java/
+- Dec 9, 2026: https://camel.apache.org/blog/2026/12/camel-local-model-benchmark-round-5/
 - Dec 9, 2026: https://foojay.io/today/you-dont-need-python-for-ai-in-java/
 - Dec 9, 2026: https://foojay.io/today/verifying-java-security-fixes-with-local-ai/
+- Dec 8, 2026: https://camel.apache.org/blog/2026/12/let-there-be-chaos/
 - Dec 7, 2026: https://github.com/agentscope-ai/agentscope-java/releases/tag/v2.1.0-beta2
 - Dec 7, 2026: https://github.com/deepjavalibrary/djl/releases/tag/v0.41.0
 - Dec 7, 2026: https://quarkus.io/blog/quarkus-insights-271-garbage-in-insight-out-document-intelligence-for-ai-infused-java-apps/
 - Dec 6, 2026: https://github.com/quarkiverse/quarkus-flow/releases/tag/2.0.0-CR1
-- Dec 6, 2026: https://github.com/embabel/embabel-agent/releases/tag/v1.5.5
 - Dec 3, 2026: https://spring.io/blog/2026/12/03/spring-ai-agent-announcement
-- Nov 30, 2026: https://github.com/JetBrains/koog/releases/tag/1.4.0
 - Nov 30, 2026: https://spring.io/blog/2026/11/30/spring-ai-chat-memory-to-session-api
 - Nov 30, 2026: https://quarkus.io/blog/context-compaction/
 - Nov 29, 2026: https://inside.java/2026/11/29/jvm-memory-debugging/
@@ -188,8 +191,6 @@ Note: Every item starts with its own date, the release's or the article's public
 - Sep 26, 2026: https://foojay.io/today/one-database-two-models-mysql-json-duality-views-java/
 - Sep 25, 2026: https://foojay.io/today/boxlang-ai-340-gateways-hitl-security/
 - Sep 24, 2026: https://camel.apache.org/blog/2026/09/semantic-evaluation-system-one/
-- Sep 22, 2026: https://camel.apache.org/blog/2026/09/camel-tui-byoa/
-- Sep 22, 2026: https://camel.apache.org/blog/2026/09/camel-local-model-benchmark-round-2/
 
 ---
 
