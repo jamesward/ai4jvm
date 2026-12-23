@@ -74,14 +74,14 @@ maintainer has to act: the routine emails its result, and the report (step 7) is
 
 ## 1. Load guidance
 
-- This is a static site with no build, so there are no SkillsJars to extract. Read the `zen-of-websites`,
-  `zen-of-maintenance` and `zen-of-projects` Skills from their repository (a fetch of
-  https://start.jamesward.com gets HTTP 403 in cloud sessions):
-  `git clone -q --depth 1 https://github.com/jamesward/skills /tmp/jamesward-skills || git -C /tmp/jamesward-skills pull -q`,
-  then read `/tmp/jamesward-skills/skills/zen-of-websites/SKILL.md`,
-  `/tmp/jamesward-skills/skills/zen-of-maintenance/SKILL.md` and
-  `/tmp/jamesward-skills/skills/zen-of-projects/SKILL.md` (or their `.factory/skills/<skill>/SKILL.md`
-  copies while an unreleased version is being tested). Follow zen-of-maintenance's "Maintenance
+- Read the `zen-of-websites`, `zen-of-maintenance` and `zen-of-projects` Skills from the `skills` MCP
+  server (configured in `.mcp.json`), which serves their latest release: `ReadMcpResourceTool` with
+  server `skills` and `skill://jamesward/skills/zen-of-websites/SKILL.md`,
+  `skill://jamesward/skills/zen-of-maintenance/SKILL.md` and
+  `skill://jamesward/skills/zen-of-projects/SKILL.md` (load the tool with ToolSearch
+  `select:ReadMcpResourceTool,ListMcpResourcesTool`; scheduled routines don't load MCP skills as
+  Skills). If a read fails twice, stop and quote the error. Read the `.factory/skills/<skill>/SKILL.md`
+  copies instead while an unreleased version is being tested. Follow zen-of-maintenance's "Maintenance
   Routine" steps that apply to a site, including step 8 ("Improve the factory") and step 9 ("Work on
   open issues").
 - `zen-of-websites` holds everything specific to sites; this file refers to it rather than repeating
