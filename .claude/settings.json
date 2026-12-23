@@ -4,8 +4,7 @@
   },
   "permissions": {
     "allow": [
-      "Bash(curl -s -X POST https://isitagentready.com/api/scan:*)",
-      "Bash(git clone -q --depth 1 https://github.com/jamesward/skills /tmp/jamesward-skills || git -C /tmp/jamesward-skills pull -q)"
+      "Bash(curl -s -X POST https://isitagentready.com/api/scan:*)"
     ]
   },
   "enabledMcpjsonServers": [
