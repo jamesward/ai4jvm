@@ -6,20 +6,48 @@
     <description>The curated guide to AI on the JVM — compare Java AI agent frameworks (Spring AI, LangChain4j, Koog), run LLMs locally, and find MCP tools and resources.</description>
     <language>en-us</language>
     <atom:link href="https://ai4jvm.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Koog 1.5.0 Released</title>
+      <link>https://github.com/JetBrains/koog/releases/tag/1.5.0</link>
+      <guid isPermaLink="true">https://github.com/JetBrains/koog/releases/tag/1.5.0</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>rewrites the A2A SDK for A2A protocol 1.0.1 (task listing and subscription, push notification configuration, an authorization hook), moves the frozen 0.3 SDK to separate artifacts, builds with Kotlin 2.4.21, and upgrades the SQL persistence modules to Exposed 1.6.0, which fixes CVE-2026-108474</description>
+    </item>
+    <item>
+      <title>Embabel Agent 1.5.6 Released</title>
+      <link>https://github.com/embabel/embabel-agent/releases/tag/v1.5.6</link>
+      <guid isPermaLink="true">https://github.com/embabel/embabel-agent/releases/tag/v1.5.6</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>makes tool-loop iteration caps take effect, accounts for provider usage per call, corrects DeepSeek V4 pricing, makes OpenAI Responses storage configurable, reuses tool results when an LLM call is retried, fixes A2A stream resubscription, and upgrades to Spring AI 2.0.3</description>
+    </item>
+    <item>
+      <title>OpenAI Java SDK 5.12.1 Released</title>
+      <link>https://github.com/openai/openai-java/releases/tag/v5.12.1</link>
+      <guid isPermaLink="true">https://github.com/openai/openai-java/releases/tag/v5.12.1</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>removes the source fields from project rate limits that 5.12.0 added the same day; 5.11.0 (Dec 22) added API source cost and usage filters and encrypted state for image edits, and cancels pending OkHttp requests when an async stream closes</description>
+    </item>
+    <item>
+      <title>MCP Toolbox Java SDK 1.1.0 Released</title>
+      <link>https://github.com/googleapis/mcp-toolbox-sdk-java/releases/tag/v1.1.0</link>
+      <guid isPermaLink="true">https://github.com/googleapis/mcp-toolbox-sdk-java/releases/tag/v1.1.0</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>hardens Google's Java client for MCP Toolbox: blocks redirects, isolates tool auth tokens, enforces auth requirements and hides auth-sourced parameters, and adds a Spring Boot PostgreSQL example</description>
+    </item>
+    <item>
+      <title>Anthropic Java SDK 3.27.0 Released</title>
+      <link>https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.27.0</link>
+      <guid isPermaLink="true">https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.27.0</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>adds response resumption and server timeouts (beta), a &lt;code&gt;BetaAutoResumeInterceptor&lt;/code&gt; that resumes a turn that stops early, and Claude Tag Bundle support; &lt;code&gt;stopDetails()&lt;/code&gt; on beta messages now returns a union, so libraries that read it need a rebuild</description>
+    </item>
     <item>
       <title>A2A in Action: Agents from Three Teams Vet One Dependency</title>
       <link>https://foojay.io/today/a2a-in-action-agents-from-three-teams-vet-one-dependency/</link>
       <guid isPermaLink="true">https://foojay.io/today/a2a-in-action-agents-from-three-teams-vet-one-dependency/</guid>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
       <description>Hüseyin Akdoğan introduces the Agent2Agent protocol with a demo in which a Quarkus Dev Assistant built on the A2A Java SDK discovers a Spring AI A2A license agent and a Python security agent through their Agent Cards, relays streamed task progress and &lt;code&gt;input-required&lt;/code&gt; questions, and combines their structured decisions into one verdict on adding a Maven dependency</description>
-    </item>
-    <item>
-      <title>Anthropic Java SDK 3.26.0 Released</title>
-      <link>https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.26.0</link>
-      <guid isPermaLink="true">https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.26.0</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <description>adds Claude Opus 5.6 and Sonnet 5.6, a &lt;code&gt;schema_enforcement_failed&lt;/code&gt; stop reason, thinking titles (beta) and a &lt;code&gt;cmek_not_approved&lt;/code&gt; error code, deprecates &lt;code&gt;id&lt;/code&gt; in favor of resource-named ID fields in more delete responses, removes the endpoint that deletes Admin API keys, and fixes AWS region resolution from the chosen profile</description>
     </item>
     <item>
       <title>InfoQ Java News Roundup</title>
@@ -62,13 +90,6 @@
       <guid isPermaLink="true">https://github.com/google/adk-kotlin/releases/tag/v2.2.0</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <description>reports artifact version metadata from the file and GCS artifact services, sends function-response media to Firebase, Spring AI and LiteRT-LM models, and adds a &lt;code&gt;Plugin.onAgentError&lt;/code&gt; hook, a &lt;code&gt;RunConfig.sessionLoadConfig&lt;/code&gt; limit on the session events a run loads and a webserver PATCH endpoint for session state</description>
-    </item>
-    <item>
-      <title>OpenAI Java SDK 5.10.0 Released</title>
-      <link>https://github.com/openai/openai-java/releases/tag/v5.10.0</link>
-      <guid isPermaLink="true">https://github.com/openai/openai-java/releases/tag/v5.10.0</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>supports tool changes in Responses configuration updates; 5.9.0, the same day, added Live speech eagerness, audio delegation and WebRTC video</description>
     </item>
     <item>
       <title>Google Gen AI Java SDK 2.12.0 Released</title>
@@ -162,6 +183,13 @@
       <description>Adrian De Leon shows how Editora, a 700k-line JavaFX editor written mostly with Claude Code, turns its rules into build checks: NullAway and JSpecify in Error Prone, JUnit architecture guard tests, a CI job that makes bug-fix tests fail on the old code, count-based performance budgets, and a JEP 514 AOT cache</description>
     </item>
     <item>
+      <title>Camel's Local-Model Coding Benchmark, Round 5</title>
+      <link>https://camel.apache.org/blog/2026/12/camel-local-model-benchmark-round-5/</link>
+      <guid isPermaLink="true">https://camel.apache.org/blog/2026/12/camel-local-model-benchmark-round-5/</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Claus Ibsen tests how well a small local model (qwen4) builds and changes Camel routes with the Camel MCP server: a week of fixes to Camel and its tools raised the intermediate examples from 74% to 93%</description>
+    </item>
+    <item>
       <title>You Don't Need Python to Add AI to Your Java App</title>
       <link>https://foojay.io/today/you-dont-need-python-for-ai-in-java/</link>
       <guid isPermaLink="true">https://foojay.io/today/you-dont-need-python-for-ai-in-java/</guid>
@@ -174,6 +202,13 @@
       <guid isPermaLink="true">https://foojay.io/today/verifying-java-security-fixes-with-local-ai/</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <description>Matthaios Stavrou checks an AI-suggested JDBC fix with a JUnit and Mockito regression test that fails before the patch and passes after it, reruns it with Maven in an offline Docker container, and shows where his Hushavyr extension and Ollama fit into the review</description>
+    </item>
+    <item>
+      <title>Let There Be Chaos: an AI That Breaks Your Camel Routes on Purpose</title>
+      <link>https://camel.apache.org/blog/2026/12/let-there-be-chaos/</link>
+      <guid isPermaLink="true">https://camel.apache.org/blog/2026/12/let-there-be-chaos/</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Camel 4.24's &lt;code&gt;camel cmd chaos-explore&lt;/code&gt; lets a local or hosted model plan and run time-limited chaos experiments on a Camel app in dev mode and report the failures it finds; coding agents can run the same playbook through the Camel MCP server</description>
     </item>
     <item>
       <title>AgentScope Java 2.1.0-beta2 Released</title>
@@ -204,25 +239,11 @@
       <description>first release candidate of 2.0: migrates to workflow SDK 8, whose packages move to &lt;code&gt;cloud.openworkflow&lt;/code&gt;, alongside Quarkus 4 and a Java 21 baseline</description>
     </item>
     <item>
-      <title>Embabel Agent 1.5.5 Released</title>
-      <link>https://github.com/embabel/embabel-agent/releases/tag/v1.5.5</link>
-      <guid isPermaLink="true">https://github.com/embabel/embabel-agent/releases/tag/v1.5.5</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-      <description>serves the agent card at the A2A 0.3 path and adds task lookup and cancellation, adds GPT-6 variants and Gemini 4 models, counts Anthropic prompt-cache and Gemini thinking tokens in usage, cost and budgets, passes reasoning effort to OpenAI, Claude and Gemini, and adds a confirmation-guarded tool</description>
-    </item>
-    <item>
       <title>Introducing Spring AI Agent: Type-Safe Agentic Foundations for Java and Kotlin</title>
       <link>https://spring.io/blog/2026/12/03/spring-ai-agent-announcement</link>
       <guid isPermaLink="true">https://spring.io/blog/2026/12/03/spring-ai-agent-announcement</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <description>S&amp;eacute;bastien Deleuze announces Spring AI Agent 0.8.0, a new project incubating in &lt;code&gt;spring-projects-experimental&lt;/code&gt; that builds on Spring AI 2.1 with an &lt;code&gt;Agent&amp;lt;I, O&amp;gt;&lt;/code&gt; abstraction, graph-based agent composition, durability and A2A support, planned to merge into Spring AI 3.0 in May 2027</description>
-    </item>
-    <item>
-      <title>Koog 1.4.0 Released</title>
-      <link>https://github.com/JetBrains/koog/releases/tag/1.4.0</link>
-      <guid isPermaLink="true">https://github.com/JetBrains/koog/releases/tag/1.4.0</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <description>moves the Langfuse exporter to Langfuse v4 with complete span content and Gemini cached and thinking token costs, makes OpenTelemetry &lt;code&gt;invoke_agent&lt;/code&gt; spans report real responses and token usage, and turns calls to unregistered tools on Anthropic models into recoverable errors</description>
     </item>
     <item>
       <title>From ChatMemory to the Session API in Spring AI 2.1</title>
@@ -349,20 +370,6 @@
       <guid isPermaLink="true">https://camel.apache.org/blog/2026/09/semantic-evaluation-system-one/</guid>
       <pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
       <description>walks through six practical examples of wiring TypeSafe's Jev semantic decision model into Camel routes for fast, structured classifications and judgments in integration workflows</description>
-    </item>
-    <item>
-      <title>B.Y.O.A.</title>
-      <link>https://camel.apache.org/blog/2026/09/camel-tui-byoa/</link>
-      <guid isPermaLink="true">https://camel.apache.org/blog/2026/09/camel-tui-byoa/</guid>
-      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
-      <description>Camel 4.23 adds support for bringing your own coding agent, via the Agent Client Protocol, into Camel TUI, paired with Camel Kit to build and inspect integrations in one conversation</description>
-    </item>
-    <item>
-      <title>Camel's Local-Model Coding Benchmark, Round 2</title>
-      <link>https://camel.apache.org/blog/2026/09/camel-local-model-benchmark-round-2/</link>
-      <guid isPermaLink="true">https://camel.apache.org/blog/2026/09/camel-local-model-benchmark-round-2/</guid>
-      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
-      <description>follow-up to the original local-model benchmark post: 31 of 33 found issues fixed in Camel 4.23, with step-by-step accuracy improving from 81% to 92%</description>
     </item>
   </channel>
 </rss>
