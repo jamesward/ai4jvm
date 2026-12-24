@@ -36,6 +36,13 @@
       <description>hardens Google's Java client for MCP Toolbox: blocks redirects, isolates tool auth tokens, enforces auth requirements and hides auth-sourced parameters, and adds a Spring Boot PostgreSQL example</description>
     </item>
     <item>
+      <title>Akka SDK 3.8.0-M1 Released</title>
+      <link>https://github.com/akka/akka-sdk/releases/tag/v3.8.0-M1</link>
+      <guid isPermaLink="true">https://github.com/akka/akka-sdk/releases/tag/v3.8.0-M1</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>first milestone of 3.8: adds A2A support with a tasks SDK, task delete, cancel and expire, and external IDs for agent runs, tells guardrail failures apart from denials, and passes earlier guardrail decisions to later guardrail calls</description>
+    </item>
+    <item>
       <title>Anthropic Java SDK 3.27.0 Released</title>
       <link>https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.27.0</link>
       <guid isPermaLink="true">https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.27.0</guid>
@@ -146,13 +153,6 @@
       <guid isPermaLink="true">https://github.com/quarkiverse/quarkus-langchain4j/releases/tag/2.1.0.CR1</guid>
       <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
       <description>first release candidate of 2.1, moving to LangChain4j 1.25.0: adds Responses API support and per-request reasoning effort for Azure OpenAI chat models, records AI service arguments, results and cache and reasoning token counts on tracing spans, adds email and SSH chat route connectors and an Infinispan memory store, and honors &lt;code&gt;max-tool-calling-round-trips&lt;/code&gt; in blocking AI service methods</description>
-    </item>
-    <item>
-      <title>Akka SDK 3.7.4 Released</title>
-      <link>https://github.com/akka/akka-sdk/releases/tag/v3.7.4</link>
-      <guid isPermaLink="true">https://github.com/akka/akka-sdk/releases/tag/v3.7.4</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>adds adaptive thinking and effort settings to the Anthropic model provider, lets a Consumer read ledger records and topic consumers set a starting point, and fixes TestKit startup for projects without components</description>
     </item>
     <item>
       <title>LangGraph4j 2.0.0-beta3 Released</title>
@@ -351,6 +351,34 @@
       <description>Mario Fusco builds a Quarkus LangChain4j agentic app that reviews a GitHub pull request with routing, debate, voting, reflection and human-in-the-loop patterns, producing a scored report; reviewing a 2,900-line PR cost $0.45</description>
     </item>
     <item>
+      <title>Document Ingestion for RAG in Camel 4.23: From Folder to Vector Store</title>
+      <link>https://camel.apache.org/blog/2026/11/camel-document-ingestion-rag/</link>
+      <guid isPermaLink="true">https://camel.apache.org/blog/2026/11/camel-document-ingestion-rag/</guid>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Jiří Ondrušek introduces the preview &lt;code&gt;langchain4j-ingest&lt;/code&gt; component, which splits, embeds and stores documents from any Camel source in a LangChain4j &lt;code&gt;EmbeddingStore&lt;/code&gt;, with Tika and Docling parser Kamelets and the matching Camel Quarkus extension</description>
+    </item>
+    <item>
+      <title>Building an Agentic RAG Application with Apache Camel and LangChain4j</title>
+      <link>https://camel.apache.org/blog/2026/10/agentic-rag-apache-camel/</link>
+      <guid isPermaLink="true">https://camel.apache.org/blog/2026/10/agentic-rag-apache-camel/</guid>
+      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Akash Surwase builds an incident-investigation assistant in which a local Qwen model on Ollama decides when to call two Camel routes exposed as tools: a Milvus search over past incidents and a Tavily web search</description>
+    </item>
+    <item>
+      <title>Talk to Your CRM: Connecting Local AI to Business Systems with Apache Camel and MCP</title>
+      <link>https://camel.apache.org/blog/2026/10/camel-mcp-talk-to-your-crm/</link>
+      <guid isPermaLink="true">https://camel.apache.org/blog/2026/10/camel-mcp-talk-to-your-crm/</guid>
+      <pubDate>Mon, 12 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Simon Hartl exposes three parameterized SQL routes as MCP tools with Camel&amp;rsquo;s &lt;code&gt;ai-tool&lt;/code&gt; component and embedded MCP server, so a local model in LM Studio can find customers and read and add notes without raw database access</description>
+    </item>
+    <item>
+      <title>One Request, Several Agents: Semantic Routing with Apache Camel and Jev</title>
+      <link>https://camel.apache.org/blog/2026/10/semantic-agent-routing/</link>
+      <guid isPermaLink="true">https://camel.apache.org/blog/2026/10/semantic-agent-routing/</guid>
+      <pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate>
+      <description>part two of Luigi De Masi&amp;rsquo;s series on semantic decisions in Camel: a coordinator uses &lt;code&gt;camel-semantic&lt;/code&gt; to pick specialist agents, calls them in parallel over A2A, and checks each reply&amp;rsquo;s relevance before combining them</description>
+    </item>
+    <item>
       <title>One Database, Two Models</title>
       <link>https://foojay.io/today/one-database-two-models-mysql-json-duality-views-java/</link>
       <guid isPermaLink="true">https://foojay.io/today/one-database-two-models-mysql-json-duality-views-java/</guid>
@@ -363,13 +391,6 @@
       <guid isPermaLink="true">https://foojay.io/today/boxlang-ai-340-gateways-hitl-security/</guid>
       <pubDate>Fri, 25 Sep 2026 00:00:00 +0000</pubDate>
       <description>Luis Majano details platform gateways, a restructured Human-in-the-Loop subsystem with durable decisions and batched approvals, layered prompt-injection/data-loss security controls, and expanded AWS Bedrock support</description>
-    </item>
-    <item>
-      <title>TypeSafe Jev Meets Apache Camel</title>
-      <link>https://camel.apache.org/blog/2026/09/semantic-evaluation-system-one/</link>
-      <guid isPermaLink="true">https://camel.apache.org/blog/2026/09/semantic-evaluation-system-one/</guid>
-      <pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
-      <description>walks through six practical examples of wiring TypeSafe's Jev semantic decision model into Camel routes for fast, structured classifications and judgments in integration workflows</description>
     </item>
   </channel>
 </rss>

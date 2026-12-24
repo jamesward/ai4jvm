@@ -143,6 +143,7 @@ Note: Every item starts with its own date, the release's or the article's public
 - Dec 23, 2026: https://github.com/embabel/embabel-agent/releases/tag/v1.5.6
 - Dec 23, 2026: https://github.com/openai/openai-java/releases/tag/v5.12.1
 - Dec 23, 2026: https://github.com/googleapis/mcp-toolbox-sdk-java/releases/tag/v1.1.0
+- Dec 23, 2026: https://github.com/akka/akka-sdk/releases/tag/v3.8.0-M1
 - Dec 22, 2026: https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.27.0
 - Dec 21, 2026: https://foojay.io/today/a2a-in-action-agents-from-three-teams-vet-one-dependency/
 - Dec 21, 2026: https://www.infoq.com/news/2026/12/java-news-roundup-dec14-2026/
@@ -159,7 +160,6 @@ Note: Every item starts with its own date, the release's or the article's public
 - Dec 16, 2026: https://github.com/helidon-io/helidon/releases/tag/4.5.8
 - Dec 15, 2026: https://langchain4j.github.io/langchain4j-cdi/posts/langchain4j-cdi-1-6-0-released/
 - Dec 13, 2026: https://github.com/quarkiverse/quarkus-langchain4j/releases/tag/2.1.0.CR1
-- Dec 11, 2026: https://github.com/akka/akka-sdk/releases/tag/v3.7.4
 - Dec 11, 2026: https://github.com/langgraph4j/langgraph4j/releases/tag/v2.0.0-beta3
 - Dec 10, 2026: https://github.com/langchain4j/langchain4j/releases/tag/1.25.0
 - Dec 10, 2026: https://github.com/modelcontextprotocol/java-sdk/releases/tag/v2.2.1
@@ -188,9 +188,12 @@ Note: Every item starts with its own date, the release's or the article's public
 - Nov 11, 2026: https://foojay.io/today/java-ai-agent-mysql-rest-service-cancellations/
 - Nov 8, 2026: https://inside.java/2026/11/08/devoxxbelgium-java-next-programming-models/
 - Nov 4, 2026: https://quarkus.io/blog/agentic-pr-reviewer/
+- Nov 3, 2026: https://camel.apache.org/blog/2026/11/camel-document-ingestion-rag/
+- Oct 23, 2026: https://camel.apache.org/blog/2026/10/agentic-rag-apache-camel/
+- Oct 12, 2026: https://camel.apache.org/blog/2026/10/camel-mcp-talk-to-your-crm/
+- Oct 2, 2026: https://camel.apache.org/blog/2026/10/semantic-agent-routing/
 - Sep 26, 2026: https://foojay.io/today/one-database-two-models-mysql-json-duality-views-java/
 - Sep 25, 2026: https://foojay.io/today/boxlang-ai-340-gateways-hitl-security/
-- Sep 24, 2026: https://camel.apache.org/blog/2026/09/semantic-evaluation-system-one/
 
 ---
 

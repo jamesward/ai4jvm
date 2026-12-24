@@ -89,7 +89,7 @@ webMcp's result flips between runs with no site change; treat a pass or a fail a
 
 ## Exceptions to zen-of-projects
 
-- No build tool, SkillsJars or MCP servers. The routine loads the Skill from a clone of `jamesward/skills`
-  (see `.factory/MAINTENANCE.md` step 1).
+- No build tool, and no MCP server besides `skills` (in `.mcp.json`), which the routine reads the Skills
+  from (see `.factory/MAINTENANCE.md` step 1).
 - CI only runs the structural checks in `.factory/check-site.py`. Content quality is judged by the
   routine.
