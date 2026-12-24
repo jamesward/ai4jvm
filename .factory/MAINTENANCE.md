@@ -227,7 +227,8 @@ nothing is not an action: even "waiting on the contributor" gets recorded.
   https://foojay.io/today/, https://quarkus.io/blog/, https://inside.java/,
   https://www.infoq.com/java/news/ and https://camel.apache.org/blog/. The Camel blog wasn't checked
   before Dec 23, 2026, so rounds 3 to 5 of its local-model benchmark were missed while the News list
-  still showed round 2.
+  still showed round 2. When you add a listing here, read it back 3 months once, not only its first page
+  (Camel's Oct and Nov 2026 posts on RAG, MCP and agent routing were found a day after round 5).
 - **News:** apply the News notes in `SPEC.md` to the whole list on every run, not only to the items
   you add: remove items older than 3 months, and collapse duplicates and overlaps (one item per
   project's releases, per recurring series, per multi-part article, per story) to the newest one.
