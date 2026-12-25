@@ -6,7 +6,14 @@
     <description>The curated guide to AI on the JVM — compare Java AI agent frameworks (Spring AI, LangChain4j, Koog), run LLMs locally, and find MCP tools and resources.</description>
     <language>en-us</language>
     <atom:link href="https://ai4jvm.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>What 4,300 Stack Overflow questions taught us about Camel</title>
+      <link>https://camel.apache.org/blog/2026/12/stackoverflow-review/</link>
+      <guid isPermaLink="true">https://camel.apache.org/blog/2026/12/stackoverflow-review/</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Federico Mariani and Claus Ibsen had AI agents check 4,322 Stack Overflow questions against the current Apache Camel code and docs and write tests for 195 of their findings; the maintainers decided which of the 478 proposed improvements to make, with fixes in Camel 4.24 and 173 new JIRA tickets</description>
+    </item>
     <item>
       <title>Koog 1.5.0 Released</title>
       <link>https://github.com/JetBrains/koog/releases/tag/1.5.0</link>
