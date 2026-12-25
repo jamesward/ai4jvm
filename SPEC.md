@@ -139,6 +139,7 @@ are Java-specific (a Java build, tool, IDE or library is central to them). Gener
 reviewing or trusting AI-written code gets no item.
 Note: Every item starts with its own date, the release's or the article's publication date as the page itself shows it, in the form `Nov 4, 2026`, then a colon and the link. The published item shows the same date.
 
+- Dec 25, 2026: https://camel.apache.org/blog/2026/12/stackoverflow-review/
 - Dec 23, 2026: https://github.com/JetBrains/koog/releases/tag/1.5.0
 - Dec 23, 2026: https://github.com/embabel/embabel-agent/releases/tag/v1.5.6
 - Dec 23, 2026: https://github.com/openai/openai-java/releases/tag/v5.12.1
