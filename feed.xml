@@ -392,12 +392,5 @@
       <pubDate>Sat, 26 Sep 2026 00:00:00 +0000</pubDate>
       <description>A N M Bazlur Rahman explores MySQL JSON Duality Views in Java: simpler document reads/writes over JDBC, optional-etag conflict handling, comparisons with JPA/Spring Data JDBC, and read-only LangChain4j tools backed by local Ollama for AI agents</description>
     </item>
-    <item>
-      <title>BoxLang AI 3.4.0: Gateways, Human-in-the-Loop, and a Full Security Stack</title>
-      <link>https://foojay.io/today/boxlang-ai-340-gateways-hitl-security/</link>
-      <guid isPermaLink="true">https://foojay.io/today/boxlang-ai-340-gateways-hitl-security/</guid>
-      <pubDate>Fri, 25 Sep 2026 00:00:00 +0000</pubDate>
-      <description>Luis Majano details platform gateways, a restructured Human-in-the-Loop subsystem with durable decisions and batched approvals, layered prompt-injection/data-loss security controls, and expanded AWS Bedrock support</description>
-    </item>
   </channel>
 </rss>
