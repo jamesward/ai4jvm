@@ -193,7 +193,6 @@ Note: Every item starts with its own date, the release's or the article's public
 - Oct 23, 2026: https://camel.apache.org/blog/2026/10/agentic-rag-apache-camel/
 - Oct 12, 2026: https://camel.apache.org/blog/2026/10/camel-mcp-talk-to-your-crm/
 - Oct 2, 2026: https://camel.apache.org/blog/2026/10/semantic-agent-routing/
-- Sep 26, 2026: https://foojay.io/today/one-database-two-models-mysql-json-duality-views-java/
 
 ---
 

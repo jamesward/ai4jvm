@@ -385,12 +385,5 @@
       <pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate>
       <description>part two of Luigi De Masi&amp;rsquo;s series on semantic decisions in Camel: a coordinator uses &lt;code&gt;camel-semantic&lt;/code&gt; to pick specialist agents, calls them in parallel over A2A, and checks each reply&amp;rsquo;s relevance before combining them</description>
     </item>
-    <item>
-      <title>One Database, Two Models</title>
-      <link>https://foojay.io/today/one-database-two-models-mysql-json-duality-views-java/</link>
-      <guid isPermaLink="true">https://foojay.io/today/one-database-two-models-mysql-json-duality-views-java/</guid>
-      <pubDate>Sat, 26 Sep 2026 00:00:00 +0000</pubDate>
-      <description>A N M Bazlur Rahman explores MySQL JSON Duality Views in Java: simpler document reads/writes over JDBC, optional-etag conflict handling, comparisons with JPA/Spring Data JDBC, and read-only LangChain4j tools backed by local Ollama for AI agents</description>
-    </item>
   </channel>
 </rss>
