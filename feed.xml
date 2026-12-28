@@ -6,7 +6,14 @@
     <description>The curated guide to AI on the JVM — compare Java AI agent frameworks (Spring AI, LangChain4j, Koog), run LLMs locally, and find MCP tools and resources.</description>
     <language>en-us</language>
     <atom:link href="https://ai4jvm.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>LangChain4j 1.25.1 Released</title>
+      <link>https://github.com/langchain4j/langchain4j/releases/tag/1.25.1</link>
+      <guid isPermaLink="true">https://github.com/langchain4j/langchain4j/releases/tag/1.25.1</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>a patch release that adds &lt;code&gt;TokenStream.cancel()&lt;/code&gt;, fixes tool loop bugs found by the Quarkus extension, and hardens MCP, document parsers and embedding stores: limits on paginated MCP lists and on YAML and Office document size, MCP Streamable HTTP redirects off by default, and quoted metadata keys in MariaDB and Hibernate filters; several of these are breaking changes</description>
+    </item>
     <item>
       <title>What 4,300 Stack Overflow questions taught us about Camel</title>
       <link>https://camel.apache.org/blog/2026/12/stackoverflow-review/</link>
@@ -167,13 +174,6 @@
       <guid isPermaLink="true">https://github.com/langgraph4j/langgraph4j/releases/tag/v2.0.0-beta3</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <description>third beta of 2.0, moving state serialization into new langgraph4j-jackson2 and langgraph4j-jackson3 modules (the Spring AI integration now uses Jackson 3), and fixing state channels re-applied in EdgeHooks.BeforeCalls and YAML folded blocks in skill front matter</description>
-    </item>
-    <item>
-      <title>LangChain4j 1.25.0 Released</title>
-      <link>https://github.com/langchain4j/langchain4j/releases/tag/1.25.0</link>
-      <guid isPermaLink="true">https://github.com/langchain4j/langchain4j/releases/tag/1.25.0</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <description>adds tool call approval and policies to AI Services, input and output guardrails for tool calls, and an &lt;code&gt;McpTransportCustomizer&lt;/code&gt; hook for customizing MCP transports</description>
     </item>
     <item>
       <title>MCP Java SDK 2.2.1 Released</title>
