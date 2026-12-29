@@ -11,3 +11,5 @@ LICENSE.md
 README.md
 SPEC.md
 .factory/*
+.mcp.json
+.kiro/*
