@@ -721,6 +721,16 @@ Run models, train classifiers, and do ML inference directly on the JVM — no Py
 - **Description:** Deliverance is a Java inference engine capable of generating text, tokenizing input, computing embeddings, and more. Can be used as embedded library inside your Java application or as an HTTP server /chat/completion). Deliverance also provides chat and Rag Chat through vibrant-maven-plugin allowing you to chat with your code!
 - **Links:** [GitHub](https://github.com/edwardcapriolo/deliverance) [Dockerhub](https://hub.docker.com/r/ecapriolo/deliverance)
 
+### Lighter
+- **Badge:** Library
+- **Description:** Java-first tensor engine for highly efficient numerical operations in LLM inference. Provides Panama, native SIMD, GPU, and Naive execution providers, with Safetensors support and data types including F32, BF16, F16, I8, and Q4.
+- **Links:** [Website](https://openj.ai/lighter.html) · [GitHub](https://github.com/edwardcapriolo/reckoning) · [Maven Central](https://central.sonatype.com/artifact/io.teknek.reckoning/tensor) · [Technical notes](https://github.com/edwardcapriolo/reckoning/blob/main/core/lighter_tensor2.md)
+
+### Sketches
+- **Badge:** Library
+- **Description:** Java library for constrained LLM generation using regular-expression patterns, fixed choices, or typed Java records. Applies constraints while the model generates tokens and deserializes structured results, as part of the Reckoning runtime.
+- **Links:** [Website](https://openj.ai/sketches.html) · [Docs](https://github.com/edwardcapriolo/reckoning/blob/main/core/guided_generation.md)
+
 ### Jlama
 - **Badge:** Inference
 - **Description:** ⚠️ No longer actively maintained. Modern LLM inference engine written in pure Java. Runs Llama, Gemma, Mistral, and more locally on CPU. Uses Java's Vector API (Project Panama) for SIMD-accelerated matrix math. Supports SafeTensors format, quantized models, and distributed inference.
