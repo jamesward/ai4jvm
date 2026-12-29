@@ -6,13 +6,41 @@
     <description>The curated guide to AI on the JVM — compare Java AI agent frameworks (Spring AI, LangChain4j, Koog), run LLMs locally, and find MCP tools and resources.</description>
     <language>en-us</language>
     <atom:link href="https://ai4jvm.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Deep Java Library 0.42.0 Released</title>
+      <link>https://github.com/deepjavalibrary/djl/releases/tag/v0.42.0</link>
+      <guid isPermaLink="true">https://github.com/deepjavalibrary/djl/releases/tag/v0.42.0</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <description>fixes cuDNN 9 libraries not being preloaded on Windows CUDA builds of the PyTorch engine, and makes the COCO, Pikachu and Banana detection datasets reject image paths that resolve outside the dataset directory</description>
+    </item>
+    <item>
+      <title>The TornadoVM AI Connector: TornadoVM Docs and Examples Inside Claude, ChatGPT and Grok</title>
+      <link>https://foojay.io/today/tornadovm-ai-connector-docs-and-examples-inside-claude-chatgpt-grok/</link>
+      <guid isPermaLink="true">https://foojay.io/today/tornadovm-ai-connector-docs-and-examples-inside-claude-chatgpt-grok/</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Thanos Stratikopoulos introduces a free, read-only MCP server that lets AI assistants and coding agents search TornadoVM's documentation, API reference, runnable examples and Java-to-TornadoVM porting pairs, so they port Java code to GPUs with the current API</description>
+    </item>
     <item>
       <title>LangChain4j 1.25.1 Released</title>
       <link>https://github.com/langchain4j/langchain4j/releases/tag/1.25.1</link>
       <guid isPermaLink="true">https://github.com/langchain4j/langchain4j/releases/tag/1.25.1</guid>
       <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
       <description>a patch release that adds &lt;code&gt;TokenStream.cancel()&lt;/code&gt;, fixes tool loop bugs found by the Quarkus extension, and hardens MCP, document parsers and embedding stores: limits on paginated MCP lists and on YAML and Office document size, MCP Streamable HTTP redirects off by default, and quoted metadata keys in MariaDB and Hibernate filters; several of these are breaking changes</description>
+    </item>
+    <item>
+      <title>LangGraph4j 1.9.16 Released</title>
+      <link>https://github.com/langgraph4j/langgraph4j/releases/tag/v1.9.16</link>
+      <guid isPermaLink="true">https://github.com/langgraph4j/langgraph4j/releases/tag/v1.9.16</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>fixes interruptAfter when a node routes to END, subgraphs starting after a parent pause, null values in state updates and wrapped lines in skill front matter, and adds mergeMapAllowingNull</description>
+    </item>
+    <item>
+      <title>InfoQ Java News Roundup</title>
+      <link>https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/</link>
+      <guid isPermaLink="true">https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>weekly Java ecosystem roundup covering the first release candidate of Jakarta Agentic AI 1.0, jHive, a neural network and LLM project from the TornadoVM team that runs in a single JDK 25 process, Multik 0.4.0, Hardwood 1.1, Micronaut 5.2.11 and Quarkus support for Bazel</description>
     </item>
     <item>
       <title>What 4,300 Stack Overflow questions taught us about Camel</title>
@@ -69,13 +97,6 @@
       <guid isPermaLink="true">https://foojay.io/today/a2a-in-action-agents-from-three-teams-vet-one-dependency/</guid>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
       <description>Hüseyin Akdoğan introduces the Agent2Agent protocol with a demo in which a Quarkus Dev Assistant built on the A2A Java SDK discovers a Spring AI A2A license agent and a Python security agent through their Agent Cards, relays streamed task progress and &lt;code&gt;input-required&lt;/code&gt; questions, and combines their structured decisions into one verdict on adding a Maven dependency</description>
-    </item>
-    <item>
-      <title>InfoQ Java News Roundup</title>
-      <link>https://www.infoq.com/news/2026/12/java-news-roundup-dec14-2026/</link>
-      <guid isPermaLink="true">https://www.infoq.com/news/2026/12/java-news-roundup-dec14-2026/</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <description>weekly Java ecosystem roundup covering jitNN, a new deep learning library for the JVM built on TornadoVM, LangChain4j CDI 1.6.0, Eclipse Conatia (an implementation of Jakarta Agentic AI), Eclipse JNoSQL 2.0.0-M2, Apache Grails 8.1 and JDK 28 early-access builds</description>
     </item>
     <item>
       <title>TornadoVM 8.3.1 Released</title>
@@ -169,13 +190,6 @@
       <description>first release candidate of 2.1, moving to LangChain4j 1.25.0: adds Responses API support and per-request reasoning effort for Azure OpenAI chat models, records AI service arguments, results and cache and reasoning token counts on tracing spans, adds email and SSH chat route connectors and an Infinispan memory store, and honors &lt;code&gt;max-tool-calling-round-trips&lt;/code&gt; in blocking AI service methods</description>
     </item>
     <item>
-      <title>LangGraph4j 2.0.0-beta3 Released</title>
-      <link>https://github.com/langgraph4j/langgraph4j/releases/tag/v2.0.0-beta3</link>
-      <guid isPermaLink="true">https://github.com/langgraph4j/langgraph4j/releases/tag/v2.0.0-beta3</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>third beta of 2.0, moving state serialization into new langgraph4j-jackson2 and langgraph4j-jackson3 modules (the Spring AI integration now uses Jackson 3), and fixing state channels re-applied in EdgeHooks.BeforeCalls and YAML folded blocks in skill front matter</description>
-    </item>
-    <item>
       <title>MCP Java SDK 2.2.1 Released</title>
       <link>https://github.com/modelcontextprotocol/java-sdk/releases/tag/v2.2.1</link>
       <guid isPermaLink="true">https://github.com/modelcontextprotocol/java-sdk/releases/tag/v2.2.1</guid>
@@ -223,13 +237,6 @@
       <guid isPermaLink="true">https://github.com/agentscope-ai/agentscope-java/releases/tag/v2.1.0-beta2</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <description>second beta of 2.1: durable execution that checkpoints a turn so another instance can resume it, a Super Agent pattern with a Router coordinating named Workers, per-call model selection and structured output with validation retries; A2A moves to protocol 1.0 and MCP integrations need SDK 2.0</description>
-    </item>
-    <item>
-      <title>Deep Java Library 0.41.0 Released</title>
-      <link>https://github.com/deepjavalibrary/djl/releases/tag/v0.41.0</link>
-      <guid isPermaLink="true">https://github.com/deepjavalibrary/djl/releases/tag/v0.41.0</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>fixes biased shuffling in &lt;code&gt;RandomSampler&lt;/code&gt;, reversed gradients in sigmoid binary cross-entropy loss and PyTorch complex64 tensor creation, and stops model-metadata keys from becoming RPC headers</description>
     </item>
     <item>
       <title>Quarkus Insights #271: Garbage In, Insight Out: Document Intelligence for AI-Infused Java Apps</title>
