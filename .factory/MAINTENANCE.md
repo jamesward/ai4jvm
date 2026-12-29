@@ -268,6 +268,10 @@ nothing is not an action: even "waiting on the contributor" gets recorded.
   `sitemap.xml` from it, then run `python3 .factory/feed.py` to regenerate `feed.xml` from
   `index.html`. When content changes, set `sitemap.xml` `lastmod` and the JSON-LD `dateModified` in
   `index.html` to today, together.
+- Every card and person in `index.html`, except in Resources (which has no list), also has a
+  `ListItem` in its section's JSON-LD `ItemList`, in the same order. `check-site.py` doesn't check
+  this, so compare the two for entries merged since the last run (#228's Lighter and Sketches cards
+  had none).
 - Fix every `<!-- LINK CHECK: ... -->` marker that `check-site.py` warns about.
 
 ## 5. Check SEO, agent readiness and performance
