@@ -45,7 +45,7 @@ resolving, find the new ones in the project's README or release notes and fix th
 | Project | Maven coordinates | GitHub repo | Notes |
 |---|---|---|---|
 | Spring AI | `org.springframework.ai:spring-ai-model` | `spring-projects/spring-ai` | Maven Central can get a version before its GitHub tag, release page or spring.io post (`2.1.1` was there on Dec 17, 2026 with none of the three). It gets a News item once a release page or announcement gives its date and notes. When both exist, the spring.io post is usually the more informative source (it lists the CVEs), and the item takes the post's date (`2.1.1`: release page Dec 17 22:08 UTC, post Dec 18) |
-| LangChain4j | `dev.langchain4j:langchain4j` | `langchain4j/langchain4j` | |
+| LangChain4j | `dev.langchain4j:langchain4j` | `langchain4j/langchain4j` | A minor release also gets a highlights post, `https://docs.langchain4j.dev/blog/langchain4j-<major>-<minor>/`, more readable than the GitHub notes: link it when it exists (`1.26.0`). Patch releases link the GitHub release |
 | Embabel | `com.embabel.agent:embabel-agent-api` | `embabel/embabel-agent` | |
 | Google ADK for Java | `com.google.adk:google-adk` | `google/adk-java` | The GitHub release can come before Maven Central (`v2.0.1`: release page Dec 18, 2026 16:02 UTC, its pom still a 404 minutes later). The release page's date and notes are enough for the News item |
 | Google ADK for Kotlin | `com.google.adk:google-adk-kotlin-core` | `google/adk-kotlin` | |

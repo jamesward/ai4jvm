@@ -139,9 +139,10 @@ are Java-specific (a Java build, tool, IDE or library is central to them). Gener
 reviewing or trusting AI-written code gets no item.
 Note: Every item starts with its own date, the release's or the article's publication date as the page itself shows it, in the form `Nov 4, 2026`, then a colon and the link. The published item shows the same date.
 
+- Dec 30, 2026: https://docs.langchain4j.dev/blog/langchain4j-1-26/
+- Dec 30, 2026: https://camel.apache.org/blog/2026/12/taming-camel-agents/
 - Dec 29, 2026: https://github.com/deepjavalibrary/djl/releases/tag/v0.42.0
 - Dec 29, 2026: https://foojay.io/today/tornadovm-ai-connector-docs-and-examples-inside-claude-chatgpt-grok/
-- Dec 28, 2026: https://github.com/langchain4j/langchain4j/releases/tag/1.25.1
 - Dec 28, 2026: https://github.com/langgraph4j/langgraph4j/releases/tag/v1.9.16
 - Dec 28, 2026: https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/
 - Dec 25, 2026: https://camel.apache.org/blog/2026/12/stackoverflow-review/
