@@ -6,7 +6,21 @@
     <description>The curated guide to AI on the JVM — compare Java AI agent frameworks (Spring AI, LangChain4j, Koog), run LLMs locally, and find MCP tools and resources.</description>
     <language>en-us</language>
     <atom:link href="https://ai4jvm.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>LangChain4j 1.26 Released</title>
+      <link>https://docs.langchain4j.dev/blog/langchain4j-1-26/</link>
+      <guid isPermaLink="true">https://docs.langchain4j.dev/blog/langchain4j-1-26/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description>adds checkpoint history, rollback and fork to AgenticScope, tool hints that let approval policies decide by what a tool does, and Elasticsearch and Jina decision models; makes seven modules stable, and deprecates the Jlama and Google Custom Search modules for removal; several of its breaking changes alter behavior without an error</description>
+    </item>
+    <item>
+      <title>Taming Camel Agents: See What Your AI Agent Really Did</title>
+      <link>https://camel.apache.org/blog/2026/12/taming-camel-agents/</link>
+      <guid isPermaLink="true">https://camel.apache.org/blog/2026/12/taming-camel-agents/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Federico Mariani uses the AI observability in Apache Camel 4.24 to trace a support agent's model calls, tool calls and conversations, and catches it claiming a refund it never made; covers the Camel CLI, TUI and MCP server, and exporting the OpenTelemetry spans to Jaeger and Langfuse</description>
+    </item>
     <item>
       <title>Deep Java Library 0.42.0 Released</title>
       <link>https://github.com/deepjavalibrary/djl/releases/tag/v0.42.0</link>
@@ -20,13 +34,6 @@
       <guid isPermaLink="true">https://foojay.io/today/tornadovm-ai-connector-docs-and-examples-inside-claude-chatgpt-grok/</guid>
       <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
       <description>Thanos Stratikopoulos introduces a free, read-only MCP server that lets AI assistants and coding agents search TornadoVM's documentation, API reference, runnable examples and Java-to-TornadoVM porting pairs, so they port Java code to GPUs with the current API</description>
-    </item>
-    <item>
-      <title>LangChain4j 1.25.1 Released</title>
-      <link>https://github.com/langchain4j/langchain4j/releases/tag/1.25.1</link>
-      <guid isPermaLink="true">https://github.com/langchain4j/langchain4j/releases/tag/1.25.1</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-      <description>a patch release that adds &lt;code&gt;TokenStream.cancel()&lt;/code&gt;, fixes tool loop bugs found by the Quarkus extension, and hardens MCP, document parsers and embedding stores: limits on paginated MCP lists and on YAML and Office document size, MCP Streamable HTTP redirects off by default, and quoted metadata keys in MariaDB and Hibernate filters; several of these are breaking changes</description>
     </item>
     <item>
       <title>LangGraph4j 1.9.16 Released</title>
