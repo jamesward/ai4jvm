@@ -8,6 +8,20 @@
     <atom:link href="https://ai4jvm.com/feed.xml" rel="self" type="application/rss+xml"/>
     <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate>
     <item>
+      <title>LangGraph4j 1.9.17 Released</title>
+      <link>https://github.com/langgraph4j/langgraph4j/releases/tag/v1.9.17</link>
+      <guid isPermaLink="true">https://github.com/langgraph4j/langgraph4j/releases/tag/v1.9.17</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description>streams a subgraph's chunks as &lt;code&gt;SubGraphStreamingOutput&lt;/code&gt;, so they can be told apart from the node's final output, keeps the transient attributes of concurrent runs separate, honors interruptAfter on nodes that loop back to themselves, fixes how the SQLite saver finds the latest released tag, and raises the JSON string limit in &lt;code&gt;FileSystemSaverV2&lt;/code&gt;</description>
+    </item>
+    <item>
+      <title>OpenAI Java SDK 5.13.0 Released</title>
+      <link>https://github.com/openai/openai-java/releases/tag/v5.13.0</link>
+      <guid isPermaLink="true">https://github.com/openai/openai-java/releases/tag/v5.13.0</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description>lists models with cursor pagination, starts agent sessions from earlier messages and function calls, and adds new session errors, a webhook event for async agent actions and cost filters by model family; new enum values mean exhaustive Kotlin &lt;code&gt;when&lt;/code&gt; expressions need an extra branch</description>
+    </item>
+    <item>
       <title>LangChain4j 1.26 Released</title>
       <link>https://docs.langchain4j.dev/blog/langchain4j-1-26/</link>
       <guid isPermaLink="true">https://docs.langchain4j.dev/blog/langchain4j-1-26/</guid>
@@ -22,6 +36,13 @@
       <description>Federico Mariani uses the AI observability in Apache Camel 4.24 to trace a support agent's model calls, tool calls and conversations, and catches it claiming a refund it never made; covers the Camel CLI, TUI and MCP server, and exporting the OpenTelemetry spans to Jaeger and Langfuse</description>
     </item>
     <item>
+      <title>This Year in Spring 2026</title>
+      <link>https://spring.io/blog/2026/12/29/this-year-in-spring-december-29th-2026</link>
+      <guid isPermaLink="true">https://spring.io/blog/2026/12/29/this-year-in-spring-december-29th-2026</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Josh Long looks back at a year led by AI and agents: the plan is to merge Spring AI Agent into Spring AI core for the 3.0 GA in May 2027, and the new Stream Source library models streaming data such as LLM tokens for virtual threads</description>
+    </item>
+    <item>
       <title>Deep Java Library 0.42.0 Released</title>
       <link>https://github.com/deepjavalibrary/djl/releases/tag/v0.42.0</link>
       <guid isPermaLink="true">https://github.com/deepjavalibrary/djl/releases/tag/v0.42.0</guid>
@@ -34,13 +55,6 @@
       <guid isPermaLink="true">https://foojay.io/today/tornadovm-ai-connector-docs-and-examples-inside-claude-chatgpt-grok/</guid>
       <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
       <description>Thanos Stratikopoulos introduces a free, read-only MCP server that lets AI assistants and coding agents search TornadoVM's documentation, API reference, runnable examples and Java-to-TornadoVM porting pairs, so they port Java code to GPUs with the current API</description>
-    </item>
-    <item>
-      <title>LangGraph4j 1.9.16 Released</title>
-      <link>https://github.com/langgraph4j/langgraph4j/releases/tag/v1.9.16</link>
-      <guid isPermaLink="true">https://github.com/langgraph4j/langgraph4j/releases/tag/v1.9.16</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-      <description>fixes interruptAfter when a node routes to END, subgraphs starting after a parent pause, null values in state updates and wrapped lines in skill front matter, and adds mergeMapAllowingNull</description>
     </item>
     <item>
       <title>InfoQ Java News Roundup</title>
@@ -69,13 +83,6 @@
       <guid isPermaLink="true">https://github.com/embabel/embabel-agent/releases/tag/v1.5.6</guid>
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <description>makes tool-loop iteration caps take effect, accounts for provider usage per call, corrects DeepSeek V4 pricing, makes OpenAI Responses storage configurable, reuses tool results when an LLM call is retried, fixes A2A stream resubscription, and upgrades to Spring AI 2.0.3</description>
-    </item>
-    <item>
-      <title>OpenAI Java SDK 5.12.1 Released</title>
-      <link>https://github.com/openai/openai-java/releases/tag/v5.12.1</link>
-      <guid isPermaLink="true">https://github.com/openai/openai-java/releases/tag/v5.12.1</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description>removes the source fields from project rate limits that 5.12.0 added the same day; 5.11.0 (Dec 22) added API source cost and usage filters and encrypted state for image edits, and cancels pending OkHttp requests when an async stream closes</description>
     </item>
     <item>
       <title>MCP Toolbox Java SDK 1.1.0 Released</title>
