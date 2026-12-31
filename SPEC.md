@@ -139,16 +139,17 @@ are Java-specific (a Java build, tool, IDE or library is central to them). Gener
 reviewing or trusting AI-written code gets no item.
 Note: Every item starts with its own date, the release's or the article's publication date as the page itself shows it, in the form `Nov 4, 2026`, then a colon and the link. The published item shows the same date.
 
+- Dec 30, 2026: https://github.com/langgraph4j/langgraph4j/releases/tag/v1.9.17
+- Dec 30, 2026: https://github.com/openai/openai-java/releases/tag/v5.13.0
 - Dec 30, 2026: https://docs.langchain4j.dev/blog/langchain4j-1-26/
 - Dec 30, 2026: https://camel.apache.org/blog/2026/12/taming-camel-agents/
+- Dec 29, 2026: https://spring.io/blog/2026/12/29/this-year-in-spring-december-29th-2026
 - Dec 29, 2026: https://github.com/deepjavalibrary/djl/releases/tag/v0.42.0
 - Dec 29, 2026: https://foojay.io/today/tornadovm-ai-connector-docs-and-examples-inside-claude-chatgpt-grok/
-- Dec 28, 2026: https://github.com/langgraph4j/langgraph4j/releases/tag/v1.9.16
 - Dec 28, 2026: https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/
 - Dec 25, 2026: https://camel.apache.org/blog/2026/12/stackoverflow-review/
 - Dec 23, 2026: https://github.com/JetBrains/koog/releases/tag/1.5.0
 - Dec 23, 2026: https://github.com/embabel/embabel-agent/releases/tag/v1.5.6
-- Dec 23, 2026: https://github.com/openai/openai-java/releases/tag/v5.12.1
 - Dec 23, 2026: https://github.com/googleapis/mcp-toolbox-sdk-java/releases/tag/v1.1.0
 - Dec 23, 2026: https://github.com/akka/akka-sdk/releases/tag/v3.8.0-M1
 - Dec 22, 2026: https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.27.0
