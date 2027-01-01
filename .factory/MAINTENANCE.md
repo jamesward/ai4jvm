@@ -236,6 +236,9 @@ nothing is not an action: even "waiting on the contributor" gets recorded.
   'repos/{owner}/{repo}/pulls/<n>' --jq .body`; `git log --oneline` gives the numbers). Don't fetch or judge
   those pages again unless something changed; repeat the ones still on the listings' first pages in this
   run's "Left out" line, with the reason, so the next run finds them.
+  A candidate on a listing's first page that is in neither the News list nor those lines was never judged,
+  whatever its date: judge it in this run (Netflix's `ja`, Dec 14, 2026, and "Apache Camel 4.24 What's New",
+  Dec 3, 2026, sat there unrecorded until Jan 1, 2027).
 - **News:** apply the News notes in `SPEC.md` to the whole list on every run, not only to the items
   you add: remove items older than 3 months, and collapse duplicates and overlaps (one item per
   project's releases, per recurring series, per multi-part article, per story) to the newest one.

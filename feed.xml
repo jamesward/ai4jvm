@@ -6,7 +6,14 @@
     <description>The curated guide to AI on the JVM — compare Java AI agent frameworks (Spring AI, LangChain4j, Koog), run LLMs locally, and find MCP tools and resources.</description>
     <language>en-us</language>
     <atom:link href="https://ai4jvm.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Camel 2026 in Numbers</title>
+      <link>https://camel.apache.org/blog/2027/01/2026-numbers/</link>
+      <guid isPermaLink="true">https://camel.apache.org/blog/2027/01/2026-numbers/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>Claus Ibsen counts a year in which AI coding assistants joined Apache Camel: 71% of the commits people made in 2026 name an AI co-author, up from none in January to 92% in December, commits went from 4,440 to 11,982, and the project published 167 security advisories after using the same tools to look for problems</description>
+    </item>
     <item>
       <title>LangGraph4j 1.9.17 Released</title>
       <link>https://github.com/langgraph4j/langgraph4j/releases/tag/v1.9.17</link>
@@ -197,6 +204,13 @@
       <description>moves to LangChain4j 1.25.0 and adds decision agents (&lt;code&gt;@RegisterDecisionAgent&lt;/code&gt;), agents from the LangChain4j registry as CDI beans (&lt;code&gt;@RegisterRegistryAgent&lt;/code&gt;), conditional routing, tool guardrails, error handlers and tool-loop limits, and tracing of planner model calls; the move to MCP Java annotations 1.1.0 is a breaking change</description>
     </item>
     <item>
+      <title>Netflix Previews ja, a Terminal Development Environment for Java</title>
+      <link>https://www.infoq.com/news/2026/12/netflix-ja-java-module-toolchain/</link>
+      <guid isPermaLink="true">https://www.infoq.com/news/2026/12/netflix-ja-java-module-toolchain/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>open source command-line tools for developers and coding agents, which often struggle to find a Java project's dependencies, documentation and sources: module resolution and builds, formatting, symbol and source search, and local API docs; a preview that requires JDK 25 or later</description>
+    </item>
+    <item>
       <title>Quarkus LangChain4j 2.1.0.CR1 Released</title>
       <link>https://github.com/quarkiverse/quarkus-langchain4j/releases/tag/2.1.0.CR1</link>
       <guid isPermaLink="true">https://github.com/quarkiverse/quarkus-langchain4j/releases/tag/2.1.0.CR1</guid>
@@ -265,6 +279,13 @@
       <guid isPermaLink="true">https://github.com/quarkiverse/quarkus-flow/releases/tag/2.0.0-CR1</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
       <description>first release candidate of 2.0: migrates to workflow SDK 8, whose packages move to &lt;code&gt;cloud.openworkflow&lt;/code&gt;, alongside Quarkus 4 and a Java 21 baseline</description>
+    </item>
+    <item>
+      <title>Apache Camel 4.24 What's New</title>
+      <link>https://camel.apache.org/blog/2026/12/camel424-whatsnew/</link>
+      <guid isPermaLink="true">https://camel.apache.org/blog/2026/12/camel424-whatsnew/</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <description>expands Camel's AI features: semantic routing with OpenAI decisions, a guide to governed AI agents whose tools are Camel routes, routes exposed as MCP prompts, support for the 2026-07-28 MCP protocol version, and more detailed GenAI observability</description>
     </item>
     <item>
       <title>Introducing Spring AI Agent: Type-Safe Agentic Foundations for Java and Kotlin</title>
