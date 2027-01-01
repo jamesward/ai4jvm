@@ -139,6 +139,7 @@ are Java-specific (a Java build, tool, IDE or library is central to them). Gener
 reviewing or trusting AI-written code gets no item.
 Note: Every item starts with its own date, the release's or the article's publication date as the page itself shows it, in the form `Nov 4, 2026`, then a colon and the link. The published item shows the same date.
 
+- Jan 1, 2027: https://camel.apache.org/blog/2027/01/2026-numbers/
 - Dec 30, 2026: https://github.com/langgraph4j/langgraph4j/releases/tag/v1.9.17
 - Dec 30, 2026: https://github.com/openai/openai-java/releases/tag/v5.13.0
 - Dec 30, 2026: https://docs.langchain4j.dev/blog/langchain4j-1-26/
@@ -166,6 +167,7 @@ Note: Every item starts with its own date, the release's or the article's public
 - Dec 17, 2026: https://spring.io/blog/2026/12/17/spring-tools-for-all-your-agents
 - Dec 16, 2026: https://github.com/helidon-io/helidon/releases/tag/4.5.8
 - Dec 15, 2026: https://langchain4j.github.io/langchain4j-cdi/posts/langchain4j-cdi-1-6-0-released/
+- Dec 14, 2026: https://www.infoq.com/news/2026/12/netflix-ja-java-module-toolchain/
 - Dec 13, 2026: https://github.com/quarkiverse/quarkus-langchain4j/releases/tag/2.1.0.CR1
 - Dec 10, 2026: https://github.com/modelcontextprotocol/java-sdk/releases/tag/v2.2.1
 - Dec 10, 2026: https://foojay.io/today/build-enforced-rules-for-ai-written-java/
@@ -176,6 +178,7 @@ Note: Every item starts with its own date, the release's or the article's public
 - Dec 7, 2026: https://github.com/agentscope-ai/agentscope-java/releases/tag/v2.1.0-beta2
 - Dec 7, 2026: https://quarkus.io/blog/quarkus-insights-271-garbage-in-insight-out-document-intelligence-for-ai-infused-java-apps/
 - Dec 6, 2026: https://github.com/quarkiverse/quarkus-flow/releases/tag/2.0.0-CR1
+- Dec 3, 2026: https://camel.apache.org/blog/2026/12/camel424-whatsnew/
 - Dec 3, 2026: https://spring.io/blog/2026/12/03/spring-ai-agent-announcement
 - Nov 30, 2026: https://spring.io/blog/2026/11/30/spring-ai-chat-memory-to-session-api
 - Nov 30, 2026: https://quarkus.io/blog/context-compaction/
